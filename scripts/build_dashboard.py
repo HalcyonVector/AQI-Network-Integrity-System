@@ -620,7 +620,7 @@ is still drifting in the latest year or has no later data. A station can drift b
 apart from a failing sensor.</div>
 </section>"""
     rep_path = proc_dir / "historical" / "stubble_replication_summary.json"
-    replication = dh.replication_html(_read("historical/stubble_replication.csv", proc_dir), json.loads(rep_path.read_text(encoding="utf-8")) if rep_path.exists() else None)
+    replication = dh.replication_html(_read("historical/stubble_replication.csv", proc_dir), json.loads(rep_path.read_text(encoding="utf-8")) if rep_path.exists() else None, _result_2026(proc_dir))
     seasons = f"""<section class="card" id="seasons"><h2>Delhi, ten burning seasons</h2>
 <div class="sub-h">Delhi in each burning season</div><div class="scroll">{dh.season_multiples_svg(delhi, fires, season_years)}</div>
 <div class="note">Descriptive only. These panels do not control for rain or wind, so a season with more fires and higher PM2.5 shows nothing about cause.
@@ -629,6 +629,11 @@ Fire detections fall from about 100,000 a season around 2021 to under 15,000 in 
 <div class="sub-h">Does the stubble signal repeat across seasons?</div>{replication}
 </section>"""
     return india, seasons
+
+
+def _result_2026(proc_dir) -> dict | None:
+    path = proc_dir / "historical" / "stubble_2026_result.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
 TAB_DEFS = [  # (id, label, hint, accent, icon path, section keys)
@@ -710,14 +715,18 @@ for longer than usual. A gap in the CPCB feed cannot be recovered from that feed
 <div><div class="sub-h">Highest and lowest stations</div>{ex.ranking_html(feed)}</div></div>
 <div class="note">Colours are the CPCB AQI category of each station&rsquo;s PM2.5 <i>sub-index</i> in the newest feed snapshot (not a concentration). Rings mark stations the health check flagged or put on watch.</div>
 </section>"""
+    result_2026 = _result_2026(proc_dir)
+    test_status = ("The pre-registered test on rain-free days has now been run (below)." if result_2026
+                   else "The pre-registered test on rain-free days has not been run yet (see the counter below).")
+    test_block = (f'<div class="sub-h">The 2026 test</div>{ex.stubble_result_html(result_2026)}' if result_2026
+                  else f'<div class="sub-h">How close is the real test?</div>{ex.dry_day_counter(stubble_daily)}')
     sec_fires = f"""<section class="card" id="fires"><h2>Delhi PM2.5, fires and weather</h2>
 <div class="sub-h">Delhi PM2.5 and regional fire exposure</div>
 <div class="scroll">{stubble_html(stubble_daily)}</div>
 <div class="note warn"><b>Read with care.</b> Delhi PM2.5 stepped up the same day regional fire plumes started arriving, but the days before were
 <i>rainy</i> (about 9 mm on 26 Sep, 4 mm on 27 Sep) and 30 Sep was the first fully dry day, so rain stopping explains the step without stubble.
-The first look at rain-free days only, with about 10 of them, was moderate and not significant. The pre-registered test on rain-free days has not been run
-yet (see the counter below). Suggestive, not established, and <b>not</b> a share of Delhi's pollution attributable to stubble burning.</div>
-<div class="sub-h">How close is the real test?</div>{ex.dry_day_counter(stubble_daily)}
+The first look at rain-free days only, with about 10 of them, was moderate and not significant. {test_status} Suggestive, not established, and <b>not</b> a share of Delhi's pollution attributable to stubble burning.</div>
+{test_block}
 <div class="sub-h">Regional fire activity</div><div class="scroll">{fire_chart}</div>
 <div class="sub-h">Delhi weather (the controls)</div>{ex.weather_html(stubble_daily)}
 </section>"""

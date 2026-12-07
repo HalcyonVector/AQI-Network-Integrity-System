@@ -151,11 +151,25 @@ def dry_day_counter(daily: pd.DataFrame | None, exposure_col: str = "hit_frp_925
     dry = int((~d["washout"].map(lambda v: v is True or str(v) == "True")).sum())
     pct = min(100.0, 100.0 * dry / DRY_DAYS_TARGET)
     left = max(0, DRY_DAYS_TARGET - dry)
-    msg = ("Enough dry days. By the pre-registered rule the test is run once, on 1 December." if left == 0
+    msg = ("Enough dry days. The test is run once, when the weather record reaches 30 November." if left == 0
            else f"{left} more rain-free day{'s' if left != 1 else ''} needed. Do not test before then.")
     return (f'<div class="meter"><div class="meter-top"><b>{dry} / {DRY_DAYS_TARGET}</b> rain-free days with data for the stubble test</div>'
             f'<div class="meter-track"><span class="meter-fill" style="width:{pct:.0f}%"></span></div>'
             f'<div class="muted">{msg}</div></div>')
+
+
+def stubble_result_html(result: dict | None) -> str:
+    """The 2026 season's pre-registered test, once it has been run: the numbers and what they allow."""
+    if not result:
+        return ""
+    passed = result["rho"] > 0 and result["p_one_sided"] < 0.05
+    verdict = ("Positive and significant: 2026 adds one season to the replication." if passed
+               else "Not significant at one-sided p below 0.05: a null result for 2026.")
+    base = ("at least as strong as" if result["baseline400_rho"] >= result["rho"] else "weaker than")
+    return (f'<div class="note"><b>{verdict}</b> On the {result["n"]} rain-free days from 5 October to 30 November, smoke exposure and Delhi PM2.5 have a partial '
+            f'correlation of {result["rho"]:+.2f} (one-sided p {result["p_one_sided"]:.3f}; {result["circ_p"]:.3f} two-sided when day-to-day autocorrelation is respected), '
+            f'with boundary-layer height and temperature controlled. Counting fires within 400 km, ignoring the wind, gives {result["baseline400_rho"]:+.2f}, '
+            f'{base} the wind-driven exposure. This is an association, not a share of Delhi&rsquo;s PM2.5 caused by burning.</div>')
 
 
 def countdown_html(today: date) -> str:

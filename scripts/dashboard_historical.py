@@ -216,7 +216,7 @@ def drift_watchlist_html(audit: pd.DataFrame | None, master: pd.DataFrame | None
             f"<tbody>{rows}</tbody></table></div>")
 
 
-def replication_html(rows: pd.DataFrame | None, summary: dict | None) -> str:
+def replication_html(rows: pd.DataFrame | None, summary: dict | None, live: dict | None = None) -> str:
     """Per-season forest plot of the replication (partial correlation, with the wind-blind baseline as a hollow marker) and its summary."""
     if rows is None or summary is None or rows.empty:
         return NA.format("Replication not run.")
@@ -224,7 +224,7 @@ def replication_html(rows: pd.DataFrame | None, summary: dict | None) -> str:
     if t.empty:
         return NA.format("No season had enough rain-free days.")
     w, left, top, rh = 640, 70, 34, 26
-    h = top + rh * len(t) + 34
+    h = top + rh * (len(t) + (1.4 if live else 0)) + 34
     x = lambda v: left + (v + 0.4) / 1.4 * (w - left - 30)  # noqa: E731  axis from -0.4 to 1.0
     parts = [f'<svg viewBox="0 0 {w} {h}" class="chart" role="img" aria-label="Per-season partial correlation between smoke exposure and Delhi PM2.5">']
     for v in (-0.4, 0, 0.4, 0.8):
@@ -237,6 +237,13 @@ def replication_html(rows: pd.DataFrame | None, summary: dict | None) -> str:
         parts.append(f'<text x="{left - 10}" y="{y + 4:.1f}" class="tick" text-anchor="end">{int(r.year)}</text>')
         parts.append(f'<circle cx="{x(r.baseline400_rho):.1f}" cy="{y:.1f}" r="4" fill="none" stroke="#dfb277" stroke-width="1.6"><title>{int(r.year)}: wind-blind baseline {r.baseline400_rho:+.2f}</title></circle>')
         parts.append(f'<circle cx="{x(r.rho):.1f}" cy="{y:.1f}" r="5.5" fill="{col}"><title>{int(r.year)}: partial rho {r.rho:+.2f}, one-sided p {r.p_one_sided:.3f}, {int(r.dry_days_with_pm)} rain-free days, {r.median_delhi_stations:.0f} stations</title></circle>')
+    if live:  # the 2026 season: its own test, on live inputs, not part of the combined result
+        y = top + rh * (len(t) + 0.4) + rh / 2
+        col = "#6fbfb2" if live["p_one_sided"] < 0.05 and live["rho"] > 0 else "#98a3c2"
+        parts.append(f'<line x1="{left - 50}" x2="{w - 30}" y1="{y - rh / 2 - 5:.1f}" y2="{y - rh / 2 - 5:.1f}" class="grid" stroke-dasharray="3 4"/>')
+        parts.append(f'<text x="{left - 10}" y="{y + 4:.1f}" class="tick" text-anchor="end">2026</text>')
+        parts.append(f'<circle cx="{x(live["baseline400_rho"]):.1f}" cy="{y:.1f}" r="4" fill="none" stroke="#dfb277" stroke-width="1.6"><title>2026: wind-blind baseline {live["baseline400_rho"]:+.2f}</title></circle>')
+        parts.append(f'<rect x="{x(live["rho"]) - 5:.1f}" y="{y - 5:.1f}" width="10" height="10" fill="{col}"><title>2026: partial rho {live["rho"]:+.2f}, one-sided p {live["p_one_sided"]:.3f}, {live["n"]} rain-free days</title></rect>')
     parts.append("</svg>")
     verdict = "holds" if summary.get("holds") else "does not hold"
     cp = summary.get("combined_p", 1)
