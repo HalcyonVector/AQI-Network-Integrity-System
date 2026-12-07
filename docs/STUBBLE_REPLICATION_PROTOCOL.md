@@ -144,3 +144,19 @@ reach 30 November. The rule is therefore: the test runs once on 1 December 2026,
 live 925 hPa winds and the OpenAQ PM2.5 record are complete (expected around 24 November). Everything else in the addendum is
 unchanged. The shorter window is declared in the results, and it means this season covers a little less of the late-November
 decline than each past season does. The date was set by the author, not by any result.
+
+### Second amendment (2026-12-07, still before any 2026 result): the 1 December run did not happen
+
+The test was not run on 1 December and no rain-free partial correlation for 2026 has been computed. The daily pipeline had also
+been failing for two weeks, so the ERA5 winds and rain stopped in mid-November and are being fetched now.
+
+- **Window:** back to the originally fixed 5 October to 30 November 2026. The shorter window of the first amendment existed only
+  because of the 1 December date, and by now OpenAQ and ERA5T both cover 30 November. This season therefore uses the same window as
+  each past season.
+- **When:** once, on the first day the 925 hPa winds and the rain record cover that window.
+- **Code:** `historical/stubble_2026_test.py`, committed before the run. Delhi PM2.5 is computed as the live pipeline always has
+  (hourly mean over Delhi stations, a day needing 18 hours). It refuses to run twice.
+- **Also reported, not used to judge it:** the circular-shift p, the wind-blind count of fires within 400 km and the all-days
+  correlation, as for the past seasons.
+- **What had already been visible:** the live dashboard has shown the 2026 association over all days (rain included) throughout the
+  season. Neither choice above depends on it.
