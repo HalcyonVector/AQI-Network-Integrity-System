@@ -20,7 +20,9 @@
 
 Set-Location "D:\Projects\AQI NIS"
 
-$python = "python"
+# Full path on purpose: bare "python" resolved to the WindowsApps alias, which fails with
+# "Access is denied" and made every step exit without running (7 Dec 2026).
+$python = "$env:LOCALAPPDATA\Python\pythoncore-3.14-64\python.exe"
 $log = "logs\run_and_push_$(Get-Date -Format 'yyyy-MM-dd').log"
 
 function Log($msg) {
