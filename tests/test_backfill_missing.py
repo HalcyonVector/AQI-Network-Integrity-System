@@ -30,3 +30,12 @@ def test_commands_use_range_or_single_date_and_cap():
     assert "2026-10-10" in aod[0]  # newest first
     oq = bf.commands("openaq_hourly", days)
     assert len(oq) == 1 and oq[0][-4:] == ["--start", "2026-10-01", "--end", "2026-10-10"]
+
+
+def test_national_parquet_holes_are_found_and_fetched_by_range(tmp_path):
+    for day in ("2026-11-19", "2026-11-22"):
+        (tmp_path / f"openaq_india_pm_{day}.parquet").write_bytes(b"")
+    missing = bf.holes("openaq_india_pm", tmp_path)
+    assert [str(d) for d in missing] == ["2026-11-20", "2026-11-21"]
+    cmd = bf.commands("openaq_india_pm", missing)[0]
+    assert cmd[1].endswith("fetch_openaq_india.py") and cmd[2:] == ["--start", "2026-11-20", "--end", "2026-11-21"]

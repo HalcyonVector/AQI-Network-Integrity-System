@@ -21,13 +21,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
 # Slow or quota-bound sources are capped per run so one long outage cannot hold up the daily run.
-MAX_DAYS_PER_RUN = {"openaq_hourly": 60, "firms_acq": 60, "aod_ncr": 6, "era5_wind": 3}
+MAX_DAYS_PER_RUN = {"openaq_hourly": 60, "firms_acq": 60, "aod_ncr": 6, "era5_wind": 3, "openaq_india_pm": 7, "aod_india": 6}
+# National files are parquet; their fetchers take a date range, like the OpenAQ and FIRMS ones.
+RANGE_SCRIPTS = {"openaq_hourly": "fetch_openaq.py", "firms_acq": "fetch_firms.py", "openaq_india_pm": "fetch_openaq_india.py", "aod_india": "fetch_aod_india.py"}
 
 
 def have_dates(prefix: str, raw_dir: Path = RAW_DIR) -> set[date]:
     out = set()
-    for f in raw_dir.glob(f"{prefix}_*.csv"):
-        m = re.search(r"(\d{4}-\d{2}-\d{2})\.csv$", f.name)
+    for f in raw_dir.glob(f"{prefix}_*"):
+        m = re.fullmatch(rf"{prefix}_(\d{{4}}-\d{{2}}-\d{{2}})\.(?:csv|parquet)", f.name)
         if m:
             out.add(date.fromisoformat(m.group(1)))
     return out
@@ -57,8 +59,8 @@ def commands(prefix: str, days: list[date]) -> list[list[str]]:
     """The fetcher invocations that cover these days (newest first, so recent days win under the cap)."""
     days = sorted(days, reverse=True)[: MAX_DAYS_PER_RUN.get(prefix, 5)]
     py = sys.executable
-    if prefix in ("openaq_hourly", "firms_acq"):
-        script = "fetch_openaq.py" if prefix == "openaq_hourly" else "fetch_firms.py"
+    if prefix in RANGE_SCRIPTS:
+        script = RANGE_SCRIPTS[prefix]
         return [[py, str(ROOT / "scripts" / script), "--start", str(a), "--end", str(b)] for a, b in runs_of_days(days)]
     script = "fetch_aod.py" if prefix == "aod_ncr" else "fetch_era5_wind.py"
     return [[py, str(ROOT / "scripts" / script), "--date", str(d)] for d in days]
@@ -72,7 +74,7 @@ def main() -> int:
     cpcb = holes("cpcb_ncr")
     if cpcb:
         print(f"cpcb_ncr: {len(cpcb)} missing day(s), not recoverable (live-only feed); OpenAQ covers these stations")
-    for prefix in ("openaq_hourly", "firms_acq", "aod_ncr", "era5_wind"):
+    for prefix in ("openaq_hourly", "firms_acq", "openaq_india_pm", "aod_ncr", "aod_india", "era5_wind"):
         missing = holes(prefix)
         if not missing:
             print(f"{prefix}: no holes")
