@@ -1,13 +1,13 @@
 regime,predictor,n_station_hours,mae_log,typical_pct_error
-all hours,knn_median,101047,0.3041,35.5
-all hours,idw_mean,101047,0.3017,35.2
-all hours,upwind_median,101047,0.3176,37.4
-calm (<1.5 m/s),knn_median,50078,0.292,33.9
-calm (<1.5 m/s),idw_mean,50078,0.293,34.0
-calm (<1.5 m/s),upwind_median,50078,0.2925,34.0
-windy (>=1.5 m/s),knn_median,50969,0.316,37.2
-windy (>=1.5 m/s),idw_mean,50969,0.3102,36.4
-windy (>=1.5 m/s),upwind_median,50969,0.3422,40.8
-hours the upwind rule applied,knn_median,29849,0.3146,37.0
-hours the upwind rule applied,idw_mean,29849,0.3062,35.8
-hours the upwind rule applied,upwind_median,29849,0.3595,43.3
+all hours,knn_median,102357,0.303,35.4
+all hours,idw_mean,102357,0.3005,35.1
+all hours,upwind_median,102357,0.3163,37.2
+calm (<1.5 m/s),knn_median,49663,0.2902,33.7
+calm (<1.5 m/s),idw_mean,49663,0.2908,33.7
+calm (<1.5 m/s),upwind_median,49663,0.2907,33.7
+windy (>=1.5 m/s),knn_median,52694,0.315,37.0
+windy (>=1.5 m/s),idw_mean,52694,0.3097,36.3
+windy (>=1.5 m/s),upwind_median,52694,0.3405,40.6
+hours the upwind rule applied,knn_median,30893,0.3141,36.9
+hours the upwind rule applied,idw_mean,30893,0.3064,35.9
+hours the upwind rule applied,upwind_median,30893,0.3577,43.0
