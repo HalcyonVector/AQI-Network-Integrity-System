@@ -1,0 +1,22 @@
+{
+  "wind_steps_missing": 0,
+  "rain_days_missing": [],
+  "sources": [
+    "VIIRS_NOAA20_NRT",
+    "VIIRS_NOAA21_NRT"
+  ],
+  "window_first": "2026-10-05",
+  "window_last": "2026-11-30",
+  "days_in_window": 57,
+  "days_with_pm": 50,
+  "dry_days_with_pm": 40,
+  "n": 40,
+  "rho": 0.40935,
+  "p_two_sided": 0.0092,
+  "p_one_sided": 0.0046,
+  "circ_p": 0.125,
+  "baseline400_rho": 0.51243,
+  "baseline400_p": 0.0016,
+  "all_days_n": 50,
+  "all_days_rho": 0.51106
+}

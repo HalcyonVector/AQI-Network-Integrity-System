@@ -160,3 +160,20 @@ been failing for two weeks, so the ERA5 winds and rain stopped in mid-November a
   correlation, as for the past seasons.
 - **What had already been visible:** the live dashboard has shown the 2026 association over all days (rain included) throughout the
   season. Neither choice above depends on it.
+
+### 2026 result (run once on 2026-12-10)
+
+Run once with `historical/stubble_2026_test.py` over 5 October to 30 November 2026, after the winds and rain covered the whole
+window (no missing wind steps, no missing rain days). No technical rerun was needed and none was made. Fires came from VIIRS
+NOAA-20 and NOAA-21 near-real-time detections, so the sensor differs from the Suomi NPP series used for the past seasons.
+
+- **Days:** 57 in the window, 50 with Delhi PM2.5, 40 of those rain-free (the rule needed at least 20). Missing PM2.5 days
+  (18 Oct, 24 to 27 Oct, 3 to 4 Nov) are source gaps and stay excluded.
+- **Pre-registered statistic:** partial Spearman of lag-0 smoke exposure with Delhi PM2.5, controlling boundary-layer height and
+  temperature, rain-free days: rho = +0.41, n = 40, one-sided p = 0.0046 (two-sided 0.0092). Positive and significant, so 2026
+  adds one season to the replication.
+- **Reported, not used to judge:** circular-shift p = 0.125 (not significant once day-to-day autocorrelation is respected); the
+  wind-blind count of fires within 400 km gives rho = +0.51, p = 0.0016, higher than the wind-driven exposure; the all-days
+  correlation is +0.51 (n = 50).
+- **Reading:** as in the past seasons, the signal is real but is not evidence that the wind model adds anything beyond a plain
+  fire count, and it is not a share of Delhi's PM2.5 attributable to burning.
