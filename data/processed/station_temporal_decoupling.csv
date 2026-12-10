@@ -2,7 +2,7 @@ station,n_days,rho,network_median_rho,z,p_low,q_value,flag,reason
 "Govindpuram, Ghaziabad - UPPCB",47,0.231,0.674,-3.65,0.0,0.004,True,PM2.5 decoupled from satellite vs peers
 "Sanjay Nagar, Ghaziabad - UPPCB",48,0.26,0.674,-3.495,0.0,0.005,True,PM2.5 decoupled from satellite vs peers
 "Vikas Sadan, Gurugram - HSPCB",39,0.111,0.674,-3.998,0.0,0.002,True,PM2.5 decoupled from satellite vs peers
-"Ved Vihar-Loni, Ghaziabad - UPPCB",37,0.235,0.674,-3.18,0.001,0.011,True,PM2.5 decoupled from satellite vs peers
+"Ved Vihar-Loni, Ghaziabad - UPPCB",33,0.204,0.674,-3.157,0.001,0.012,True,PM2.5 decoupled from satellite vs peers
 "NSIT Dwarka, Delhi - CPCB",40,0.308,0.674,-2.867,0.002,0.025,True,PM2.5 decoupled from satellite vs peers
 "Sector 11, Faridabad - HSPCB",40,0.353,0.674,-2.576,0.005,0.039,True,PM2.5 decoupled from satellite vs peers
 "Indirapuram, Ghaziabad - UPPCB",45,0.378,0.674,-2.567,0.005,0.039,True,PM2.5 decoupled from satellite vs peers
