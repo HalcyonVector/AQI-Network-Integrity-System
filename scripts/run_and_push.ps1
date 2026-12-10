@@ -31,6 +31,17 @@ function Log($msg) {
     Add-Content -Path $log -Value $line
 }
 
+# The task runs with no visible window, so a sign-in prompt would hang unseen and block every step
+# after it (10 Dec 2026). With prompts off, git fails at once and the reason goes to the log.
+$env:GIT_TERMINAL_PROMPT = "0"
+$env:GCM_INTERACTIVE = "never"
+
+function Git-Reason($output) {
+    $lines = @($output | ForEach-Object { "$_" } | Where-Object { $_ -match '^(fatal|error|CONFLICT)|rejected' })
+    if ($lines.Count -eq 0) { return "no message from git" }
+    return $lines -join " | "
+}
+
 $failures = @()
 
 function Run-Step($script, $label) {
@@ -49,21 +60,21 @@ function Commit-And-Push($what) {
         Log "No changes to commit ($what)"
     } else {
         git commit -m "Daily data pull: $(Get-Date -Format 'yyyy-MM-dd') ($what)"
-        git push 2>$null
+        $out = git push 2>&1
         if ($LASTEXITCODE -ne 0) {
             # Remote moved on (e.g. a README edit pushed from elsewhere): rebase on top of it and retry.
             # Without this, every push after the first divergence was rejected silently (9-15 Nov 2026).
-            git pull --rebase 2>$null
+            $out = git pull --rebase 2>&1
             if ($LASTEXITCODE -ne 0) {
                 git rebase --abort 2>$null
-                Log "PUSH FAILED ($what): rebase onto origin hit a conflict, commit left local"
+                Log "PUSH FAILED ($what): could not rebase onto origin, commit left local: $(Git-Reason $out)"
                 $script:failures += "push"
                 return
             }
-            git push 2>$null
+            $out = git push 2>&1
         }
         if ($LASTEXITCODE -ne 0) {
-            Log "PUSH FAILED ($what): commit left local"
+            Log "PUSH FAILED ($what): commit left local: $(Git-Reason $out)"
             $script:failures += "push"
         } else {
             Log "Committed and pushed ($what)"
