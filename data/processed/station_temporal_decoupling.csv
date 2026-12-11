@@ -6,8 +6,8 @@ station,n_days,rho,network_median_rho,z,p_low,q_value,flag,reason
 "Ved Vihar-Loni, Ghaziabad - UPPCB",37,0.248,0.674,-3.107,0.001,0.012,True,PM2.5 decoupled from satellite vs peers
 "Sector 11, Faridabad - HSPCB",41,0.346,0.674,-2.663,0.004,0.036,True,PM2.5 decoupled from satellite vs peers
 "IGNOU_Maidan Garhi, Delhi - DPCC",48,0.381,0.674,-2.641,0.004,0.036,True,PM2.5 decoupled from satellite vs peers
-"Indirapuram, Ghaziabad - UPPCB",46,0.416,0.674,-2.319,0.01,0.075,True,PM2.5 decoupled from satellite vs peers
-"Wave City, Ghaziabad - UPPCB",45,0.417,0.674,-2.286,0.011,0.075,True,PM2.5 decoupled from satellite vs peers
+"Wave City, Ghaziabad - UPPCB",50,0.425,0.674,-2.355,0.009,0.069,True,PM2.5 decoupled from satellite vs peers
+"Indirapuram, Ghaziabad - UPPCB",46,0.416,0.674,-2.319,0.01,0.069,True,PM2.5 decoupled from satellite vs peers
 "Sector 30, Faridabad - HSPCB",45,0.452,0.674,-2.028,0.021,0.13,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
 "New Industrial Town, Faridabad - HSPCB",41,0.448,0.674,-1.957,0.025,0.14,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
 "IHBAS, Dilshad Garden, Delhi - CPCB",47,0.483,0.674,-1.822,0.034,0.174,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
