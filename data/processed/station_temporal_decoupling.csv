@@ -3,11 +3,11 @@ station,n_days,rho,network_median_rho,z,p_low,q_value,flag,reason
 "Sanjay Nagar, Ghaziabad - UPPCB",48,0.26,0.674,-3.497,0.0,0.005,True,PM2.5 decoupled from satellite vs peers
 "Vikas Sadan, Gurugram - HSPCB",40,0.093,0.674,-4.163,0.0,0.001,True,PM2.5 decoupled from satellite vs peers
 "NSIT Dwarka, Delhi - CPCB",41,0.279,0.674,-3.094,0.001,0.012,True,PM2.5 decoupled from satellite vs peers
-"Ved Vihar-Loni, Ghaziabad - UPPCB",37,0.248,0.674,-3.107,0.001,0.012,True,PM2.5 decoupled from satellite vs peers
+"Ved Vihar-Loni, Ghaziabad - UPPCB",34,0.203,0.674,-3.217,0.001,0.01,True,PM2.5 decoupled from satellite vs peers
 "Sector 11, Faridabad - HSPCB",41,0.346,0.674,-2.663,0.004,0.036,True,PM2.5 decoupled from satellite vs peers
 "IGNOU_Maidan Garhi, Delhi - DPCC",48,0.381,0.674,-2.641,0.004,0.036,True,PM2.5 decoupled from satellite vs peers
-"Wave City, Ghaziabad - UPPCB",50,0.425,0.674,-2.355,0.009,0.069,True,PM2.5 decoupled from satellite vs peers
-"Indirapuram, Ghaziabad - UPPCB",46,0.416,0.674,-2.319,0.01,0.069,True,PM2.5 decoupled from satellite vs peers
+"Indirapuram, Ghaziabad - UPPCB",46,0.416,0.674,-2.319,0.01,0.073,True,PM2.5 decoupled from satellite vs peers
+"Wave City, Ghaziabad - UPPCB",46,0.419,0.674,-2.3,0.011,0.073,True,PM2.5 decoupled from satellite vs peers
 "Sector 30, Faridabad - HSPCB",45,0.452,0.674,-2.028,0.021,0.13,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
 "New Industrial Town, Faridabad - HSPCB",41,0.448,0.674,-1.957,0.025,0.14,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
 "IHBAS, Dilshad Garden, Delhi - CPCB",47,0.483,0.674,-1.822,0.034,0.174,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
@@ -17,9 +17,9 @@ station,n_days,rho,network_median_rho,z,p_low,q_value,flag,reason
 "Sector - 125, Noida - UPPCB",18,0.432,0.674,-1.299,0.097,0.37,False,tracks satellite like the network
 "Sector-116, Noida - UPPCB",48,0.55,0.674,-1.261,0.104,0.372,False,tracks satellite like the network
 "Loni, Ghaziabad - UPPCB",46,0.554,0.674,-1.2,0.115,0.39,False,tracks satellite like the network
-"Narela, Delhi - DPCC",45,0.604,0.674,-0.727,0.234,0.75,False,tracks satellite like the network
-"Sector - 62, Noida - IITM",17,0.559,0.674,-0.661,0.254,0.776,False,tracks satellite like the network
-"Vasundhara, Ghaziabad - UPPCB",46,0.617,0.674,-0.609,0.271,0.788,False,tracks satellite like the network
+"Narela, Delhi - DPCC",45,0.604,0.674,-0.727,0.234,0.739,False,tracks satellite like the network
+"Vasundhara, Ghaziabad - UPPCB",42,0.604,0.674,-0.696,0.243,0.739,False,tracks satellite like the network
+"Sector - 62, Noida - IITM",17,0.559,0.674,-0.661,0.254,0.739,False,tracks satellite like the network
 "Pusa, Delhi - DPCC",41,0.621,0.674,-0.532,0.297,0.824,False,tracks satellite like the network
 "Shadipur, Delhi - CPCB",47,0.632,0.674,-0.459,0.323,0.857,False,tracks satellite like the network
 "Anand Vihar, Delhi - DPCC",49,0.639,0.674,-0.397,0.346,0.879,False,tracks satellite like the network
