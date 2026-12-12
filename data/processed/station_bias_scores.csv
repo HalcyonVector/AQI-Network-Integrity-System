@@ -2,19 +2,19 @@ station,n_days,median_resid_z,frac_same_sign,trend_z_per_day,flag,reason
 "IGNOU_Maidan Garhi, Delhi - DPCC",47,-4.54,0.91,0.093,False,no flag: satellite signal too weak this period
 "Cantonment Area, Delhi - DPCC",33,-4.21,0.85,0.075,False,no flag: satellite signal too weak this period
 "Govindpuram, Ghaziabad - UPPCB",47,-2.56,0.79,0.003,False,no flag: satellite signal too weak this period
-"Sector 30, Faridabad - HSPCB",45,-2.25,0.87,0.013,False,no flag: satellite signal too weak this period
-"New Industrial Town, Faridabad - HSPCB",40,-1.85,0.78,0.018,False,no flag: satellite signal too weak this period
+"Sector 30, Faridabad - HSPCB",45,-2.25,0.87,0.012,False,no flag: satellite signal too weak this period
+"New Industrial Town, Faridabad - HSPCB",40,-1.85,0.78,0.017,False,no flag: satellite signal too weak this period
 "Sector - 62, Noida - IITM",17,1.36,1.0,-0.011,False,no flag: satellite signal too weak this period
 "Sector - 125, Noida - UPPCB",18,-1.33,1.0,-0.067,False,no flag: satellite signal too weak this period
 "Sector 11, Faridabad - HSPCB",40,-1.2,0.78,0.056,False,no flag: satellite signal too weak this period
-"IGI Airport (T3), Delhi - IITM",45,-1.12,0.87,-0.013,False,no flag: satellite signal too weak this period
-"Indirapuram, Ghaziabad - UPPCB",46,-1.09,0.67,-0.038,False,no flag: satellite signal too weak this period
+"IGI Airport (T3), Delhi - IITM",45,-1.12,0.87,-0.014,False,no flag: satellite signal too weak this period
+"Indirapuram, Ghaziabad - UPPCB",46,-1.09,0.67,-0.039,False,no flag: satellite signal too weak this period
 "Sector-1, Noida - UPPCB",47,-0.99,0.89,-0.025,False,no flag: satellite signal too weak this period
-"Sector-51, Gurugram - HSPCB",48,-0.96,0.75,0.021,False,no flag: satellite signal too weak this period
-"Sirifort, Delhi - CPCB",48,0.93,0.96,0.014,False,no flag: satellite signal too weak this period
+"Sector-51, Gurugram - HSPCB",48,-0.96,0.75,0.02,False,no flag: satellite signal too weak this period
+"Sirifort, Delhi - CPCB",48,0.93,0.96,0.015,False,no flag: satellite signal too weak this period
 "IMD Lodhi Road, Delhi - IITM",50,-0.92,0.86,0.002,False,no flag: satellite signal too weak this period
-"NSIT Dwarka, Delhi - CPCB",40,-0.87,0.75,0.013,False,no flag: satellite signal too weak this period
-"Sector-116, Noida - UPPCB",48,-0.81,0.77,-0.019,False,no flag: satellite signal too weak this period
+"NSIT Dwarka, Delhi - CPCB",40,-0.87,0.75,0.012,False,no flag: satellite signal too weak this period
+"Sector-116, Noida - UPPCB",48,-0.81,0.77,-0.02,False,no flag: satellite signal too weak this period
 "ITO, Delhi - CPCB",41,0.78,0.98,0.015,False,no flag: satellite signal too weak this period
 "Chandni Chowk, Delhi - IITM",48,0.73,0.75,0.021,False,no flag: satellite signal too weak this period
 "Anand Vihar, Delhi - DPCC",49,-0.72,0.88,0.017,False,no flag: satellite signal too weak this period
@@ -25,26 +25,26 @@ station,n_days,median_resid_z,frac_same_sign,trend_z_per_day,flag,reason
 "NSUT Jaffarpur, Delhi - DPCC",48,0.67,0.88,0.015,False,no flag: satellite signal too weak this period
 "Pusa, Delhi - DPCC",41,0.63,0.73,-0.026,False,no flag: satellite signal too weak this period
 "Shadipur, Delhi - CPCB",47,-0.61,0.74,0.031,False,no flag: satellite signal too weak this period
+"Talkatora Garden, Delhi - DPCC",47,0.6,0.89,0.006,False,no flag: satellite signal too weak this period
 "Jahangirpuri, Delhi - DPCC",49,0.6,0.92,-0.007,False,no flag: satellite signal too weak this period
-"Talkatora Garden, Delhi - DPCC",47,0.59,0.89,0.006,False,no flag: satellite signal too weak this period
-"DTU, Delhi - CPCB",49,0.59,0.8,0.024,False,no flag: satellite signal too weak this period
 "R K Puram, Delhi - DPCC",50,0.54,0.74,-0.018,False,no flag: satellite signal too weak this period
-"Vikas Sadan, Gurugram - HSPCB",39,0.53,0.62,-0.02,False,no flag: satellite signal too weak this period
 "Loni, Ghaziabad - UPPCB",46,-0.53,0.59,-0.042,False,no flag: satellite signal too weak this period
+"Vikas Sadan, Gurugram - HSPCB",39,0.53,0.62,-0.02,False,no flag: satellite signal too weak this period
+"DTU, Delhi - CPCB",49,0.5,0.8,0.024,False,no flag: satellite signal too weak this period
 "Sanjay Nagar, Ghaziabad - UPPCB",48,-0.44,0.62,-0.048,False,no flag: satellite signal too weak this period
 "Sonia Vihar, Delhi - DPCC",47,0.41,0.77,-0.003,False,no flag: satellite signal too weak this period
-"Ved Vihar-Loni, Ghaziabad - UPPCB",34,-0.4,0.59,0.013,False,no flag: satellite signal too weak this period
 "Mandir Marg, Delhi - DPCC",46,0.4,0.67,-0.027,False,no flag: satellite signal too weak this period
+"Wazirpur, Delhi - DPCC",51,-0.39,0.71,0.02,False,no flag: satellite signal too weak this period
 "Punjabi Bagh, Delhi - DPCC",48,0.38,0.65,0.02,False,no flag: satellite signal too weak this period
-"Wazirpur, Delhi - DPCC",51,-0.36,0.71,0.02,False,no flag: satellite signal too weak this period
 "Vivek Vihar, Delhi - DPCC",48,0.35,0.67,-0.005,False,no flag: satellite signal too weak this period
 "Bawana, Delhi - DPCC",46,0.34,0.72,0.008,False,no flag: satellite signal too weak this period
-"Major Dhyan Chand National Stadium, Delhi - DPCC",49,-0.31,0.67,0.0,False,no flag: satellite signal too weak this period
+"Major Dhyan Chand National Stadium, Delhi - DPCC",49,-0.31,0.67,-0.0,False,no flag: satellite signal too weak this period
 "Okhla Phase-2, Delhi - DPCC",48,-0.3,0.67,-0.012,False,no flag: satellite signal too weak this period
 "CRRI Mathura Road, Delhi - IITM",47,0.28,0.68,0.015,False,no flag: satellite signal too weak this period
 "Dwarka-Sector 8, Delhi - DPCC ",51,0.26,0.71,-0.007,False,no flag: satellite signal too weak this period
 "Nangloi,Delhi-DPCC",13,-0.23,0.77,-0.01,False,no flag: satellite signal too weak this period
 "Rohini, Delhi - DPCC",49,0.23,0.71,-0.001,False,no flag: satellite signal too weak this period
+"Ved Vihar-Loni, Ghaziabad - UPPCB",37,-0.21,0.54,0.026,False,no flag: satellite signal too weak this period
 "NISE Gwal Pahari, Gurugram - IITM",48,0.2,0.6,0.016,False,no flag: satellite signal too weak this period
 "Ashok Vihar, Delhi - DPCC",46,-0.2,0.67,-0.004,False,no flag: satellite signal too weak this period
 "IIT Delhi, Delhi - IITM",49,0.18,0.67,0.004,False,no flag: satellite signal too weak this period
@@ -54,9 +54,9 @@ station,n_days,median_resid_z,frac_same_sign,trend_z_per_day,flag,reason
 "JNU, Delhi - DPCC",46,0.16,0.52,0.028,False,no flag: satellite signal too weak this period
 "Najafgarh, Delhi - DPCC",51,-0.12,0.59,-0.004,False,no flag: satellite signal too weak this period
 "Mundka, Delhi - DPCC",50,0.07,0.54,0.018,False,no flag: satellite signal too weak this period
-"Patparganj, Delhi - DPCC",49,-0.03,0.53,-0.014,False,no flag: satellite signal too weak this period
-"Alipur, Delhi - DPCC",49,0.03,0.53,0.007,False,no flag: satellite signal too weak this period
-"IHBAS, Dilshad Garden, Delhi - CPCB",47,-0.02,0.51,-0.017,False,no flag: satellite signal too weak this period
+"Patparganj, Delhi - DPCC",49,-0.04,0.55,-0.014,False,no flag: satellite signal too weak this period
+"Alipur, Delhi - DPCC",49,0.02,0.53,0.007,False,no flag: satellite signal too weak this period
+"IHBAS, Dilshad Garden, Delhi - CPCB",47,-0.02,0.51,-0.018,False,no flag: satellite signal too weak this period
 "Burari Crossing, Delhi - IITM",49,0.01,0.51,0.021,False,no flag: satellite signal too weak this period
 "Dr. Karni Singh Shooting Range, Delhi - DPCC",45,-0.0,0.51,-0.002,False,no flag: satellite signal too weak this period
 "Sri Aurobindo Marg, Delhi - DPCC",46,0.0,0.5,-0.006,False,no flag: satellite signal too weak this period
