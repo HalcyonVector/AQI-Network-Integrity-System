@@ -76,3 +76,16 @@ def test_satellite_run_flags_the_station_that_does_not_track_and_gates_a_region_
     flat = pd.DataFrame(rows_a).assign(aod_055=lambda d: rng.normal(1, 0.5, len(d)).clip(0.1))  # satellite unrelated to ground everywhere
     st2, g2 = sat.run(pd.DataFrame(rows_g), flat, groups)
     assert not st2["flag"].any() and bool(g2["gated"].iloc[0])
+
+
+def test_city_daily_matches_city_latest_on_the_latest_day():
+    idx = _hours(48)
+    a = pd.Series(np.linspace(40, 60, 48), index=idx)
+    b = pd.Series(np.linspace(100, 180, 48), index=idx)
+    b.iloc[24:28] = np.nan  # 20 hours on day 2: averaging by hour instead would give a different figure
+    pm = pd.DataFrame({1: a, 2: b, 3: a * 5})
+    master = pd.DataFrame({"openaq_id": [1, 2, 3], "name": list("ABC"), "city": ["Delhi", "Delhi", "X"], "state": ["S"] * 3, "latitude": [1.0] * 3, "longitude": [1.0] * 3})
+    daily = an.city_daily(pm, master, "Delhi")
+    latest = an.city_latest(an.station_status(pm, pd.DataFrame(), master)).set_index("city").loc["Delhi", "pm25"]
+    assert len(daily) == 2 and daily["pm25"].iloc[-1] == latest
+    assert abs(pm.iloc[24:][[1, 2]].mean(axis=1).mean() - latest) > 0.1

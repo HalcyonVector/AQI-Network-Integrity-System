@@ -133,9 +133,11 @@ def reading_html(pm: float | None, day: str) -> str:
 
 
 def season_strip_html(delhi: pd.DataFrame | None, national: pd.DataFrame | None) -> str:
-    """One cell per day for the national median and for Delhi, on the same colour scale; a missing day stays empty."""
+    """One cell per day for the national median and for Delhi, on the same colour scale; a missing day stays empty.
+
+    Delhi is national/delhi_daily.csv, averaged like the city figures above it, so the two agree for the same day."""
     rows = []
-    for label, df, col in (("India, median station", national, "median_pm25"), ("Delhi", delhi, "pm25_delhi")):
+    for label, df, col in (("India, median station", national, "median_pm25"), ("Delhi", delhi, "pm25")):
         if df is not None and col in df and df[col].notna().any():
             d = df.dropna(subset=[col])
             rows.append((label, dict(zip(pd.to_datetime(d["date"]), d[col].astype(float)))))

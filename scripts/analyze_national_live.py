@@ -9,7 +9,7 @@ Reads data/raw/openaq_india_pm_*.parquet and
      routine as the 2015 to 2025 national audit;
   3. summarises the network: per-station status, a national daily level, a city table for the latest day.
 
-Writes data/processed/national/{qc_summary,station_status,national_daily,city_latest}.csv. The raw files carry no
+Writes data/processed/national/{qc_summary,station_status,national_daily,city_latest,delhi_daily}.csv. The raw files carry no
 QC; everything here is derived and can be rebuilt.
 
     python scripts/analyze_national_live.py
@@ -109,6 +109,14 @@ def city_latest(status: pd.DataFrame, min_stations: int = 2) -> pd.DataFrame:
     return g[g["stations"] >= min_stations].sort_values("pm25", ascending=False, ignore_index=True)
 
 
+def city_daily(pm: pd.DataFrame, master: pd.DataFrame, city: str, min_stations: int = 2) -> pd.DataFrame:
+    """One city's level per date: the mean of its station-day means, the same calculation as city_latest."""
+    m = master.dropna(subset=["openaq_id"]).drop_duplicates("openaq_id")
+    ids = set(m.loc[m["city"] == city, "openaq_id"].astype(int))
+    d = daily_summary(pm[[c for c in pm.columns if int(c) in ids]])
+    return d.loc[d["stations"] >= min_stations, ["date", "stations", "mean_pm25"]].rename(columns={"mean_pm25": "pm25"}).reset_index(drop=True)
+
+
 def main() -> int:
     mats = load_matrices()
     if not mats:
@@ -134,6 +142,7 @@ def main() -> int:
     status.to_csv(OUT / "station_status.csv", index=False)
     daily = daily_summary(pm25)
     daily.to_csv(OUT / "national_daily.csv", index=False)
+    city_daily(pm25, master, "Delhi").to_csv(OUT / "delhi_daily.csv", index=False)
     city_latest(status).to_csv(OUT / "city_latest.csv", index=False)
     lv = status["level"].value_counts().to_dict()
     print(f"{len(pm25.columns)} stations, {len(daily)} days; audit levels {lv}; QC removed "
