@@ -8,7 +8,7 @@ Built with Python, pandas, SciPy and xarray on public data (CPCB via data.gov.in
 
 **Live dashboard:** [halcyonvector.github.io/AQI-Network-Integrity-System](https://halcyonvector.github.io/AQI-Network-Integrity-System/) (rebuilt after every scheduled data pull)
 
-![Dashboard header: landmarks from Mumbai, Delhi, Bengaluru, Hyderabad, Chennai and Kolkata, each hazed by its city's latest PM2.5, above the national median, a daily strip for India and Delhi, and the India live map](docs/screenshots/india-live.png)
+![Dashboard header: landmarks from Mumbai, Delhi, Bengaluru, Hyderabad, Chennai and Kolkata, each hazed by its city's latest PM2.5, beside the national median, a daily strip for India and Delhi, and the India live map](docs/screenshots/india-live.png)
 
 ![Stubble replication: per-season partial correlation between smoke exposure and Delhi PM2.5 for 2015 to 2025, with the wind-blind baseline](docs/screenshots/replication.png)
 
@@ -48,7 +48,7 @@ What the data showed, with the dates behind each number (the live pipeline rerun
 
 ### Dashboard
 
-- **A header drawn from the data:** landmarks from six cities, west to east, each fading into haze by its own latest daily PM2.5, beside the national median on CPCB's six categories. A strip below gives every day since late September for India and for Delhi, with missing days left empty. The haze is an illustration, not a visibility estimate.
+- **A header drawn from the data:** landmarks from six cities, west to east, each fading into haze by its own 24-hour PM2.5 in the newest CPCB snapshot, beside the national median from the same snapshot on CPCB's six categories, with the time of the reading. If the snapshot is missing or thin, both fall back to the latest full day from OpenAQ. A strip below gives every full day since late September for India and for Delhi, with missing days left empty. The haze is an illustration, not a visibility estimate.
 - **Six tabs, no JavaScript, India first:** India live (every station in the national feed on a map, the national daily level, the highest cities, neighbour-check health), India history (the 2015 to 2025 audit and the ten Delhi burning seasons), Stations (neighbour-consistency health for every station in India by state, a regional satellite check, then the Delhi NCR detail), then the Delhi NCR deep dive: NCR now (by city, map and ranking), NCR fires (Delhi PM2.5 against regional fire exposure and the weather controls) and Data and pipeline (source freshness, completeness, every station by day, recent runs, what is next). A hidden radio input per tab selects its panel.
 - **Findings next to their caveats.** Each chart carries a note saying what it does not show, and a result the analysis has not produced is shown as "not run yet" instead of being omitted.
 - **One static HTML file with inline SVG,** rebuilt after every data pull and deployed by a GitHub Actions workflow.

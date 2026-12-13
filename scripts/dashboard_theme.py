@@ -1,6 +1,6 @@
 """
 The dashboard's look: a header of landmarks from six cities across India, each fading into haze computed from that
-city's own latest daily PM2.5, a season strip that compares the national median with Delhi, and the style layer the
+city's own 24-hour PM2.5 in the newest CPCB snapshot, a season strip that compares the national median with Delhi, and the style layer the
 rest of the page inherits.
 
 A landmark fades into its horizon colour by 1 - exp(-k * PM2.5 * distance), the same form as light extinction
@@ -21,6 +21,7 @@ import dashboard_national as dn
 LIMIT_24H = 60  # India's 24-hour PM2.5 standard, ug/m3
 CATEGORY = ["Good", "Satisfactory", "Moderate", "Poor", "Very poor", "Severe"]  # CPCB, same breaks as dn.BANDS
 GROUND = "#10151a"
+MIN_SNAPSHOT_STATIONS = 100  # a thinner pull is treated as a partial fetch and not used as the headline
 # PM2.5 -> (top of sky, middle, horizon)
 SKY = [(0, "#12304a", "#2f6685", "#9cc7d1"), (60, "#152b3d", "#44636f", "#c3bf9c"), (120, "#1b2630", "#66594b", "#d0a268"),
        (250, "#211d1d", "#694632", "#b9763f"), (400, "#1c1514", "#533126", "#8d5236")]
@@ -90,7 +91,7 @@ def _cluster(seed: int) -> str:
 
 
 def city_levels(cities: pd.DataFrame | None) -> list[tuple[str, str, str, float | None]]:
-    """(city, landmark, shape, latest daily mean or None) for the six header cities."""
+    """(city, landmark, shape, latest level or None) for the six header cities."""
     vals = {} if cities is None or not {"city", "pm25"} <= set(cities.columns) else dict(zip(cities["city"], cities["pm25"]))
     return [(c, l, d, float(vals[c]) if c in vals and pd.notna(vals[c]) else None) for c, l, d in CITIES]
 
@@ -107,7 +108,7 @@ def panorama_html(cities: pd.DataFrame | None, fallback: float | None) -> tuple[
         body = f'<g fill="none" stroke="{near}" stroke-linejoin="round">{HOWRAH}</g>' if not shape else f'<path d="{shape}" fill="{near}" fill-rule="evenodd"/>'
         val = "no data" if pm is None else f"{pm:.0f}"
         dot = "" if pm is None else f'<i style="background:{dn.band(pm)[0]}"></i>'
-        desc = f"{landmark}, {city}: " + ("no reading for the latest day" if pm is None else f"PM2.5 {pm:.0f} ug/m3, {category(pm)[1]}")
+        desc = f"{landmark}, {city}: " + ("no current reading" if pm is None else f"PM2.5 {pm:.0f} ug/m3, {category(pm)[1]}")
         cells.append(f'<div class="pc" title="{html.escape(desc)}"><svg viewBox="0 0 200 240" role="img" aria-label="{html.escape(desc)}">'
                      f'<path d="{_cluster(i + 3)}" fill="{far}"/>{body}</svg><p>{city}<b>{dot}{val}</b></p></div>')
     top, mid, _ = sky_colours(base)
@@ -135,7 +136,8 @@ def reading_html(pm: float | None, day: str) -> str:
 def season_strip_html(delhi: pd.DataFrame | None, national: pd.DataFrame | None) -> str:
     """One cell per day for the national median and for Delhi, on the same colour scale; a missing day stays empty.
 
-    Delhi is national/delhi_daily.csv, averaged like the city figures above it, so the two agree for the same day."""
+    Delhi is national/delhi_daily.csv, averaged like the city figures above it, so the two agree for the same day
+    whenever the header falls back to the latest full day."""
     rows = []
     for label, df, col in (("India, median station", national, "median_pm25"), ("Delhi", delhi, "pm25")):
         if df is not None and col in df and df[col].notna().any():
@@ -159,12 +161,39 @@ def season_strip_html(delhi: pd.DataFrame | None, national: pd.DataFrame | None)
             f'<div class="s-key">{key}<span><i class="gap"></i>No data</span></div></div>')
 
 
+def snapshot_levels(snap: pd.DataFrame | None) -> tuple[float, pd.Timestamp, pd.DataFrame] | None:
+    """(national median, time of the reading, city means) from the newest CPCB snapshot, or None if it is unusable.
+
+    The feed's PM2.5 is a trailing 24-hour mean, so it can be held against the 24-hour limit. Stations whose last
+    update is over 6 hours behind the newest are dropped, and a city needs at least 2 stations.
+    """
+    if snap is None or not {"city", "last_update", "pm25_ugm3"} <= set(snap.columns):
+        return None
+    d = snap.assign(at=pd.to_datetime(snap["last_update"], format="%d-%m-%Y %H:%M:%S", errors="coerce")).dropna(subset=["at", "pm25_ugm3"])
+    d = d[d["at"] >= d["at"].max() - pd.Timedelta(hours=6)]
+    if len(d) < MIN_SNAPSHOT_STATIONS:
+        return None
+    g = d.groupby("city")["pm25_ugm3"].agg(["mean", "size"])
+    cities = g.loc[g["size"] >= 2, "mean"].rename("pm25").reset_index()
+    return float(d["pm25_ugm3"].median()), d["at"].max(), cities
+
+
 def header_html(logo: str, stamp: str, stats: list[tuple[str, str, str]], delhi: pd.DataFrame | None, national: pd.DataFrame | None,
-                cities: pd.DataFrame | None) -> str:
-    pm, day = None, ""
+                cities: pd.DataFrame | None, snap: pd.DataFrame | None = None) -> str:
+    pm, day, source = None, "", "City daily means in &micro;g/m&sup3; for the latest full day."
+    full_day, note = None, ""
     if national is not None and "median_pm25" in national and national["median_pm25"].notna().any():
         last = national.dropna(subset=["median_pm25"]).sort_values("date").iloc[-1]
-        pm, day = float(last["median_pm25"]), f'{pd.Timestamp(last["date"]):%d %b %Y}'
+        full_day = pd.Timestamp(last["date"])
+        pm, day = float(last["median_pm25"]), f"{full_day:%d %b %Y}"
+        note = f'<p class="s-note">Full days only, to {full_day:%d %b}: OpenAQ publishes them a few days late, so the strip ends before the reading at the top.</p>'
+    now = snapshot_levels(snap)
+    if now is not None and (full_day is None or now[1] >= full_day + pd.Timedelta(days=1)):
+        pm, cities = now[0], now[2]
+        day = f"24 hours to {now[1]:%d %b %Y, %H:%M}"
+        source = "City averages in &micro;g/m&sup3; from the same CPCB snapshot."
+    else:
+        note = ""
     facts = "".join(f'<div class="fact"><b>{html.escape(v)}</b><span>{html.escape(label)}</span><small>{sub}</small></div>' for v, label, sub in stats)
     back, pano = panorama_html(cities, pm)
     return f"""<header class="sky">{back}
@@ -172,8 +201,8 @@ def header_html(logo: str, stamp: str, stats: list[tuple[str, str, str]], delhi:
 <div class="sky-cols"><div><h1>India air&#8209;quality network integrity</h1>
 <p class="sub">Can India&rsquo;s monitoring stations be trusted? Each station&rsquo;s PM2.5 is checked against its neighbours and the satellite record, with Delhi NCR in depth.</p></div>
 {reading_html(pm, day)}</div></div>{pano}</header>
-<div class="wrap ground"><p class="cap">City daily means in &micro;g/m&sup3;. Each landmark fades by its own city&rsquo;s reading; this is an illustration, not a visibility estimate.</p>
-{season_strip_html(delhi, national)}<div class="facts">{facts}</div><p class="stamp">{stamp}</p></div>"""
+<div class="wrap ground"><p class="cap">{source} Each landmark fades by its own city&rsquo;s reading; this is an illustration, not a visibility estimate.</p>
+{season_strip_html(delhi, national)}{note}<div class="facts">{facts}</div><p class="stamp">{stamp}</p></div>"""
 
 
 THEME_CSS = """
@@ -215,6 +244,7 @@ main{padding-top:0}
 .gap{background:repeating-linear-gradient(135deg,rgba(236,225,205,.16) 0 2px,transparent 2px 5px)}
 .s-axis{margin-top:4px}.s-months{position:relative;height:18px;font-size:12px;color:var(--muted)}.s-months span{position:absolute;white-space:nowrap}
 .s-key{display:flex;flex-wrap:wrap;gap:4px 16px;margin:4px 0 0 188px;font-size:12.5px;color:var(--muted)}.s-key span{display:inline-flex;align-items:center;gap:6px}.s-key i{width:12px;height:12px;border-radius:2px}
+.s-note{margin:8px 0 0 188px;font-size:12.5px;color:var(--muted)}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:26px;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
 .fact{padding:16px 18px 15px;border-left:1px solid var(--edge)}.fact:first-child{border-left:0;padding-left:0}
 .fact b{display:block;font:600 34px/1.05 var(--disp);letter-spacing:-.01em}.fact span{display:block;font-size:14px;font-weight:600;margin-top:4px}.fact small{font-size:12.5px;color:var(--muted)}
@@ -237,6 +267,6 @@ main{padding-top:0}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 @media (max-width:760px){.pc p{flex-direction:column;gap:2px;font-size:11px;height:48px;justify-content:flex-start;padding-top:8px}.pano:after{height:48px}.pc b{font-size:16px}.pano .wrap{padding:0 8px}main,.wrap{padding-left:16px;padding-right:16px}.card{padding:22px 16px 18px}.card h2{font-size:23px}
 .brand{margin-bottom:24px}.sky-cols{grid-template-columns:minmax(0,1fr);gap:22px}.r-num{font-size:84px}
-.s-row{grid-template-columns:minmax(0,1fr);gap:5px;margin-top:12px}.s-lab{display:flex;justify-content:space-between;align-items:baseline}.s-axis>div:first-child{display:none}.s-key{margin-left:0}.s-cells{gap:0}
+.s-row{grid-template-columns:minmax(0,1fr);gap:5px;margin-top:12px}.s-lab{display:flex;justify-content:space-between;align-items:baseline}.s-axis>div:first-child{display:none}.s-key,.s-note{margin-left:0}.s-cells{gap:0}
 .fact,.fact:first-child{padding:13px 10px}.fact:first-child{padding-left:0}.fact b{font-size:27px}.fact span{font-size:13px;line-height:1.3}}
 """

@@ -221,8 +221,8 @@ def national_html(snap, status, daily, cities, qc, audit_days: int = 30) -> str:
     return f"""<section class="card" id="indialive"><h2>India, live</h2>
 <p class="muted" style="margin-top:-6px">The same checks as the NCR network, applied to the CPCB stations across the country as they report.</p>
 <div class="split"><div><div class="sub-h">Right now: every station in the national feed</div>{snapshot_map_svg(snap)}</div>
-<div><div class="sub-h">Highest cities on the latest full day</div>{city_table_html(cities, top=10)}
-<div class="note">Cities with at least two stations reporting that day. The hourly record comes from OpenAQ, which publishes about a week late, so its
+<div><div class="sub-h">Highest cities on the latest full day{", " + latest if latest else ""}</div>{city_table_html(cities, top=10)}
+<div class="note">Cities with at least two stations reporting that day. The hourly record comes from OpenAQ, which publishes a few days late, so its
 latest full day is {latest or "not yet known"}.{removed}</div></div></div>
 
 <div class="sub-h">National level by day</div>{daily_line_svg(daily)}

@@ -337,7 +337,7 @@ def stubble_html(daily: pd.DataFrame | None) -> str:
               '<span><i class="sw bar-sw"></i>Fire exposure index (right axis)</span>'
               + ('<span><i class="sw rain-sw"></i>Rain, hanging from the top (mm)</span>' if rain else "") + "</div>")
     return legend + svg + ('<p class="muted">Delhi PM2.5 here is averaged hour by hour across stations, as the stubble test was fixed in advance. '
-                           'The header averages each station&rsquo;s day first, so the two can differ by a few &micro;g/m&sup3;.</p>')
+                           'The daily strip at the top averages each station&rsquo;s day first, so the two can differ by a few &micro;g/m&sup3;.</p>')
 
 
 def hero_stats(today: date, raw_dir: Path = RAW_DIR, proc_dir: Path = PROC_DIR, health: list[dict] | None = None) -> list[tuple[str, str, str]]:
@@ -704,7 +704,8 @@ def render(today: date, raw_dir: Path = RAW_DIR, proc_dir: Path = PROC_DIR) -> s
     nat_cities = pd.read_csv(nat_dir / "city_latest.csv") if (nat_dir / "city_latest.csv").exists() else None
     nat_delhi = pd.read_csv(nat_dir / "delhi_daily.csv") if (nat_dir / "delhi_daily.csv").exists() else None
     nat_qc = pd.read_csv(nat_dir / "qc_summary.csv") if (nat_dir / "qc_summary.csv").exists() else None
-    sec_indialive = dn.national_html(dn.read_snapshot(raw_dir), nat_status, nat_daily, nat_cities, nat_qc)
+    snap = dn.read_snapshot(raw_dir)
+    sec_indialive = dn.national_html(snap, nat_status, nat_daily, nat_cities, nat_qc)
     sec_flow = f"""<section class="card" id="flow"><h2>Is the Delhi NCR data flowing?</h2>
 <div class="scroll">{health_html(health, today)}</div>
 <div class="note"><b>OK</b> = as fresh as that source normally is. <b>GAPS</b> = fresh, but days are missing behind it. <b>STALE / DOWN</b> = nothing new
@@ -754,13 +755,13 @@ station <i>follows the same day-to-day pattern as its peers</i>. Treat every row
 <div class="sub-h">Coming up</div>{ex.countdown_html(today)}
 <div class="sub-h">Recent scheduled runs</div>{ex.run_log_html(LOGS_DIR)}
 <details class="how"><summary>How to read this page</summary>
-<p><b>Sub-index vs concentration.</b> The CPCB feed reports AQI sub-indices; 100 for PM2.5 equals 60 &micro;g/m&sup3;. Charts in &micro;g/m&sup3; come from OpenAQ.</p>
+<p><b>Sub-index vs concentration.</b> The CPCB feed reports AQI sub-indices; 100 for PM2.5 equals 60 &micro;g/m&sup3;. The header and the India map convert them back to a 24-hour concentration; the other charts in &micro;g/m&sup3; come from OpenAQ.</p>
 <p><b>Flags are leads, not verdicts.</b> Every statistical result here is exploratory with a few weeks of data; the README lists the limits and docs/PIPELINE.md every retraction.</p>
 <p><b>Nothing here is a source attribution.</b> The stubble panels show association with fire exposure, not the share of pollution caused by it.</p></details>
 </section>"""
     # Delhi already has its reading under its landmark, so it is not repeated among the facts
     facts = [f for f in hero_stats(today, raw_dir, proc_dir, health) if f[1] != "Delhi PM2.5"]
-    header = theme.header_html(LOGO_SVG, f"Built {today:%d %b %Y}.", facts, nat_delhi, nat_daily, nat_cities)
+    header = theme.header_html(LOGO_SVG, f"Built {today:%d %b %Y}.", facts, nat_delhi, nat_daily, nat_cities, snap)
     body = f"""{banner}
 
 {tabs_html({"flow": sec_flow, "now": sec_now, "fires": sec_fires, "heat": sec_heat, "quality": sec_quality, "health": sec_health, "sat": sec_sat, "ops": sec_ops, "india": history_india, "indialive": sec_indialive, "natstations": dn.national_stations_html(nat_status), "natsat": dn.national_satellite_html(_read("national/satellite_station.csv", proc_dir), _read("national/satellite_groups.csv", proc_dir)), "seasons": history_seasons})}
