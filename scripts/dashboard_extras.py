@@ -21,12 +21,12 @@ NA = '<p class="muted">{}</p>'
 
 # CPCB AQI categories (upper bound of sub-index, colour, name); colours chosen to read on a dark page
 AQI_BANDS = [
-    (50, "#22c55e", "Good"),
-    (100, "#a3e635", "Satisfactory"),
-    (200, "#facc15", "Moderate"),
-    (300, "#fb923c", "Poor"),
-    (400, "#f43f5e", "Very poor"),
-    (10_000, "#c026d3", "Severe"),
+    (50, "#6fbfb2", "Good"),
+    (100, "#a3d2b8", "Satisfactory"),
+    (200, "#dfb277", "Moderate"),
+    (300, "#e09a6b", "Poor"),
+    (400, "#d9897c", "Very poor"),
+    (10_000, "#b0566f", "Severe"),
 ]
 PM25_LIMIT_SUBINDEX = 100  # sub-index 100 == 60 ug/m3, India's 24 h PM2.5 limit
 DRY_DAYS_TARGET = 20  # the circular-shift test needs ~this many rain-free days
@@ -133,10 +133,10 @@ def weather_html(daily: pd.DataFrame | None) -> str:
     dates = [str(x) for x in d["date"]]
     col = lambda c, f=lambda v: v: [None if pd.isna(v) else float(f(v)) for v in d[c]] if c in d else []  # noqa: E731
     cards = [
-        sparkline_card("Boundary-layer height (daily max)", dates, col("blh_delhi_max"), "m", "#38bdf8"),
-        sparkline_card("Temperature (2 m)", dates, col("t2m_delhi", lambda k: k - 273.15), "°C", "#fb923c"),
-        sparkline_card("Wind speed (10 m)", dates, col("wind_delhi"), "m/s", "#a78bfa"),
-        sparkline_card("Rain (area mean)", dates, col("precip_delhi_mm"), "mm", "#22d3ee"),
+        sparkline_card("Boundary-layer height (daily max)", dates, col("blh_delhi_max"), "m", "#7fb2d6"),
+        sparkline_card("Temperature (2 m)", dates, col("t2m_delhi", lambda k: k - 273.15), "°C", "#dfb277"),
+        sparkline_card("Wind speed (10 m)", dates, col("wind_delhi"), "m/s", "#a3d2b8"),
+        sparkline_card("Rain (area mean)", dates, col("precip_delhi_mm"), "mm", "#6fbfb2"),
     ]
     return '<div class="minis">' + "".join(cards) + "</div>"
 
@@ -345,7 +345,7 @@ def completeness_html(filled: pd.DataFrame | None) -> str:
     width, height, ml, mb, mt = 760, 200, 40, 26, 10
     bw = (width - ml - 8) / n
     ph = height - mb - mt
-    colours = {"observed": "#34d399", "filled": "#818cf8", "missing": "#f43f5e"}
+    colours = {"observed": "#6fbfb2", "filled": "#dfb277", "missing": "#b0566f"}
     parts = [f'<svg viewBox="0 0 {width} {height}" class="chart" role="img" aria-label="Data completeness by day">']
     for frac in (0, .5, 1):
         y = mt + ph * (1 - frac)
@@ -366,9 +366,9 @@ def completeness_html(filled: pd.DataFrame | None) -> str:
     stat = lambda k, label, c: f'<div class="stat"><span class="stat-v" style="color:{c}">{tot.get(k, 0) / all_n * 100:.1f}%</span><span class="muted">{label} &middot; {int(tot.get(k, 0)):,} h</span></div>'  # noqa: E731
     extra = (f'<div class="muted">Station-hours by source: ' + ", ".join(f"{_esc(k)} {int(v):,}" for k, v in src.items()) +
              ". Neighbour-filled values carry an expected error of about 24%.</div>")
-    legend = ('<div class="legend"><span><i class="sw" style="background:#34d399"></i>observed</span>'
-              '<span><i class="sw" style="background:#818cf8"></i>gap-filled</span><span><i class="sw" style="background:#f43f5e"></i>still missing</span></div>')
-    return legend + "".join(parts) + '<div class="stats">' + stat("observed", "observed", "#34d399") + stat("filled", "gap-filled", "#818cf8") + stat("missing", "still missing", "#f43f5e") + "</div>" + extra
+    legend = ('<div class="legend"><span><i class="sw" style="background:#6fbfb2"></i>observed</span>'
+              '<span><i class="sw" style="background:#dfb277"></i>gap-filled</span><span><i class="sw" style="background:#b0566f"></i>still missing</span></div>')
+    return legend + "".join(parts) + '<div class="stats">' + stat("observed", "observed", "#6fbfb2") + stat("filled", "gap-filled", "#dfb277") + stat("missing", "still missing", "#b0566f") + "</div>" + extra
 
 
 def diurnal_values(filled: pd.DataFrame | None) -> list[float] | None:

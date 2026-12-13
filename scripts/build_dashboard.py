@@ -28,6 +28,7 @@ import pandas as pd
 import dashboard_extras as ex
 import dashboard_historical as dh
 import dashboard_national as dn
+import dashboard_theme as theme
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = PROJECT_ROOT / "data" / "raw"
@@ -673,8 +674,6 @@ def render(today: date, raw_dir: Path = RAW_DIR, proc_dir: Path = PROC_DIR) -> s
     health = all_source_health(today, raw_dir)
     bad = [r for r in health if r["status"] in ("gaps", "stale", "down", "none")]
     banner = ("" if not bad else '<div class="banner"><b>Attention:</b> ' + html.escape(", ".join(f'{r["name"]} is {r["status"].upper()}' for r in bad)) + ".</div>")
-    tiles = "".join(f'<div class="tile"><div class="v">{html.escape(v)}</div><div class="l">{html.escape(label)}</div><div class="s">{sub}</div></div>'
-                    for v, label, sub in hero_stats(today, raw_dir, proc_dir, health))
     stubble_daily = _read("stubble_transport_daily.csv", proc_dir)
     feed = ex.latest_feed(raw_dir)
     filled = _read("pm25_hourly_filled.csv", proc_dir)
@@ -757,15 +756,10 @@ station <i>follows the same day-to-day pattern as its peers</i>. Treat every row
 <p><b>Flags are leads, not verdicts.</b> Every statistical result here is exploratory with a few weeks of data; the README lists the limits and docs/PIPELINE.md every retraction.</p>
 <p><b>Nothing here is a source attribution.</b> The stubble panels show association with fire exposure, not the share of pollution caused by it.</p></details>
 </section>"""
-    body = f"""
-<header class="hero">
-<div class="brand">{LOGO_SVG}<b class="brand-n">AQI NIS</b></div>
-<h1>India air-quality network integrity</h1>
-<p class="sub">Can India&rsquo;s monitoring stations be trusted? National data health and neighbour checks, with Delhi NCR as the deep dive: weather, satellite and fire evidence.</p>
-<div class="stamp">Generated {today.isoformat()} &middot; static page, no tracking</div>
-<div class="tiles">{tiles}</div>
-</header>
-{banner}
+    # Delhi already has its reading under its landmark, so it is not repeated among the facts
+    facts = [f for f in hero_stats(today, raw_dir, proc_dir, health) if f[1] != "Delhi PM2.5"]
+    header = theme.header_html(LOGO_SVG, f"Built {today:%d %b %Y}.", facts, stubble_daily, nat_daily, nat_cities)
+    body = f"""{banner}
 
 {tabs_html({"flow": sec_flow, "now": sec_now, "fires": sec_fires, "heat": sec_heat, "quality": sec_quality, "health": sec_health, "sat": sec_sat, "ops": sec_ops, "india": history_india, "indialive": sec_indialive, "natstations": dn.national_stations_html(nat_status), "natsat": dn.national_satellite_html(_read("national/satellite_station.csv", proc_dir), _read("national/satellite_groups.csv", proc_dir)), "seasons": history_seasons})}
 
@@ -773,7 +767,7 @@ station <i>follows the same day-to-day pattern as its peers</i>. Treat every row
 """
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<link rel="icon" href="{FAVICON}">'
-            f"<title>India AQI network integrity</title><style>{CSS}{tabs_css()}</style></head><body><main>{body}</main></body></html>")
+            f"<title>India AQI network integrity</title><style>{CSS}{tabs_css()}{theme.THEME_CSS}</style></head><body>{header}<main>{body}</main></body></html>")
 
 
 def main() -> int:
