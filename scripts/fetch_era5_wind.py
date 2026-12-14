@@ -95,7 +95,9 @@ def build_client():
             "CDSAPI_URL and CDSAPI_KEY must be set in .env. See docs/PIPELINE.md 'Component: ERA5 wind' for setup, "
             "including accepting the dataset's Terms of Use on the CDS website (required, can't be done via API)."
         )
-    return cdsapi.Client(url=url, key=key)
+    # No progress bar: if the task hits its time limit while this waits in the CDS queue, the console is gone
+    # and drawing the bar crashed a finished download (13 Dec 2026). Without it the file is still saved.
+    return cdsapi.Client(url=url, key=key, progress=False)
 
 
 def download_wind_nc(client, date: datetime, logger: logging.Logger) -> Path:

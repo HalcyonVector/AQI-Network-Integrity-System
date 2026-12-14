@@ -22,12 +22,36 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry1.outputs.page_url || steps.retry2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # The name carries the attempt number: "Re-run jobs" keeps the first attempt's artifact, and
+      # deploy-pages refuses to choose between two with the same name (13 Dec 2026).
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: dashboard
+      # GitHub sometimes does not list the artifact for a moment after the upload ("Found 0 artifact(s)",
+      # 8, 9 and 13 Dec 2026), so wait first, then retry the deploy alone.
+      - run: sleep 10
       - id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: retry1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+      - if: steps.retry1.outcome == 'failure'
+        run: sleep 90
+      - id: retry2
+        if: steps.retry1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
