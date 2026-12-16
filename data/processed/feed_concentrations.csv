@@ -563,6 +563,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Alipur, Delhi - DPCC",2026-12-16 11:00:00,PM10,282.0,332.0,ug/m3,mean24,False
 "Alipur, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,307.0,129.1,ug/m3,mean24,False
 "Alipur, Delhi - DPCC",2026-12-16 11:00:00,SO2,6.0,4.8,ug/m3,mean24,False
+"Alipur, Delhi - DPCC",2026-12-16 18:00:00,CO,26.0,0.52,mg/m3,mean8,False
+"Alipur, Delhi - DPCC",2026-12-16 18:00:00,NO2,55.0,44.0,ug/m3,mean24,False
+"Alipur, Delhi - DPCC",2026-12-16 18:00:00,OZONE,28.0,28.0,ug/m3,mean8,False
+"Alipur, Delhi - DPCC",2026-12-16 18:00:00,PM10,304.0,353.2,ug/m3,mean24,False
+"Alipur, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,341.0,173.3,ug/m3,mean24,False
+"Alipur, Delhi - DPCC",2026-12-16 18:00:00,SO2,5.0,4.0,ug/m3,mean24,False
 "Anand Vihar, Delhi - DPCC",2026-09-17 01:00:00,CO,95.0,1.9,mg/m3,mean8,False
 "Anand Vihar, Delhi - DPCC",2026-09-17 01:00:00,NO2,34.0,27.2,ug/m3,mean24,False
 "Anand Vihar, Delhi - DPCC",2026-09-17 01:00:00,OZONE,26.0,26.0,ug/m3,mean8,False
@@ -1108,6 +1114,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Anand Vihar, Delhi - DPCC",2026-12-16 11:00:00,PM10,231.0,281.0,ug/m3,mean24,False
 "Anand Vihar, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,251.0,105.3,ug/m3,mean24,False
 "Anand Vihar, Delhi - DPCC",2026-12-16 11:00:00,SO2,23.0,18.4,ug/m3,mean24,False
+"Anand Vihar, Delhi - DPCC",2026-12-16 18:00:00,CO,83.0,1.66,mg/m3,mean8,False
+"Anand Vihar, Delhi - DPCC",2026-12-16 18:00:00,NO2,40.0,32.0,ug/m3,mean24,False
+"Anand Vihar, Delhi - DPCC",2026-12-16 18:00:00,OZONE,60.0,60.0,ug/m3,mean8,False
+"Anand Vihar, Delhi - DPCC",2026-12-16 18:00:00,PM10,239.0,289.0,ug/m3,mean24,False
+"Anand Vihar, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,283.0,114.9,ug/m3,mean24,False
+"Anand Vihar, Delhi - DPCC",2026-12-16 18:00:00,SO2,26.0,20.8,ug/m3,mean24,False
 "Ashok Vihar, Delhi - DPCC",2026-09-17 01:00:00,CO,85.0,1.7,mg/m3,mean8,False
 "Ashok Vihar, Delhi - DPCC",2026-09-17 01:00:00,NO2,31.0,24.8,ug/m3,mean24,False
 "Ashok Vihar, Delhi - DPCC",2026-09-17 01:00:00,OZONE,8.0,8.0,ug/m3,mean8,False
@@ -1664,6 +1676,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Ashok Vihar, Delhi - DPCC",2026-12-16 11:00:00,PM10,272.0,322.0,ug/m3,mean24,False
 "Ashok Vihar, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,353.0,188.9,ug/m3,mean24,False
 "Ashok Vihar, Delhi - DPCC",2026-12-16 11:00:00,SO2,28.0,22.4,ug/m3,mean24,False
+"Ashok Vihar, Delhi - DPCC",2026-12-16 18:00:00,CO,51.0,1.02,mg/m3,mean8,False
+"Ashok Vihar, Delhi - DPCC",2026-12-16 18:00:00,NO2,64.0,51.2,ug/m3,mean24,False
+"Ashok Vihar, Delhi - DPCC",2026-12-16 18:00:00,OZONE,38.0,38.0,ug/m3,mean8,False
+"Ashok Vihar, Delhi - DPCC",2026-12-16 18:00:00,PM10,279.0,329.0,ug/m3,mean24,False
+"Ashok Vihar, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,368.0,208.4,ug/m3,mean24,False
+"Ashok Vihar, Delhi - DPCC",2026-12-16 18:00:00,SO2,31.0,24.8,ug/m3,mean24,False
 "Aya Nagar, Delhi - IITM",2026-09-17 01:00:00,CO,43.0,0.86,mg/m3,mean8,False
 "Aya Nagar, Delhi - IITM",2026-09-17 01:00:00,NO2,14.0,11.2,ug/m3,mean24,False
 "Aya Nagar, Delhi - IITM",2026-09-17 01:00:00,OZONE,15.0,15.0,ug/m3,mean8,False
@@ -2135,6 +2153,11 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Aya Nagar, Delhi - IITM",2026-12-16 11:00:00,OZONE,15.0,15.0,ug/m3,mean8,False
 "Aya Nagar, Delhi - IITM",2026-12-16 11:00:00,PM10,184.0,226.0,ug/m3,mean24,False
 "Aya Nagar, Delhi - IITM",2026-12-16 11:00:00,PM2.5,269.0,110.7,ug/m3,mean24,False
+"Aya Nagar, Delhi - IITM",2026-12-16 18:00:00,CO,27.0,0.54,mg/m3,mean8,False
+"Aya Nagar, Delhi - IITM",2026-12-16 18:00:00,NO2,30.0,24.0,ug/m3,mean24,False
+"Aya Nagar, Delhi - IITM",2026-12-16 18:00:00,OZONE,84.0,84.0,ug/m3,mean8,False
+"Aya Nagar, Delhi - IITM",2026-12-16 18:00:00,PM10,195.0,242.5,ug/m3,mean24,False
+"Aya Nagar, Delhi - IITM",2026-12-16 18:00:00,PM2.5,301.0,121.3,ug/m3,mean24,False
 "Badarpur, Delhi-DPCC",2026-11-07 12:00:00,CO,88.0,1.76,mg/m3,mean8,False
 "Badarpur, Delhi-DPCC",2026-11-07 12:00:00,NO2,34.0,27.2,ug/m3,mean24,False
 "Badarpur, Delhi-DPCC",2026-11-07 12:00:00,OZONE,34.0,34.0,ug/m3,mean8,False
@@ -2377,6 +2400,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Badarpur, Delhi-DPCC",2026-12-16 11:00:00,PM10,165.0,197.5,ug/m3,mean24,False
 "Badarpur, Delhi-DPCC",2026-12-16 11:00:00,PM2.5,227.0,98.1,ug/m3,mean24,False
 "Badarpur, Delhi-DPCC",2026-12-16 11:00:00,SO2,5.0,4.0,ug/m3,mean24,False
+"Badarpur, Delhi-DPCC",2026-12-16 18:00:00,CO,55.0,1.1,mg/m3,mean8,False
+"Badarpur, Delhi-DPCC",2026-12-16 18:00:00,NO2,41.0,32.8,ug/m3,mean24,False
+"Badarpur, Delhi-DPCC",2026-12-16 18:00:00,OZONE,45.0,45.0,ug/m3,mean8,False
+"Badarpur, Delhi-DPCC",2026-12-16 18:00:00,PM10,175.0,212.5,ug/m3,mean24,False
+"Badarpur, Delhi-DPCC",2026-12-16 18:00:00,PM2.5,253.0,105.9,ug/m3,mean24,False
+"Badarpur, Delhi-DPCC",2026-12-16 18:00:00,SO2,6.0,4.8,ug/m3,mean24,False
 "Badarpur,Delhi-DPCC",2026-10-13 16:00:00,CO,36.0,0.72,mg/m3,mean8,False
 "Badarpur,Delhi-DPCC",2026-10-13 16:00:00,NO2,47.0,37.6,ug/m3,mean24,False
 "Badarpur,Delhi-DPCC",2026-10-13 16:00:00,OZONE,67.0,67.0,ug/m3,mean8,False
@@ -3170,6 +3199,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Bawana, Delhi - DPCC",2026-12-16 11:00:00,PM10,232.0,282.0,ug/m3,mean24,False
 "Bawana, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,335.0,165.5,ug/m3,mean24,False
 "Bawana, Delhi - DPCC",2026-12-16 11:00:00,SO2,10.0,8.0,ug/m3,mean24,False
+"Bawana, Delhi - DPCC",2026-12-16 18:00:00,CO,62.0,1.24,mg/m3,mean8,False
+"Bawana, Delhi - DPCC",2026-12-16 18:00:00,NO2,70.0,56.0,ug/m3,mean24,False
+"Bawana, Delhi - DPCC",2026-12-16 18:00:00,OZONE,31.0,31.0,ug/m3,mean8,False
+"Bawana, Delhi - DPCC",2026-12-16 18:00:00,PM10,250.0,300.0,ug/m3,mean24,False
+"Bawana, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,325.0,152.5,ug/m3,mean24,False
+"Bawana, Delhi - DPCC",2026-12-16 18:00:00,SO2,13.0,10.4,ug/m3,mean24,False
 "Burari Crossing, Delhi - IITM",2026-09-17 01:00:00,CO,50.0,1.0,mg/m3,mean8,False
 "Burari Crossing, Delhi - IITM",2026-09-17 01:00:00,NO2,66.0,52.8,ug/m3,mean24,False
 "Burari Crossing, Delhi - IITM",2026-09-17 01:00:00,OZONE,54.0,54.0,ug/m3,mean8,False
@@ -3620,6 +3655,11 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Burari Crossing, Delhi - IITM",2026-12-16 11:00:00,OZONE,7.0,7.0,ug/m3,mean8,False
 "Burari Crossing, Delhi - IITM",2026-12-16 11:00:00,PM10,214.0,264.0,ug/m3,mean24,False
 "Burari Crossing, Delhi - IITM",2026-12-16 11:00:00,PM2.5,279.0,113.7,ug/m3,mean24,False
+"Burari Crossing, Delhi - IITM",2026-12-16 18:00:00,CO,92.0,1.84,mg/m3,mean8,False
+"Burari Crossing, Delhi - IITM",2026-12-16 18:00:00,NO2,25.0,20.0,ug/m3,mean24,False
+"Burari Crossing, Delhi - IITM",2026-12-16 18:00:00,OZONE,22.0,22.0,ug/m3,mean8,False
+"Burari Crossing, Delhi - IITM",2026-12-16 18:00:00,PM10,239.0,289.0,ug/m3,mean24,False
+"Burari Crossing, Delhi - IITM",2026-12-16 18:00:00,PM2.5,327.0,155.1,ug/m3,mean24,False
 "Burari, Delhi-DPCC",2026-11-07 12:00:00,CO,59.0,1.18,mg/m3,mean8,False
 "Burari, Delhi-DPCC",2026-11-07 12:00:00,NO2,46.0,36.8,ug/m3,mean24,False
 "Burari, Delhi-DPCC",2026-11-07 12:00:00,PM10,267.0,317.0,ug/m3,mean24,False
@@ -3858,6 +3898,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Burari, Delhi-DPCC",2026-12-16 11:00:00,PM10,219.0,269.0,ug/m3,mean24,False
 "Burari, Delhi-DPCC",2026-12-16 11:00:00,PM2.5,270.0,111.0,ug/m3,mean24,False
 "Burari, Delhi-DPCC",2026-12-16 11:00:00,SO2,19.0,15.2,ug/m3,mean24,False
+"Burari, Delhi-DPCC",2026-12-16 18:00:00,CO,43.0,0.86,mg/m3,mean8,False
+"Burari, Delhi-DPCC",2026-12-16 18:00:00,NO2,76.0,60.8,ug/m3,mean24,False
+"Burari, Delhi-DPCC",2026-12-16 18:00:00,OZONE,37.0,37.0,ug/m3,mean8,False
+"Burari, Delhi-DPCC",2026-12-16 18:00:00,PM10,241.0,291.0,ug/m3,mean24,False
+"Burari, Delhi-DPCC",2026-12-16 18:00:00,PM2.5,302.0,122.6,ug/m3,mean24,False
+"Burari, Delhi-DPCC",2026-12-16 18:00:00,SO2,20.0,16.0,ug/m3,mean24,False
 "Burari,Delhi-DPCC",2026-10-13 16:00:00,CO,41.0,0.82,mg/m3,mean8,False
 "Burari,Delhi-DPCC",2026-10-13 16:00:00,NO2,45.0,36.0,ug/m3,mean24,False
 "Burari,Delhi-DPCC",2026-10-13 16:00:00,OZONE,76.0,76.0,ug/m3,mean8,False
@@ -4545,6 +4591,11 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "CRRI Mathura Road, Delhi - IITM",2026-12-16 11:00:00,OZONE,12.0,12.0,ug/m3,mean8,False
 "CRRI Mathura Road, Delhi - IITM",2026-12-16 11:00:00,PM10,300.0,350.0,ug/m3,mean24,False
 "CRRI Mathura Road, Delhi - IITM",2026-12-16 11:00:00,PM2.5,281.0,114.3,ug/m3,mean24,False
+"CRRI Mathura Road, Delhi - IITM",2026-12-16 18:00:00,CO,21.0,0.42,mg/m3,mean8,False
+"CRRI Mathura Road, Delhi - IITM",2026-12-16 18:00:00,NO2,13.0,10.4,ug/m3,mean24,False
+"CRRI Mathura Road, Delhi - IITM",2026-12-16 18:00:00,OZONE,83.0,83.0,ug/m3,mean8,False
+"CRRI Mathura Road, Delhi - IITM",2026-12-16 18:00:00,PM10,303.0,352.4,ug/m3,mean24,False
+"CRRI Mathura Road, Delhi - IITM",2026-12-16 18:00:00,PM2.5,299.0,119.7,ug/m3,mean24,False
 "Cantonment Area, Delhi - DPCC",2026-09-17 01:00:00,CO,55.0,1.1,mg/m3,mean8,False
 "Cantonment Area, Delhi - DPCC",2026-09-17 01:00:00,NO2,8.0,6.4,ug/m3,mean24,False
 "Cantonment Area, Delhi - DPCC",2026-09-17 01:00:00,OZONE,7.0,7.0,ug/m3,mean8,False
@@ -5082,6 +5133,10 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Cantonment Area, Delhi - DPCC",2026-12-16 11:00:00,PM10,122.0,133.0,ug/m3,mean24,False
 "Cantonment Area, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,199.0,89.7,ug/m3,mean24,False
 "Cantonment Area, Delhi - DPCC",2026-12-16 11:00:00,SO2,4.0,3.2,ug/m3,mean24,False
+"Cantonment Area, Delhi - DPCC",2026-12-16 18:00:00,CO,90.0,1.8,mg/m3,mean8,False
+"Cantonment Area, Delhi - DPCC",2026-12-16 18:00:00,NO2,85.0,68.0,ug/m3,mean24,False
+"Cantonment Area, Delhi - DPCC",2026-12-16 18:00:00,OZONE,4.0,4.0,ug/m3,mean8,False
+"Cantonment Area, Delhi - DPCC",2026-12-16 18:00:00,SO2,5.0,4.0,ug/m3,mean24,False
 "Chandni Chowk, Delhi - IITM",2026-09-17 01:00:00,CO,70.0,1.4,mg/m3,mean8,False
 "Chandni Chowk, Delhi - IITM",2026-09-17 01:00:00,NO2,34.0,27.2,ug/m3,mean24,False
 "Chandni Chowk, Delhi - IITM",2026-09-17 01:00:00,OZONE,15.0,15.0,ug/m3,mean8,False
@@ -5637,6 +5692,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Chandni Chowk, Delhi - IITM",2026-12-16 11:00:00,PM10,248.0,298.0,ug/m3,mean24,False
 "Chandni Chowk, Delhi - IITM",2026-12-16 11:00:00,PM2.5,271.0,111.3,ug/m3,mean24,False
 "Chandni Chowk, Delhi - IITM",2026-12-16 11:00:00,SO2,16.0,12.8,ug/m3,mean24,False
+"Chandni Chowk, Delhi - IITM",2026-12-16 18:00:00,CO,112.0,2.96,mg/m3,mean8,False
+"Chandni Chowk, Delhi - IITM",2026-12-16 18:00:00,NO2,53.0,42.4,ug/m3,mean24,False
+"Chandni Chowk, Delhi - IITM",2026-12-16 18:00:00,OZONE,11.0,11.0,ug/m3,mean8,False
+"Chandni Chowk, Delhi - IITM",2026-12-16 18:00:00,PM10,254.0,304.0,ug/m3,mean24,False
+"Chandni Chowk, Delhi - IITM",2026-12-16 18:00:00,PM2.5,283.0,114.9,ug/m3,mean24,False
+"Chandni Chowk, Delhi - IITM",2026-12-16 18:00:00,SO2,15.0,12.0,ug/m3,mean24,False
 "Chhawla, Delhi-DPCC",2026-11-07 12:00:00,CO,89.0,1.78,mg/m3,mean8,False
 "Chhawla, Delhi-DPCC",2026-11-07 12:00:00,NO2,9.0,7.2,ug/m3,mean24,False
 "Chhawla, Delhi-DPCC",2026-11-07 12:00:00,OZONE,16.0,16.0,ug/m3,mean8,False
@@ -5888,6 +5949,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Chhawla, Delhi-DPCC",2026-12-16 11:00:00,PM10,183.0,224.5,ug/m3,mean24,False
 "Chhawla, Delhi-DPCC",2026-12-16 11:00:00,PM2.5,216.0,94.8,ug/m3,mean24,False
 "Chhawla, Delhi-DPCC",2026-12-16 11:00:00,SO2,8.0,6.4,ug/m3,mean24,False
+"Chhawla, Delhi-DPCC",2026-12-16 18:00:00,CO,55.0,1.1,mg/m3,mean8,False
+"Chhawla, Delhi-DPCC",2026-12-16 18:00:00,NO2,29.0,23.2,ug/m3,mean24,False
+"Chhawla, Delhi-DPCC",2026-12-16 18:00:00,OZONE,139.0,126.52,ug/m3,mean8,False
+"Chhawla, Delhi-DPCC",2026-12-16 18:00:00,PM10,199.0,248.5,ug/m3,mean24,False
+"Chhawla, Delhi-DPCC",2026-12-16 18:00:00,PM2.5,250.0,105.0,ug/m3,mean24,False
+"Chhawla, Delhi-DPCC",2026-12-16 18:00:00,SO2,10.0,8.0,ug/m3,mean24,False
 "Chhawla,Delhi-DPCC",2026-10-13 16:00:00,CO,54.0,1.08,mg/m3,mean8,False
 "Chhawla,Delhi-DPCC",2026-10-13 16:00:00,NO2,10.0,8.0,ug/m3,mean24,False
 "Chhawla,Delhi-DPCC",2026-10-13 16:00:00,OZONE,65.0,65.0,ug/m3,mean8,False
@@ -6635,6 +6702,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Commonwealth Sports Complex, Delhi - DPCC",2026-12-16 11:00:00,PM10,149.0,173.5,ug/m3,mean24,False
 "Commonwealth Sports Complex, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,243.0,102.9,ug/m3,mean24,False
 "Commonwealth Sports Complex, Delhi - DPCC",2026-12-16 11:00:00,SO2,8.0,6.4,ug/m3,mean24,False
+"Commonwealth Sports Complex, Delhi - DPCC",2026-12-16 18:00:00,CO,64.0,1.28,mg/m3,mean8,False
+"Commonwealth Sports Complex, Delhi - DPCC",2026-12-16 18:00:00,NO2,75.0,60.0,ug/m3,mean24,False
+"Commonwealth Sports Complex, Delhi - DPCC",2026-12-16 18:00:00,OZONE,66.0,66.0,ug/m3,mean8,False
+"Commonwealth Sports Complex, Delhi - DPCC",2026-12-16 18:00:00,PM10,165.0,197.5,ug/m3,mean24,False
+"Commonwealth Sports Complex, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,264.0,109.2,ug/m3,mean24,False
+"Commonwealth Sports Complex, Delhi - DPCC",2026-12-16 18:00:00,SO2,8.0,6.4,ug/m3,mean24,False
 "DTU, Delhi - CPCB",2026-09-17 01:00:00,CO,21.0,0.42,mg/m3,mean8,False
 "DTU, Delhi - CPCB",2026-09-17 01:00:00,NO2,18.0,14.4,ug/m3,mean24,False
 "DTU, Delhi - CPCB",2026-09-17 01:00:00,OZONE,27.0,27.0,ug/m3,mean8,False
@@ -7200,6 +7273,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "DTU, Delhi - CPCB",2026-12-16 11:00:00,PM10,199.0,248.5,ug/m3,mean24,False
 "DTU, Delhi - CPCB",2026-12-16 11:00:00,PM2.5,324.0,151.2,ug/m3,mean24,False
 "DTU, Delhi - CPCB",2026-12-16 11:00:00,SO2,12.0,9.6,ug/m3,mean24,False
+"DTU, Delhi - CPCB",2026-12-16 18:00:00,CO,38.0,0.76,mg/m3,mean8,False
+"DTU, Delhi - CPCB",2026-12-16 18:00:00,NO2,33.0,26.4,ug/m3,mean24,False
+"DTU, Delhi - CPCB",2026-12-16 18:00:00,OZONE,18.0,18.0,ug/m3,mean8,False
+"DTU, Delhi - CPCB",2026-12-16 18:00:00,PM10,218.0,268.0,ug/m3,mean24,False
+"DTU, Delhi - CPCB",2026-12-16 18:00:00,PM2.5,358.0,195.4,ug/m3,mean24,False
+"DTU, Delhi - CPCB",2026-12-16 18:00:00,SO2,12.0,9.6,ug/m3,mean24,False
 "Dasna Dehat, Ghaziabad-UPPCB",2026-11-12 19:00:00,CO,79.0,1.58,mg/m3,mean8,False
 "Dasna Dehat, Ghaziabad-UPPCB",2026-11-12 19:00:00,OZONE,7.0,7.0,ug/m3,mean8,False
 "Dasna Dehat, Ghaziabad-UPPCB",2026-11-13 22:00:00,CO,112.0,2.96,mg/m3,mean8,False
@@ -7343,6 +7422,11 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Dasna Dehat, Ghaziabad-UPPCB",2026-12-16 11:00:00,OZONE,25.0,25.0,ug/m3,mean8,False
 "Dasna Dehat, Ghaziabad-UPPCB",2026-12-16 11:00:00,PM10,208.0,258.0,ug/m3,mean24,False
 "Dasna Dehat, Ghaziabad-UPPCB",2026-12-16 11:00:00,PM2.5,271.0,111.3,ug/m3,mean24,False
+"Dasna Dehat, Ghaziabad-UPPCB",2026-12-16 18:00:00,CO,49.0,0.98,mg/m3,mean8,False
+"Dasna Dehat, Ghaziabad-UPPCB",2026-12-16 18:00:00,NO2,89.0,71.2,ug/m3,mean24,False
+"Dasna Dehat, Ghaziabad-UPPCB",2026-12-16 18:00:00,OZONE,101.0,100.68,ug/m3,mean8,False
+"Dasna Dehat, Ghaziabad-UPPCB",2026-12-16 18:00:00,PM10,225.0,275.0,ug/m3,mean24,False
+"Dasna Dehat, Ghaziabad-UPPCB",2026-12-16 18:00:00,PM2.5,309.0,131.7,ug/m3,mean24,False
 "Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-09-17 01:00:00,CO,56.0,1.12,mg/m3,mean8,False
 "Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-09-17 01:00:00,NO2,30.0,24.0,ug/m3,mean24,False
 "Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-09-17 01:00:00,OZONE,13.0,13.0,ug/m3,mean8,False
@@ -7904,6 +7988,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-12-16 11:00:00,PM10,202.0,252.0,ug/m3,mean24,False
 "Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,284.0,115.2,ug/m3,mean24,False
 "Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-12-16 11:00:00,SO2,12.0,9.6,ug/m3,mean24,False
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-12-16 18:00:00,CO,43.0,0.86,mg/m3,mean8,False
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-12-16 18:00:00,NO2,41.0,32.8,ug/m3,mean24,False
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-12-16 18:00:00,OZONE,61.0,61.0,ug/m3,mean8,False
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-12-16 18:00:00,PM10,214.0,264.0,ug/m3,mean24,False
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,323.0,149.9,ug/m3,mean24,False
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",2026-12-16 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Dwarka-Sector 8, Delhi - DPCC",2026-09-17 01:00:00,CO,28.0,0.56,mg/m3,mean8,False
 "Dwarka-Sector 8, Delhi - DPCC",2026-09-17 01:00:00,NO2,32.0,25.6,ug/m3,mean24,False
 "Dwarka-Sector 8, Delhi - DPCC",2026-09-17 01:00:00,OZONE,20.0,20.0,ug/m3,mean8,False
@@ -8469,6 +8559,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Dwarka-Sector 8, Delhi - DPCC",2026-12-16 11:00:00,PM10,249.0,299.0,ug/m3,mean24,False
 "Dwarka-Sector 8, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,298.0,119.4,ug/m3,mean24,False
 "Dwarka-Sector 8, Delhi - DPCC",2026-12-16 11:00:00,SO2,10.0,8.0,ug/m3,mean24,False
+"Dwarka-Sector 8, Delhi - DPCC",2026-12-16 18:00:00,CO,65.0,1.3,mg/m3,mean8,False
+"Dwarka-Sector 8, Delhi - DPCC",2026-12-16 18:00:00,NO2,88.0,70.4,ug/m3,mean24,False
+"Dwarka-Sector 8, Delhi - DPCC",2026-12-16 18:00:00,OZONE,43.0,43.0,ug/m3,mean8,False
+"Dwarka-Sector 8, Delhi - DPCC",2026-12-16 18:00:00,PM10,266.0,316.0,ug/m3,mean24,False
+"Dwarka-Sector 8, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,333.0,162.9,ug/m3,mean24,False
+"Dwarka-Sector 8, Delhi - DPCC",2026-12-16 18:00:00,SO2,9.0,7.2,ug/m3,mean24,False
 "Ghoga ,Delhi-DPCC",2026-10-13 16:00:00,CO,24.0,0.48,mg/m3,mean8,False
 "Ghoga ,Delhi-DPCC",2026-10-13 16:00:00,NO2,18.0,14.4,ug/m3,mean24,False
 "Ghoga ,Delhi-DPCC",2026-10-13 16:00:00,OZONE,103.0,102.04,ug/m3,mean8,False
@@ -8953,6 +9049,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Ghoga, Delhi-DPCC",2026-12-16 11:00:00,PM10,247.0,297.0,ug/m3,mean24,False
 "Ghoga, Delhi-DPCC",2026-12-16 11:00:00,PM2.5,183.0,84.9,ug/m3,mean24,False
 "Ghoga, Delhi-DPCC",2026-12-16 11:00:00,SO2,10.0,8.0,ug/m3,mean24,False
+"Ghoga, Delhi-DPCC",2026-12-16 18:00:00,CO,65.0,1.3,mg/m3,mean8,False
+"Ghoga, Delhi-DPCC",2026-12-16 18:00:00,NO2,33.0,26.4,ug/m3,mean24,False
+"Ghoga, Delhi-DPCC",2026-12-16 18:00:00,OZONE,52.0,52.0,ug/m3,mean8,False
+"Ghoga, Delhi-DPCC",2026-12-16 18:00:00,PM10,259.0,309.0,ug/m3,mean24,False
+"Ghoga, Delhi-DPCC",2026-12-16 18:00:00,PM2.5,213.0,93.9,ug/m3,mean24,False
+"Ghoga, Delhi-DPCC",2026-12-16 18:00:00,SO2,11.0,8.8,ug/m3,mean24,False
 "Ghummanhera ,Delhi-DPCC",2026-10-13 16:00:00,CO,85.0,1.7,mg/m3,mean8,False
 "Ghummanhera ,Delhi-DPCC",2026-10-13 16:00:00,NO2,49.0,39.2,ug/m3,mean24,False
 "Ghummanhera ,Delhi-DPCC",2026-10-13 16:00:00,OZONE,99.0,99.0,ug/m3,mean8,False
@@ -9373,6 +9475,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Ghummanhera, Delhi-DPCC",2026-12-16 11:00:00,PM10,151.0,176.5,ug/m3,mean24,False
 "Ghummanhera, Delhi-DPCC",2026-12-16 11:00:00,PM2.5,185.0,85.5,ug/m3,mean24,False
 "Ghummanhera, Delhi-DPCC",2026-12-16 11:00:00,SO2,6.0,4.8,ug/m3,mean24,False
+"Ghummanhera, Delhi-DPCC",2026-12-16 18:00:00,CO,109.0,2.72,mg/m3,mean8,False
+"Ghummanhera, Delhi-DPCC",2026-12-16 18:00:00,NO2,66.0,52.8,ug/m3,mean24,False
+"Ghummanhera, Delhi-DPCC",2026-12-16 18:00:00,OZONE,31.0,31.0,ug/m3,mean8,False
+"Ghummanhera, Delhi-DPCC",2026-12-16 18:00:00,PM10,158.0,187.0,ug/m3,mean24,False
+"Ghummanhera, Delhi-DPCC",2026-12-16 18:00:00,PM2.5,210.0,93.0,ug/m3,mean24,False
+"Ghummanhera, Delhi-DPCC",2026-12-16 18:00:00,SO2,8.0,6.4,ug/m3,mean24,False
 "Govindpuram, Ghaziabad - UPPCB",2026-09-17 01:00:00,CO,45.0,0.9,mg/m3,mean8,False
 "Govindpuram, Ghaziabad - UPPCB",2026-09-17 01:00:00,NO2,58.0,46.4,ug/m3,mean24,False
 "Govindpuram, Ghaziabad - UPPCB",2026-09-17 01:00:00,OZONE,30.0,30.0,ug/m3,mean8,False
@@ -9920,6 +10028,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Govindpuram, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM10,83.0,83.0,ug/m3,mean24,False
 "Govindpuram, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM2.5,92.0,55.2,ug/m3,mean24,False
 "Govindpuram, Ghaziabad - UPPCB",2026-12-16 11:00:00,SO2,10.0,8.0,ug/m3,mean24,False
+"Govindpuram, Ghaziabad - UPPCB",2026-12-16 18:00:00,CO,52.0,1.04,mg/m3,mean8,False
+"Govindpuram, Ghaziabad - UPPCB",2026-12-16 18:00:00,NO2,127.0,107.0,ug/m3,mean24,False
+"Govindpuram, Ghaziabad - UPPCB",2026-12-16 18:00:00,OZONE,48.0,48.0,ug/m3,mean8,False
+"Govindpuram, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM10,94.0,94.0,ug/m3,mean24,False
+"Govindpuram, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM2.5,105.0,61.5,ug/m3,mean24,False
+"Govindpuram, Ghaziabad - UPPCB",2026-12-16 18:00:00,SO2,13.0,10.4,ug/m3,mean24,False
 "IGI Airport (T3), Delhi - IITM",2026-09-19 00:00:00,CO,29.0,0.58,mg/m3,mean8,False
 "IGI Airport (T3), Delhi - IITM",2026-09-19 00:00:00,OZONE,104.0,102.72,ug/m3,mean8,False
 "IGI Airport (T3), Delhi - IITM",2026-09-19 11:00:00,CO,40.0,0.8,mg/m3,mean8,False
@@ -10364,6 +10478,11 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "IGI Airport (T3), Delhi - IITM",2026-12-16 11:00:00,OZONE,13.0,13.0,ug/m3,mean8,False
 "IGI Airport (T3), Delhi - IITM",2026-12-16 11:00:00,PM10,251.0,301.0,ug/m3,mean24,False
 "IGI Airport (T3), Delhi - IITM",2026-12-16 11:00:00,PM2.5,277.0,113.1,ug/m3,mean24,False
+"IGI Airport (T3), Delhi - IITM",2026-12-16 18:00:00,CO,42.0,0.84,mg/m3,mean8,False
+"IGI Airport (T3), Delhi - IITM",2026-12-16 18:00:00,NO2,61.0,48.8,ug/m3,mean24,False
+"IGI Airport (T3), Delhi - IITM",2026-12-16 18:00:00,OZONE,79.0,79.0,ug/m3,mean8,False
+"IGI Airport (T3), Delhi - IITM",2026-12-16 18:00:00,PM10,224.0,274.0,ug/m3,mean24,False
+"IGI Airport (T3), Delhi - IITM",2026-12-16 18:00:00,PM2.5,254.0,106.2,ug/m3,mean24,False
 "IGNOU_Maidan Garhi, Delhi - DPCC",2026-09-17 01:00:00,CO,62.0,1.24,mg/m3,mean8,False
 "IGNOU_Maidan Garhi, Delhi - DPCC",2026-09-17 01:00:00,NO2,19.0,15.2,ug/m3,mean24,False
 "IGNOU_Maidan Garhi, Delhi - DPCC",2026-09-17 01:00:00,OZONE,7.0,7.0,ug/m3,mean8,False
@@ -10910,6 +11029,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "IGNOU_Maidan Garhi, Delhi - DPCC",2026-12-16 11:00:00,PM10,228.0,278.0,ug/m3,mean24,False
 "IGNOU_Maidan Garhi, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,242.0,102.6,ug/m3,mean24,False
 "IGNOU_Maidan Garhi, Delhi - DPCC",2026-12-16 11:00:00,SO2,6.0,4.8,ug/m3,mean24,False
+"IGNOU_Maidan Garhi, Delhi - DPCC",2026-12-16 18:00:00,CO,40.0,0.8,mg/m3,mean8,False
+"IGNOU_Maidan Garhi, Delhi - DPCC",2026-12-16 18:00:00,NO2,50.0,40.0,ug/m3,mean24,False
+"IGNOU_Maidan Garhi, Delhi - DPCC",2026-12-16 18:00:00,OZONE,108.0,105.44,ug/m3,mean8,False
+"IGNOU_Maidan Garhi, Delhi - DPCC",2026-12-16 18:00:00,PM10,237.0,287.0,ug/m3,mean24,False
+"IGNOU_Maidan Garhi, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,268.0,110.4,ug/m3,mean24,False
+"IGNOU_Maidan Garhi, Delhi - DPCC",2026-12-16 18:00:00,SO2,8.0,6.4,ug/m3,mean24,False
 "IHBAS, Dilshad Garden, Delhi - CPCB",2026-09-17 01:00:00,CO,43.0,0.86,mg/m3,mean8,False
 "IHBAS, Dilshad Garden, Delhi - CPCB",2026-09-17 01:00:00,NO2,50.0,40.0,ug/m3,mean24,False
 "IHBAS, Dilshad Garden, Delhi - CPCB",2026-09-17 01:00:00,OZONE,11.0,11.0,ug/m3,mean8,False
@@ -11445,6 +11570,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "IHBAS, Dilshad Garden, Delhi - CPCB",2026-12-16 11:00:00,PM10,119.0,128.5,ug/m3,mean24,False
 "IHBAS, Dilshad Garden, Delhi - CPCB",2026-12-16 11:00:00,PM2.5,178.0,83.4,ug/m3,mean24,False
 "IHBAS, Dilshad Garden, Delhi - CPCB",2026-12-16 11:00:00,SO2,7.0,5.6,ug/m3,mean24,False
+"IHBAS, Dilshad Garden, Delhi - CPCB",2026-12-16 18:00:00,CO,36.0,0.72,mg/m3,mean8,False
+"IHBAS, Dilshad Garden, Delhi - CPCB",2026-12-16 18:00:00,NO2,27.0,21.6,ug/m3,mean24,False
+"IHBAS, Dilshad Garden, Delhi - CPCB",2026-12-16 18:00:00,OZONE,22.0,22.0,ug/m3,mean8,False
+"IHBAS, Dilshad Garden, Delhi - CPCB",2026-12-16 18:00:00,PM10,126.0,139.0,ug/m3,mean24,False
+"IHBAS, Dilshad Garden, Delhi - CPCB",2026-12-16 18:00:00,PM2.5,191.0,87.3,ug/m3,mean24,False
+"IHBAS, Dilshad Garden, Delhi - CPCB",2026-12-16 18:00:00,SO2,7.0,5.6,ug/m3,mean24,False
 "IIT Delhi, Delhi - IITM",2026-09-17 01:00:00,CO,61.0,1.22,mg/m3,mean8,False
 "IIT Delhi, Delhi - IITM",2026-09-17 01:00:00,NO2,20.0,16.0,ug/m3,mean24,False
 "IIT Delhi, Delhi - IITM",2026-09-17 01:00:00,OZONE,29.0,29.0,ug/m3,mean8,False
@@ -11904,6 +12035,11 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "IIT Delhi, Delhi - IITM",2026-12-16 11:00:00,OZONE,10.0,10.0,ug/m3,mean8,False
 "IIT Delhi, Delhi - IITM",2026-12-16 11:00:00,PM10,181.0,221.5,ug/m3,mean24,False
 "IIT Delhi, Delhi - IITM",2026-12-16 11:00:00,PM2.5,252.0,105.6,ug/m3,mean24,False
+"IIT Delhi, Delhi - IITM",2026-12-16 18:00:00,CO,38.0,0.76,mg/m3,mean8,False
+"IIT Delhi, Delhi - IITM",2026-12-16 18:00:00,NO2,44.0,35.2,ug/m3,mean24,False
+"IIT Delhi, Delhi - IITM",2026-12-16 18:00:00,OZONE,41.0,41.0,ug/m3,mean8,False
+"IIT Delhi, Delhi - IITM",2026-12-16 18:00:00,PM10,200.0,250.0,ug/m3,mean24,False
+"IIT Delhi, Delhi - IITM",2026-12-16 18:00:00,PM2.5,283.0,114.9,ug/m3,mean24,False
 "IMD Lodhi Road, Delhi - IITM",2026-09-17 01:00:00,CO,36.0,0.72,mg/m3,mean8,False
 "IMD Lodhi Road, Delhi - IITM",2026-09-17 01:00:00,NO2,20.0,16.0,ug/m3,mean24,False
 "IMD Lodhi Road, Delhi - IITM",2026-09-17 01:00:00,OZONE,23.0,23.0,ug/m3,mean8,False
@@ -12370,6 +12506,11 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "IMD Lodhi Road, Delhi - IITM",2026-12-16 11:00:00,OZONE,17.0,17.0,ug/m3,mean8,False
 "IMD Lodhi Road, Delhi - IITM",2026-12-16 11:00:00,PM10,154.0,181.0,ug/m3,mean24,False
 "IMD Lodhi Road, Delhi - IITM",2026-12-16 11:00:00,PM2.5,186.0,85.8,ug/m3,mean24,False
+"IMD Lodhi Road, Delhi - IITM",2026-12-16 18:00:00,CO,35.0,0.7,mg/m3,mean8,False
+"IMD Lodhi Road, Delhi - IITM",2026-12-16 18:00:00,NO2,37.0,29.6,ug/m3,mean24,False
+"IMD Lodhi Road, Delhi - IITM",2026-12-16 18:00:00,OZONE,139.0,126.52,ug/m3,mean8,False
+"IMD Lodhi Road, Delhi - IITM",2026-12-16 18:00:00,PM10,162.0,193.0,ug/m3,mean24,False
+"IMD Lodhi Road, Delhi - IITM",2026-12-16 18:00:00,PM2.5,217.0,95.1,ug/m3,mean24,False
 "ITO, Delhi - CPCB",2026-09-17 01:00:00,CO,78.0,1.56,mg/m3,mean8,False
 "ITO, Delhi - CPCB",2026-09-17 01:00:00,NO2,59.0,47.2,ug/m3,mean24,False
 "ITO, Delhi - CPCB",2026-09-17 01:00:00,OZONE,14.0,14.0,ug/m3,mean8,False
@@ -12834,6 +12975,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "ITO, Delhi - CPCB",2026-12-16 11:00:00,PM10,168.0,202.0,ug/m3,mean24,False
 "ITO, Delhi - CPCB",2026-12-16 11:00:00,PM2.5,302.0,122.6,ug/m3,mean24,False
 "ITO, Delhi - CPCB",2026-12-16 11:00:00,SO2,28.0,22.4,ug/m3,mean24,False
+"ITO, Delhi - CPCB",2026-12-16 18:00:00,CO,80.0,1.6,mg/m3,mean8,False
+"ITO, Delhi - CPCB",2026-12-16 18:00:00,NO2,53.0,42.4,ug/m3,mean24,False
+"ITO, Delhi - CPCB",2026-12-16 18:00:00,OZONE,69.0,69.0,ug/m3,mean8,False
+"ITO, Delhi - CPCB",2026-12-16 18:00:00,PM10,180.0,220.0,ug/m3,mean24,False
+"ITO, Delhi - CPCB",2026-12-16 18:00:00,PM2.5,323.0,149.9,ug/m3,mean24,False
+"ITO, Delhi - CPCB",2026-12-16 18:00:00,SO2,27.0,21.6,ug/m3,mean24,False
 "Indirapuram, Ghaziabad - UPPCB",2026-09-17 01:00:00,CO,9.0,0.18,mg/m3,mean8,False
 "Indirapuram, Ghaziabad - UPPCB",2026-09-17 01:00:00,NO2,32.0,25.6,ug/m3,mean24,False
 "Indirapuram, Ghaziabad - UPPCB",2026-09-17 01:00:00,OZONE,26.0,26.0,ug/m3,mean8,False
@@ -13919,6 +14066,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "JNU, Delhi - DPCC",2026-12-16 11:00:00,PM10,149.0,173.5,ug/m3,mean24,False
 "JNU, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,216.0,94.8,ug/m3,mean24,False
 "JNU, Delhi - DPCC",2026-12-16 11:00:00,SO2,2.0,1.6,ug/m3,mean24,False
+"JNU, Delhi - DPCC",2026-12-16 18:00:00,CO,66.0,1.32,mg/m3,mean8,False
+"JNU, Delhi - DPCC",2026-12-16 18:00:00,NO2,69.0,55.2,ug/m3,mean24,False
+"JNU, Delhi - DPCC",2026-12-16 18:00:00,OZONE,22.0,22.0,ug/m3,mean8,False
+"JNU, Delhi - DPCC",2026-12-16 18:00:00,PM10,161.0,191.5,ug/m3,mean24,False
+"JNU, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,247.0,104.1,ug/m3,mean24,False
+"JNU, Delhi - DPCC",2026-12-16 18:00:00,SO2,2.0,1.6,ug/m3,mean24,False
 "Jahangirpuri, Delhi - DPCC",2026-09-17 01:00:00,CO,39.0,0.78,mg/m3,mean8,False
 "Jahangirpuri, Delhi - DPCC",2026-09-17 01:00:00,NO2,27.0,21.6,ug/m3,mean24,False
 "Jahangirpuri, Delhi - DPCC",2026-09-17 01:00:00,OZONE,7.0,7.0,ug/m3,mean8,False
@@ -14460,6 +14613,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Jahangirpuri, Delhi - DPCC",2026-12-16 11:00:00,PM10,292.0,342.0,ug/m3,mean24,False
 "Jahangirpuri, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,355.0,191.5,ug/m3,mean24,False
 "Jahangirpuri, Delhi - DPCC",2026-12-16 11:00:00,SO2,19.0,15.2,ug/m3,mean24,False
+"Jahangirpuri, Delhi - DPCC",2026-12-16 18:00:00,CO,135.0,4.8,mg/m3,mean8,False
+"Jahangirpuri, Delhi - DPCC",2026-12-16 18:00:00,NO2,93.0,74.4,ug/m3,mean24,False
+"Jahangirpuri, Delhi - DPCC",2026-12-16 18:00:00,OZONE,37.0,37.0,ug/m3,mean8,False
+"Jahangirpuri, Delhi - DPCC",2026-12-16 18:00:00,PM10,319.0,365.2,ug/m3,mean24,False
+"Jahangirpuri, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,379.0,222.7,ug/m3,mean24,False
+"Jahangirpuri, Delhi - DPCC",2026-12-16 18:00:00,SO2,20.0,16.0,ug/m3,mean24,False
 "Jawaharlal Nehru Stadium, Delhi - DPCC",2026-09-17 01:00:00,CO,123.0,3.84,mg/m3,mean8,False
 "Jawaharlal Nehru Stadium, Delhi - DPCC",2026-09-17 01:00:00,NO2,16.0,12.8,ug/m3,mean24,False
 "Jawaharlal Nehru Stadium, Delhi - DPCC",2026-09-17 01:00:00,OZONE,33.0,33.0,ug/m3,mean8,False
@@ -14992,6 +15151,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Jawaharlal Nehru Stadium, Delhi - DPCC",2026-12-16 11:00:00,PM10,209.0,259.0,ug/m3,mean24,False
 "Jawaharlal Nehru Stadium, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,319.0,144.7,ug/m3,mean24,False
 "Jawaharlal Nehru Stadium, Delhi - DPCC",2026-12-16 11:00:00,SO2,51.0,40.8,ug/m3,mean24,False
+"Jawaharlal Nehru Stadium, Delhi - DPCC",2026-12-16 18:00:00,CO,63.0,1.26,mg/m3,mean8,False
+"Jawaharlal Nehru Stadium, Delhi - DPCC",2026-12-16 18:00:00,NO2,92.0,73.6,ug/m3,mean24,False
+"Jawaharlal Nehru Stadium, Delhi - DPCC",2026-12-16 18:00:00,OZONE,35.0,35.0,ug/m3,mean8,False
+"Jawaharlal Nehru Stadium, Delhi - DPCC",2026-12-16 18:00:00,PM10,222.0,272.0,ug/m3,mean24,False
+"Jawaharlal Nehru Stadium, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,349.0,183.7,ug/m3,mean24,False
+"Jawaharlal Nehru Stadium, Delhi - DPCC",2026-12-16 18:00:00,SO2,54.0,43.2,ug/m3,mean24,False
 "Jharoda Kalan, Delhi-DPCC",2026-10-13 16:00:00,CO,48.0,0.96,mg/m3,mean8,False
 "Jharoda Kalan, Delhi-DPCC",2026-10-13 16:00:00,NO2,44.0,35.2,ug/m3,mean24,False
 "Jharoda Kalan, Delhi-DPCC",2026-10-13 16:00:00,PM10,132.0,148.0,ug/m3,mean24,False
@@ -15418,6 +15583,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Jharoda Kalan, Delhi-DPCC",2026-12-16 11:00:00,PM10,145.0,167.5,ug/m3,mean24,False
 "Jharoda Kalan, Delhi-DPCC",2026-12-16 11:00:00,PM2.5,223.0,96.9,ug/m3,mean24,False
 "Jharoda Kalan, Delhi-DPCC",2026-12-16 11:00:00,SO2,3.0,2.4,ug/m3,mean24,False
+"Jharoda Kalan, Delhi-DPCC",2026-12-16 18:00:00,CO,54.0,1.08,mg/m3,mean8,False
+"Jharoda Kalan, Delhi-DPCC",2026-12-16 18:00:00,NO2,45.0,36.0,ug/m3,mean24,False
+"Jharoda Kalan, Delhi-DPCC",2026-12-16 18:00:00,OZONE,47.0,47.0,ug/m3,mean8,False
+"Jharoda Kalan, Delhi-DPCC",2026-12-16 18:00:00,PM10,162.0,193.0,ug/m3,mean24,False
+"Jharoda Kalan, Delhi-DPCC",2026-12-16 18:00:00,PM2.5,253.0,105.9,ug/m3,mean24,False
+"Jharoda Kalan, Delhi-DPCC",2026-12-16 18:00:00,SO2,3.0,2.4,ug/m3,mean24,False
 "Karala, Delhi-DPCC",2026-11-07 12:00:00,CO,18.0,0.36,mg/m3,mean8,False
 "Karala, Delhi-DPCC",2026-11-07 12:00:00,NO2,68.0,54.4,ug/m3,mean24,False
 "Karala, Delhi-DPCC",2026-11-07 12:00:00,OZONE,13.0,13.0,ug/m3,mean8,False
@@ -15675,6 +15846,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Karala, Delhi-DPCC",2026-12-16 11:00:00,PM10,154.0,181.0,ug/m3,mean24,False
 "Karala, Delhi-DPCC",2026-12-16 11:00:00,PM2.5,214.0,94.2,ug/m3,mean24,False
 "Karala, Delhi-DPCC",2026-12-16 11:00:00,SO2,5.0,4.0,ug/m3,mean24,False
+"Karala, Delhi-DPCC",2026-12-16 18:00:00,CO,13.0,0.26,mg/m3,mean8,False
+"Karala, Delhi-DPCC",2026-12-16 18:00:00,NO2,142.0,122.0,ug/m3,mean24,False
+"Karala, Delhi-DPCC",2026-12-16 18:00:00,OZONE,32.0,32.0,ug/m3,mean8,False
+"Karala, Delhi-DPCC",2026-12-16 18:00:00,PM10,154.0,181.0,ug/m3,mean24,False
+"Karala, Delhi-DPCC",2026-12-16 18:00:00,PM2.5,230.0,99.0,ug/m3,mean24,False
+"Karala, Delhi-DPCC",2026-12-16 18:00:00,SO2,5.0,4.0,ug/m3,mean24,False
 "Karala,Delhi-DPCC",2026-10-13 16:00:00,CO,67.0,1.34,mg/m3,mean8,False
 "Karala,Delhi-DPCC",2026-10-13 16:00:00,NO2,69.0,55.2,ug/m3,mean24,False
 "Karala,Delhi-DPCC",2026-10-13 16:00:00,OZONE,70.0,70.0,ug/m3,mean8,False
@@ -16687,6 +16864,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Loni, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM10,133.0,149.5,ug/m3,mean24,False
 "Loni, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM2.5,216.0,94.8,ug/m3,mean24,False
 "Loni, Ghaziabad - UPPCB",2026-12-16 11:00:00,SO2,15.0,12.0,ug/m3,mean24,False
+"Loni, Ghaziabad - UPPCB",2026-12-16 18:00:00,CO,78.0,1.56,mg/m3,mean8,False
+"Loni, Ghaziabad - UPPCB",2026-12-16 18:00:00,NO2,35.0,28.0,ug/m3,mean24,False
+"Loni, Ghaziabad - UPPCB",2026-12-16 18:00:00,OZONE,76.0,76.0,ug/m3,mean8,False
+"Loni, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM10,144.0,166.0,ug/m3,mean24,False
+"Loni, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM2.5,235.0,100.5,ug/m3,mean24,False
+"Loni, Ghaziabad - UPPCB",2026-12-16 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Maidan Garhi ,Delhi-DPCC",2026-10-13 16:00:00,CO,30.0,0.6,mg/m3,mean8,False
 "Maidan Garhi ,Delhi-DPCC",2026-10-13 16:00:00,OZONE,173.0,149.64,ug/m3,mean8,False
 "Maidan Garhi ,Delhi-DPCC",2026-10-13 18:00:00,CO,25.0,0.5,mg/m3,mean8,False
@@ -17141,6 +17324,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Maidan Garhi, Delhi-DPCC",2026-12-16 11:00:00,PM10,112.0,118.0,ug/m3,mean24,False
 "Maidan Garhi, Delhi-DPCC",2026-12-16 11:00:00,PM2.5,181.0,84.3,ug/m3,mean24,False
 "Maidan Garhi, Delhi-DPCC",2026-12-16 11:00:00,SO2,5.0,4.0,ug/m3,mean24,False
+"Maidan Garhi, Delhi-DPCC",2026-12-16 18:00:00,CO,44.0,0.88,mg/m3,mean8,False
+"Maidan Garhi, Delhi-DPCC",2026-12-16 18:00:00,NO2,31.0,24.8,ug/m3,mean24,False
+"Maidan Garhi, Delhi-DPCC",2026-12-16 18:00:00,OZONE,129.0,119.72,ug/m3,mean8,False
+"Maidan Garhi, Delhi-DPCC",2026-12-16 18:00:00,PM10,119.0,128.5,ug/m3,mean24,False
+"Maidan Garhi, Delhi-DPCC",2026-12-16 18:00:00,PM2.5,204.0,91.2,ug/m3,mean24,False
+"Maidan Garhi, Delhi-DPCC",2026-12-16 18:00:00,SO2,6.0,4.8,ug/m3,mean24,False
 "Major Dhyan Chand National Stadium, Delhi - DPCC",2026-09-17 01:00:00,CO,80.0,1.6,mg/m3,mean8,False
 "Major Dhyan Chand National Stadium, Delhi - DPCC",2026-09-17 01:00:00,NO2,46.0,36.8,ug/m3,mean24,False
 "Major Dhyan Chand National Stadium, Delhi - DPCC",2026-09-17 01:00:00,OZONE,11.0,11.0,ug/m3,mean8,False
@@ -17699,6 +17888,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Major Dhyan Chand National Stadium, Delhi - DPCC",2026-12-16 11:00:00,PM10,195.0,242.5,ug/m3,mean24,False
 "Major Dhyan Chand National Stadium, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,281.0,114.3,ug/m3,mean24,False
 "Major Dhyan Chand National Stadium, Delhi - DPCC",2026-12-16 11:00:00,SO2,31.0,24.8,ug/m3,mean24,False
+"Major Dhyan Chand National Stadium, Delhi - DPCC",2026-12-16 18:00:00,CO,66.0,1.32,mg/m3,mean8,False
+"Major Dhyan Chand National Stadium, Delhi - DPCC",2026-12-16 18:00:00,NO2,85.0,68.0,ug/m3,mean24,False
+"Major Dhyan Chand National Stadium, Delhi - DPCC",2026-12-16 18:00:00,OZONE,43.0,43.0,ug/m3,mean8,False
+"Major Dhyan Chand National Stadium, Delhi - DPCC",2026-12-16 18:00:00,PM10,206.0,256.0,ug/m3,mean24,False
+"Major Dhyan Chand National Stadium, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,308.0,130.4,ug/m3,mean24,False
+"Major Dhyan Chand National Stadium, Delhi - DPCC",2026-12-16 18:00:00,SO2,37.0,29.6,ug/m3,mean24,False
 "Mandir Marg, Delhi - DPCC",2026-09-17 01:00:00,CO,93.0,1.86,mg/m3,mean8,False
 "Mandir Marg, Delhi - DPCC",2026-09-17 01:00:00,NO2,21.0,16.8,ug/m3,mean24,False
 "Mandir Marg, Delhi - DPCC",2026-09-17 01:00:00,OZONE,14.0,14.0,ug/m3,mean8,False
@@ -18249,6 +18444,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Mandir Marg, Delhi - DPCC",2026-12-16 11:00:00,PM10,185.0,227.5,ug/m3,mean24,False
 "Mandir Marg, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,297.0,119.1,ug/m3,mean24,False
 "Mandir Marg, Delhi - DPCC",2026-12-16 11:00:00,SO2,16.0,12.8,ug/m3,mean24,False
+"Mandir Marg, Delhi - DPCC",2026-12-16 18:00:00,CO,114.0,3.12,mg/m3,mean8,False
+"Mandir Marg, Delhi - DPCC",2026-12-16 18:00:00,NO2,154.0,134.0,ug/m3,mean24,False
+"Mandir Marg, Delhi - DPCC",2026-12-16 18:00:00,OZONE,58.0,58.0,ug/m3,mean8,False
+"Mandir Marg, Delhi - DPCC",2026-12-16 18:00:00,PM10,193.0,239.5,ug/m3,mean24,False
+"Mandir Marg, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,314.0,138.2,ug/m3,mean24,False
+"Mandir Marg, Delhi - DPCC",2026-12-16 18:00:00,SO2,17.0,13.6,ug/m3,mean24,False
 "Mundka, Delhi - DPCC",2026-09-17 01:00:00,CO,56.0,1.12,mg/m3,mean8,False
 "Mundka, Delhi - DPCC",2026-09-17 01:00:00,NO2,86.0,68.8,ug/m3,mean24,False
 "Mundka, Delhi - DPCC",2026-09-17 01:00:00,OZONE,7.0,7.0,ug/m3,mean8,False
@@ -18810,6 +19011,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Mundka, Delhi - DPCC",2026-12-16 11:00:00,PM10,268.0,318.0,ug/m3,mean24,False
 "Mundka, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,325.0,152.5,ug/m3,mean24,False
 "Mundka, Delhi - DPCC",2026-12-16 11:00:00,SO2,11.0,8.8,ug/m3,mean24,False
+"Mundka, Delhi - DPCC",2026-12-16 18:00:00,CO,60.0,1.2,mg/m3,mean8,False
+"Mundka, Delhi - DPCC",2026-12-16 18:00:00,NO2,77.0,61.6,ug/m3,mean24,False
+"Mundka, Delhi - DPCC",2026-12-16 18:00:00,OZONE,29.0,29.0,ug/m3,mean8,False
+"Mundka, Delhi - DPCC",2026-12-16 18:00:00,PM10,291.0,341.0,ug/m3,mean24,False
+"Mundka, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,363.0,201.9,ug/m3,mean24,False
+"Mundka, Delhi - DPCC",2026-12-16 18:00:00,SO2,12.0,9.6,ug/m3,mean24,False
 "NIH Narela , Delhi - DPCC",2026-10-13 16:00:00,CO,13.0,0.26,mg/m3,mean8,False
 "NIH Narela , Delhi - DPCC",2026-10-13 16:00:00,NO2,36.0,28.8,ug/m3,mean24,False
 "NIH Narela , Delhi - DPCC",2026-10-13 16:00:00,OZONE,120.0,113.6,ug/m3,mean8,False
@@ -19295,6 +19502,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "NIH Narela, Delhi - DPCC",2026-12-16 11:00:00,PM10,171.0,206.5,ug/m3,mean24,False
 "NIH Narela, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,240.0,102.0,ug/m3,mean24,False
 "NIH Narela, Delhi - DPCC",2026-12-16 11:00:00,SO2,11.0,8.8,ug/m3,mean24,False
+"NIH Narela, Delhi - DPCC",2026-12-16 18:00:00,CO,39.0,0.78,mg/m3,mean8,False
+"NIH Narela, Delhi - DPCC",2026-12-16 18:00:00,NO2,55.0,44.0,ug/m3,mean24,False
+"NIH Narela, Delhi - DPCC",2026-12-16 18:00:00,OZONE,89.0,89.0,ug/m3,mean8,False
+"NIH Narela, Delhi - DPCC",2026-12-16 18:00:00,PM10,188.0,232.0,ug/m3,mean24,False
+"NIH Narela, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,273.0,111.9,ug/m3,mean24,False
+"NIH Narela, Delhi - DPCC",2026-12-16 18:00:00,SO2,12.0,9.6,ug/m3,mean24,False
 "NISE Gwal Pahari, Gurugram - IITM",2026-09-17 01:00:00,CO,40.0,0.8,mg/m3,mean8,False
 "NISE Gwal Pahari, Gurugram - IITM",2026-09-17 01:00:00,NO2,23.0,18.4,ug/m3,mean24,False
 "NISE Gwal Pahari, Gurugram - IITM",2026-09-17 01:00:00,OZONE,17.0,17.0,ug/m3,mean8,False
@@ -19760,6 +19973,11 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "NISE Gwal Pahari, Gurugram - IITM",2026-12-16 11:00:00,OZONE,5.0,5.0,ug/m3,mean8,False
 "NISE Gwal Pahari, Gurugram - IITM",2026-12-16 11:00:00,PM10,134.0,151.0,ug/m3,mean24,False
 "NISE Gwal Pahari, Gurugram - IITM",2026-12-16 11:00:00,PM2.5,168.0,80.4,ug/m3,mean24,False
+"NISE Gwal Pahari, Gurugram - IITM",2026-12-16 18:00:00,CO,54.0,1.08,mg/m3,mean8,False
+"NISE Gwal Pahari, Gurugram - IITM",2026-12-16 18:00:00,NO2,29.0,23.2,ug/m3,mean24,False
+"NISE Gwal Pahari, Gurugram - IITM",2026-12-16 18:00:00,OZONE,68.0,68.0,ug/m3,mean8,False
+"NISE Gwal Pahari, Gurugram - IITM",2026-12-16 18:00:00,PM10,131.0,146.5,ug/m3,mean24,False
+"NISE Gwal Pahari, Gurugram - IITM",2026-12-16 18:00:00,PM2.5,166.0,79.8,ug/m3,mean24,False
 "NSIT Dwarka, Delhi - CPCB",2026-09-17 01:00:00,CO,33.0,0.66,mg/m3,mean8,False
 "NSIT Dwarka, Delhi - CPCB",2026-09-17 01:00:00,NO2,35.0,28.0,ug/m3,mean24,False
 "NSIT Dwarka, Delhi - CPCB",2026-09-17 01:00:00,OZONE,16.0,16.0,ug/m3,mean8,False
@@ -20277,6 +20495,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "NSIT Dwarka, Delhi - CPCB",2026-12-16 11:00:00,PM10,174.0,211.0,ug/m3,mean24,False
 "NSIT Dwarka, Delhi - CPCB",2026-12-16 11:00:00,PM2.5,118.0,65.4,ug/m3,mean24,False
 "NSIT Dwarka, Delhi - CPCB",2026-12-16 11:00:00,SO2,12.0,9.6,ug/m3,mean24,False
+"NSIT Dwarka, Delhi - CPCB",2026-12-16 18:00:00,CO,19.0,0.38,mg/m3,mean8,False
+"NSIT Dwarka, Delhi - CPCB",2026-12-16 18:00:00,NO2,64.0,51.2,ug/m3,mean24,False
+"NSIT Dwarka, Delhi - CPCB",2026-12-16 18:00:00,OZONE,14.0,14.0,ug/m3,mean8,False
+"NSIT Dwarka, Delhi - CPCB",2026-12-16 18:00:00,PM10,186.0,229.0,ug/m3,mean24,False
+"NSIT Dwarka, Delhi - CPCB",2026-12-16 18:00:00,PM2.5,101.0,60.3,ug/m3,mean24,False
+"NSIT Dwarka, Delhi - CPCB",2026-12-16 18:00:00,SO2,12.0,9.6,ug/m3,mean24,False
 "NSUT Jaffarpur, Delhi - DPCC",2026-09-17 01:00:00,CO,35.0,0.7,mg/m3,mean8,False
 "NSUT Jaffarpur, Delhi - DPCC",2026-09-17 01:00:00,NO2,22.0,17.6,ug/m3,mean24,False
 "NSUT Jaffarpur, Delhi - DPCC",2026-09-17 01:00:00,OZONE,21.0,21.0,ug/m3,mean8,False
@@ -20836,6 +21060,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "NSUT Jaffarpur, Delhi - DPCC",2026-12-16 11:00:00,PM10,118.0,127.0,ug/m3,mean24,False
 "NSUT Jaffarpur, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,188.0,86.4,ug/m3,mean24,False
 "NSUT Jaffarpur, Delhi - DPCC",2026-12-16 11:00:00,SO2,6.0,4.8,ug/m3,mean24,False
+"NSUT Jaffarpur, Delhi - DPCC",2026-12-16 18:00:00,CO,82.0,1.64,mg/m3,mean8,False
+"NSUT Jaffarpur, Delhi - DPCC",2026-12-16 18:00:00,NO2,65.0,52.0,ug/m3,mean24,False
+"NSUT Jaffarpur, Delhi - DPCC",2026-12-16 18:00:00,OZONE,78.0,78.0,ug/m3,mean8,False
+"NSUT Jaffarpur, Delhi - DPCC",2026-12-16 18:00:00,PM10,138.0,157.0,ug/m3,mean24,False
+"NSUT Jaffarpur, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,216.0,94.8,ug/m3,mean24,False
+"NSUT Jaffarpur, Delhi - DPCC",2026-12-16 18:00:00,SO2,6.0,4.8,ug/m3,mean24,False
 "Najafgarh, Delhi - DPCC",2026-09-17 01:00:00,CO,87.0,1.74,mg/m3,mean8,False
 "Najafgarh, Delhi - DPCC",2026-09-17 01:00:00,OZONE,13.0,13.0,ug/m3,mean8,False
 "Najafgarh, Delhi - DPCC",2026-09-17 18:00:00,CO,14.0,0.28,mg/m3,mean8,False
@@ -21359,6 +21589,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Najafgarh, Delhi - DPCC",2026-12-16 11:00:00,PM10,135.0,152.5,ug/m3,mean24,False
 "Najafgarh, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,232.0,99.6,ug/m3,mean24,False
 "Najafgarh, Delhi - DPCC",2026-12-16 11:00:00,SO2,31.0,24.8,ug/m3,mean24,False
+"Najafgarh, Delhi - DPCC",2026-12-16 18:00:00,CO,37.0,0.74,mg/m3,mean8,False
+"Najafgarh, Delhi - DPCC",2026-12-16 18:00:00,NO2,78.0,62.4,ug/m3,mean24,False
+"Najafgarh, Delhi - DPCC",2026-12-16 18:00:00,OZONE,63.0,63.0,ug/m3,mean8,False
+"Najafgarh, Delhi - DPCC",2026-12-16 18:00:00,PM10,147.0,170.5,ug/m3,mean24,False
+"Najafgarh, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,264.0,109.2,ug/m3,mean24,False
+"Najafgarh, Delhi - DPCC",2026-12-16 18:00:00,SO2,30.0,24.0,ug/m3,mean24,False
 "Nangloi, Delhi-DPCC",2026-11-07 12:00:00,NO2,100.0,80.0,ug/m3,mean24,False
 "Nangloi, Delhi-DPCC",2026-11-07 12:00:00,PM10,275.0,325.0,ug/m3,mean24,False
 "Nangloi, Delhi-DPCC",2026-11-07 12:00:00,PM2.5,363.0,201.9,ug/m3,mean24,False
@@ -21600,6 +21836,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Nangloi, Delhi-DPCC",2026-12-16 11:00:00,PM10,224.0,274.0,ug/m3,mean24,False
 "Nangloi, Delhi-DPCC",2026-12-16 11:00:00,PM2.5,217.0,95.1,ug/m3,mean24,False
 "Nangloi, Delhi-DPCC",2026-12-16 11:00:00,SO2,8.0,6.4,ug/m3,mean24,False
+"Nangloi, Delhi-DPCC",2026-12-16 18:00:00,CO,52.0,1.04,mg/m3,mean8,False
+"Nangloi, Delhi-DPCC",2026-12-16 18:00:00,NO2,119.0,99.0,ug/m3,mean24,False
+"Nangloi, Delhi-DPCC",2026-12-16 18:00:00,OZONE,86.0,86.0,ug/m3,mean8,False
+"Nangloi, Delhi-DPCC",2026-12-16 18:00:00,PM10,228.0,278.0,ug/m3,mean24,False
+"Nangloi, Delhi-DPCC",2026-12-16 18:00:00,PM2.5,227.0,98.1,ug/m3,mean24,False
+"Nangloi, Delhi-DPCC",2026-12-16 18:00:00,SO2,7.0,5.6,ug/m3,mean24,False
 "Nangloi,Delhi-DPCC",2026-10-13 16:00:00,CO,34.0,0.68,mg/m3,mean8,False
 "Nangloi,Delhi-DPCC",2026-10-13 16:00:00,NO2,23.0,18.4,ug/m3,mean24,False
 "Nangloi,Delhi-DPCC",2026-10-13 16:00:00,OZONE,183.0,156.44,ug/m3,mean8,False
@@ -22363,6 +22605,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Narela, Delhi - DPCC",2026-12-16 11:00:00,PM10,226.0,276.0,ug/m3,mean24,False
 "Narela, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,316.0,140.8,ug/m3,mean24,False
 "Narela, Delhi - DPCC",2026-12-16 11:00:00,SO2,15.0,12.0,ug/m3,mean24,False
+"Narela, Delhi - DPCC",2026-12-16 18:00:00,CO,28.0,0.56,mg/m3,mean8,False
+"Narela, Delhi - DPCC",2026-12-16 18:00:00,NO2,42.0,33.6,ug/m3,mean24,False
+"Narela, Delhi - DPCC",2026-12-16 18:00:00,OZONE,34.0,34.0,ug/m3,mean8,False
+"Narela, Delhi - DPCC",2026-12-16 18:00:00,PM10,252.0,302.0,ug/m3,mean24,False
+"Narela, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,343.0,175.9,ug/m3,mean24,False
+"Narela, Delhi - DPCC",2026-12-16 18:00:00,SO2,15.0,12.0,ug/m3,mean24,False
 "Nehru Nagar, Delhi - DPCC",2026-09-17 01:00:00,CO,57.0,1.14,mg/m3,mean8,False
 "Nehru Nagar, Delhi - DPCC",2026-09-17 01:00:00,NO2,40.0,32.0,ug/m3,mean24,False
 "Nehru Nagar, Delhi - DPCC",2026-09-17 01:00:00,OZONE,15.0,15.0,ug/m3,mean8,False
@@ -22921,6 +23169,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Nehru Nagar, Delhi - DPCC",2026-12-16 11:00:00,PM10,307.0,355.6,ug/m3,mean24,False
 "Nehru Nagar, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,367.0,207.1,ug/m3,mean24,False
 "Nehru Nagar, Delhi - DPCC",2026-12-16 11:00:00,SO2,36.0,28.8,ug/m3,mean24,False
+"Nehru Nagar, Delhi - DPCC",2026-12-16 18:00:00,CO,53.0,1.06,mg/m3,mean8,False
+"Nehru Nagar, Delhi - DPCC",2026-12-16 18:00:00,NO2,55.0,44.0,ug/m3,mean24,False
+"Nehru Nagar, Delhi - DPCC",2026-12-16 18:00:00,OZONE,32.0,32.0,ug/m3,mean8,False
+"Nehru Nagar, Delhi - DPCC",2026-12-16 18:00:00,PM10,318.0,364.4,ug/m3,mean24,False
+"Nehru Nagar, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,385.0,230.5,ug/m3,mean24,False
+"Nehru Nagar, Delhi - DPCC",2026-12-16 18:00:00,SO2,38.0,30.4,ug/m3,mean24,False
 "New Industrial Town, Faridabad - HSPCB",2026-09-17 01:00:00,CO,22.0,0.44,mg/m3,mean8,False
 "New Industrial Town, Faridabad - HSPCB",2026-09-17 01:00:00,OZONE,14.0,14.0,ug/m3,mean8,False
 "New Industrial Town, Faridabad - HSPCB",2026-09-17 18:00:00,CO,22.0,0.44,mg/m3,mean8,False
@@ -23451,6 +23705,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "New Industrial Town, Faridabad - HSPCB",2026-12-16 11:00:00,PM10,127.0,140.5,ug/m3,mean24,False
 "New Industrial Town, Faridabad - HSPCB",2026-12-16 11:00:00,PM2.5,177.0,83.1,ug/m3,mean24,False
 "New Industrial Town, Faridabad - HSPCB",2026-12-16 11:00:00,SO2,5.0,4.0,ug/m3,mean24,False
+"New Industrial Town, Faridabad - HSPCB",2026-12-16 18:00:00,CO,68.0,1.36,mg/m3,mean8,False
+"New Industrial Town, Faridabad - HSPCB",2026-12-16 18:00:00,NO2,25.0,20.0,ug/m3,mean24,False
+"New Industrial Town, Faridabad - HSPCB",2026-12-16 18:00:00,OZONE,14.0,14.0,ug/m3,mean8,False
+"New Industrial Town, Faridabad - HSPCB",2026-12-16 18:00:00,PM10,137.0,155.5,ug/m3,mean24,False
+"New Industrial Town, Faridabad - HSPCB",2026-12-16 18:00:00,PM2.5,195.0,88.5,ug/m3,mean24,False
+"New Industrial Town, Faridabad - HSPCB",2026-12-16 18:00:00,SO2,7.0,5.6,ug/m3,mean24,False
 "New Tehsil-Loni, Ghaziabad-UPPCB",2026-10-27 22:00:00,CO,71.0,1.42,mg/m3,mean8,False
 "New Tehsil-Loni, Ghaziabad-UPPCB",2026-10-27 22:00:00,OZONE,23.0,23.0,ug/m3,mean8,False
 "New Tehsil-Loni, Ghaziabad-UPPCB",2026-10-28 12:00:00,CO,60.0,1.2,mg/m3,mean8,False
@@ -23787,6 +24047,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-16 11:00:00,PM10,374.0,409.2,ug/m3,mean24,False
 "New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-16 11:00:00,PM2.5,384.0,229.2,ug/m3,mean24,False
 "New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-16 11:00:00,SO2,11.0,8.8,ug/m3,mean24,False
+"New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-16 18:00:00,CO,54.0,1.08,mg/m3,mean8,False
+"New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-16 18:00:00,NO2,95.0,76.0,ug/m3,mean24,False
+"New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-16 18:00:00,OZONE,40.0,40.0,ug/m3,mean8,False
+"New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-16 18:00:00,PM10,395.0,426.0,ug/m3,mean24,False
+"New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-16 18:00:00,PM2.5,419.0,297.5,ug/m3,mean24,False
+"New Tehsil-Loni, Ghaziabad-UPPCB",2026-12-16 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "North Campus, DU, Delhi - IITM",2026-09-17 01:00:00,CO,101.0,2.08,mg/m3,mean8,False
 "North Campus, DU, Delhi - IITM",2026-09-17 01:00:00,NO2,121.0,101.0,ug/m3,mean24,False
 "North Campus, DU, Delhi - IITM",2026-09-17 01:00:00,OZONE,51.0,51.0,ug/m3,mean8,False
@@ -24246,6 +24512,11 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "North Campus, DU, Delhi - IITM",2026-12-16 11:00:00,OZONE,19.0,19.0,ug/m3,mean8,False
 "North Campus, DU, Delhi - IITM",2026-12-16 11:00:00,PM10,209.0,259.0,ug/m3,mean24,False
 "North Campus, DU, Delhi - IITM",2026-12-16 11:00:00,PM2.5,283.0,114.9,ug/m3,mean24,False
+"North Campus, DU, Delhi - IITM",2026-12-16 18:00:00,CO,84.0,1.68,mg/m3,mean8,False
+"North Campus, DU, Delhi - IITM",2026-12-16 18:00:00,NO2,77.0,61.6,ug/m3,mean24,False
+"North Campus, DU, Delhi - IITM",2026-12-16 18:00:00,OZONE,145.0,130.6,ug/m3,mean8,False
+"North Campus, DU, Delhi - IITM",2026-12-16 18:00:00,PM10,226.0,276.0,ug/m3,mean24,False
+"North Campus, DU, Delhi - IITM",2026-12-16 18:00:00,PM2.5,325.0,152.5,ug/m3,mean24,False
 "Okhla Phase-2, Delhi - DPCC",2026-09-17 01:00:00,CO,84.0,1.68,mg/m3,mean8,False
 "Okhla Phase-2, Delhi - DPCC",2026-09-17 01:00:00,NO2,33.0,26.4,ug/m3,mean24,False
 "Okhla Phase-2, Delhi - DPCC",2026-09-17 01:00:00,OZONE,16.0,16.0,ug/m3,mean8,False
@@ -24809,6 +25080,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Okhla Phase-2, Delhi - DPCC",2026-12-16 11:00:00,PM10,271.0,321.0,ug/m3,mean24,False
 "Okhla Phase-2, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,309.0,131.7,ug/m3,mean24,False
 "Okhla Phase-2, Delhi - DPCC",2026-12-16 11:00:00,SO2,16.0,12.8,ug/m3,mean24,False
+"Okhla Phase-2, Delhi - DPCC",2026-12-16 18:00:00,CO,51.0,1.02,mg/m3,mean8,False
+"Okhla Phase-2, Delhi - DPCC",2026-12-16 18:00:00,NO2,61.0,48.8,ug/m3,mean24,False
+"Okhla Phase-2, Delhi - DPCC",2026-12-16 18:00:00,OZONE,45.0,45.0,ug/m3,mean8,False
+"Okhla Phase-2, Delhi - DPCC",2026-12-16 18:00:00,PM10,288.0,338.0,ug/m3,mean24,False
+"Okhla Phase-2, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,347.0,181.1,ug/m3,mean24,False
+"Okhla Phase-2, Delhi - DPCC",2026-12-16 18:00:00,SO2,12.0,9.6,ug/m3,mean24,False
 "Patparganj, Delhi - DPCC",2026-09-17 01:00:00,CO,60.0,1.2,mg/m3,mean8,False
 "Patparganj, Delhi - DPCC",2026-09-17 01:00:00,NO2,34.0,27.2,ug/m3,mean24,False
 "Patparganj, Delhi - DPCC",2026-09-17 01:00:00,OZONE,19.0,19.0,ug/m3,mean8,False
@@ -25348,6 +25625,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Patparganj, Delhi - DPCC",2026-12-16 11:00:00,PM10,220.0,270.0,ug/m3,mean24,False
 "Patparganj, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,300.0,120.0,ug/m3,mean24,False
 "Patparganj, Delhi - DPCC",2026-12-16 11:00:00,SO2,8.0,6.4,ug/m3,mean24,False
+"Patparganj, Delhi - DPCC",2026-12-16 18:00:00,CO,71.0,1.42,mg/m3,mean8,False
+"Patparganj, Delhi - DPCC",2026-12-16 18:00:00,NO2,82.0,65.6,ug/m3,mean24,False
+"Patparganj, Delhi - DPCC",2026-12-16 18:00:00,OZONE,79.0,79.0,ug/m3,mean8,False
+"Patparganj, Delhi - DPCC",2026-12-16 18:00:00,PM10,242.0,292.0,ug/m3,mean24,False
+"Patparganj, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,331.0,160.3,ug/m3,mean24,False
+"Patparganj, Delhi - DPCC",2026-12-16 18:00:00,SO2,12.0,9.6,ug/m3,mean24,False
 "Punjabi Bagh, Delhi - DPCC",2026-09-17 01:00:00,CO,43.0,0.86,mg/m3,mean8,False
 "Punjabi Bagh, Delhi - DPCC",2026-09-17 01:00:00,NO2,38.0,30.4,ug/m3,mean24,False
 "Punjabi Bagh, Delhi - DPCC",2026-09-17 01:00:00,OZONE,18.0,18.0,ug/m3,mean8,False
@@ -25903,6 +26186,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Punjabi Bagh, Delhi - DPCC",2026-12-16 11:00:00,PM10,304.0,353.2,ug/m3,mean24,False
 "Punjabi Bagh, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,384.0,229.2,ug/m3,mean24,False
 "Punjabi Bagh, Delhi - DPCC",2026-12-16 11:00:00,SO2,36.0,28.8,ug/m3,mean24,False
+"Punjabi Bagh, Delhi - DPCC",2026-12-16 18:00:00,CO,50.0,1.0,mg/m3,mean8,False
+"Punjabi Bagh, Delhi - DPCC",2026-12-16 18:00:00,NO2,133.0,113.0,ug/m3,mean24,False
+"Punjabi Bagh, Delhi - DPCC",2026-12-16 18:00:00,OZONE,29.0,29.0,ug/m3,mean8,False
+"Punjabi Bagh, Delhi - DPCC",2026-12-16 18:00:00,PM10,309.0,357.2,ug/m3,mean24,False
+"Punjabi Bagh, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,381.0,225.3,ug/m3,mean24,False
+"Punjabi Bagh, Delhi - DPCC",2026-12-16 18:00:00,SO2,37.0,29.6,ug/m3,mean24,False
 "Pusa, Delhi - DPCC",2026-09-17 01:00:00,CO,93.0,1.86,mg/m3,mean8,False
 "Pusa, Delhi - DPCC",2026-09-17 01:00:00,NO2,44.0,35.2,ug/m3,mean24,False
 "Pusa, Delhi - DPCC",2026-09-17 01:00:00,OZONE,6.0,6.0,ug/m3,mean8,False
@@ -26455,6 +26744,12 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Pusa, Delhi - DPCC",2026-12-16 11:00:00,PM10,201.0,251.0,ug/m3,mean24,False
 "Pusa, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,295.0,118.5,ug/m3,mean24,False
 "Pusa, Delhi - DPCC",2026-12-16 11:00:00,SO2,11.0,8.8,ug/m3,mean24,False
+"Pusa, Delhi - DPCC",2026-12-16 18:00:00,CO,66.0,1.32,mg/m3,mean8,False
+"Pusa, Delhi - DPCC",2026-12-16 18:00:00,NO2,15.0,12.0,ug/m3,mean24,False
+"Pusa, Delhi - DPCC",2026-12-16 18:00:00,OZONE,56.0,56.0,ug/m3,mean8,False
+"Pusa, Delhi - DPCC",2026-12-16 18:00:00,PM10,203.0,253.0,ug/m3,mean24,False
+"Pusa, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,321.0,147.3,ug/m3,mean24,False
+"Pusa, Delhi - DPCC",2026-12-16 18:00:00,SO2,11.0,8.8,ug/m3,mean24,False
 "Pusa, Delhi - IITM",2026-09-17 01:00:00,CO,65.0,1.3,mg/m3,mean8,False
 "Pusa, Delhi - IITM",2026-09-17 01:00:00,NO2,81.0,64.8,ug/m3,mean24,False
 "Pusa, Delhi - IITM",2026-09-17 01:00:00,OZONE,62.0,62.0,ug/m3,mean8,False
@@ -26917,6 +27212,11 @@ station,hour_ist,pollutant,subindex,concentration,unit,statistic,censored
 "Pusa, Delhi - IITM",2026-12-16 11:00:00,OZONE,9.0,9.0,ug/m3,mean8,False
 "Pusa, Delhi - IITM",2026-12-16 11:00:00,PM10,177.0,215.5,ug/m3,mean24,False
 "Pusa, Delhi - IITM",2026-12-16 11:00:00,PM2.5,274.0,112.2,ug/m3,mean24,False
+"Pusa, Delhi - IITM",2026-12-16 18:00:00,CO,38.0,0.76,mg/m3,mean8,False
+"Pusa, Delhi - IITM",2026-12-16 18:00:00,NO2,80.0,64.0,ug/m3,mean24,False
+"Pusa, Delhi - IITM",2026-12-16 18:00:00,OZONE,64.0,64.0,ug/m3,mean8,False
+"Pusa, Delhi - IITM",2026-12-16 18:00:00,PM10,185.0,227.5,ug/m3,mean24,False
+"Pusa, Delhi - IITM",2026-12-16 18:00:00,PM2.5,300.0,120.0,ug/m3,mean24,False
 Pusa_IMD,2026-09-25 12:00:00,CO,67.0,1.34,mg/m3,mean8,False
 Pusa_IMD,2026-09-25 12:00:00,NO2,27.0,21.6,ug/m3,mean24,False
 Pusa_IMD,2026-09-25 12:00:00,OZONE,7.0,7.0,ug/m3,mean8,False
@@ -27480,6 +27780,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "R K Puram, Delhi - DPCC",2026-12-16 11:00:00,PM10,273.0,323.0,ug/m3,mean24,False
 "R K Puram, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,327.0,155.1,ug/m3,mean24,False
 "R K Puram, Delhi - DPCC",2026-12-16 11:00:00,SO2,10.0,8.0,ug/m3,mean24,False
+"R K Puram, Delhi - DPCC",2026-12-16 18:00:00,CO,58.0,1.16,mg/m3,mean8,False
+"R K Puram, Delhi - DPCC",2026-12-16 18:00:00,NO2,78.0,62.4,ug/m3,mean24,False
+"R K Puram, Delhi - DPCC",2026-12-16 18:00:00,OZONE,43.0,43.0,ug/m3,mean8,False
+"R K Puram, Delhi - DPCC",2026-12-16 18:00:00,PM10,276.0,326.0,ug/m3,mean24,False
+"R K Puram, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,361.0,199.3,ug/m3,mean24,False
+"R K Puram, Delhi - DPCC",2026-12-16 18:00:00,SO2,11.0,8.8,ug/m3,mean24,False
 "Rohini, Delhi - DPCC",2026-09-17 01:00:00,CO,54.0,1.08,mg/m3,mean8,False
 "Rohini, Delhi - DPCC",2026-09-17 01:00:00,NO2,5.0,4.0,ug/m3,mean24,False
 "Rohini, Delhi - DPCC",2026-09-17 01:00:00,OZONE,18.0,18.0,ug/m3,mean8,False
@@ -28039,6 +28345,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Rohini, Delhi - DPCC",2026-12-16 11:00:00,PM10,271.0,321.0,ug/m3,mean24,False
 "Rohini, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,347.0,181.1,ug/m3,mean24,False
 "Rohini, Delhi - DPCC",2026-12-16 11:00:00,SO2,12.0,9.6,ug/m3,mean24,False
+"Rohini, Delhi - DPCC",2026-12-16 18:00:00,CO,69.0,1.38,mg/m3,mean8,False
+"Rohini, Delhi - DPCC",2026-12-16 18:00:00,NO2,74.0,59.2,ug/m3,mean24,False
+"Rohini, Delhi - DPCC",2026-12-16 18:00:00,OZONE,37.0,37.0,ug/m3,mean8,False
+"Rohini, Delhi - DPCC",2026-12-16 18:00:00,PM10,300.0,350.0,ug/m3,mean24,False
+"Rohini, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,370.0,211.0,ug/m3,mean24,False
+"Rohini, Delhi - DPCC",2026-12-16 18:00:00,SO2,11.0,8.8,ug/m3,mean24,False
 "Sanjay Nagar, Ghaziabad - UPPCB",2026-09-17 01:00:00,CO,59.0,1.18,mg/m3,mean8,False
 "Sanjay Nagar, Ghaziabad - UPPCB",2026-09-17 01:00:00,NO2,34.0,27.2,ug/m3,mean24,False
 "Sanjay Nagar, Ghaziabad - UPPCB",2026-09-17 01:00:00,OZONE,35.0,35.0,ug/m3,mean8,False
@@ -28598,6 +28910,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sanjay Nagar, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM10,147.0,170.5,ug/m3,mean24,False
 "Sanjay Nagar, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM2.5,221.0,96.3,ug/m3,mean24,False
 "Sanjay Nagar, Ghaziabad - UPPCB",2026-12-16 11:00:00,SO2,12.0,9.6,ug/m3,mean24,False
+"Sanjay Nagar, Ghaziabad - UPPCB",2026-12-16 18:00:00,CO,38.0,0.76,mg/m3,mean8,False
+"Sanjay Nagar, Ghaziabad - UPPCB",2026-12-16 18:00:00,NO2,106.0,86.0,ug/m3,mean24,False
+"Sanjay Nagar, Ghaziabad - UPPCB",2026-12-16 18:00:00,OZONE,27.0,27.0,ug/m3,mean8,False
+"Sanjay Nagar, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM10,156.0,184.0,ug/m3,mean24,False
+"Sanjay Nagar, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM2.5,249.0,104.7,ug/m3,mean24,False
+"Sanjay Nagar, Ghaziabad - UPPCB",2026-12-16 18:00:00,SO2,12.0,9.6,ug/m3,mean24,False
 "Sector - 125, Noida - UPPCB",2026-09-17 01:00:00,CO,47.0,0.94,mg/m3,mean8,False
 "Sector - 125, Noida - UPPCB",2026-09-17 01:00:00,NO2,17.0,13.6,ug/m3,mean24,False
 "Sector - 125, Noida - UPPCB",2026-09-17 01:00:00,OZONE,16.0,16.0,ug/m3,mean8,False
@@ -29703,6 +30021,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sector 11, Faridabad - HSPCB",2026-12-16 11:00:00,PM10,121.0,131.5,ug/m3,mean24,False
 "Sector 11, Faridabad - HSPCB",2026-12-16 11:00:00,PM2.5,106.0,61.8,ug/m3,mean24,False
 "Sector 11, Faridabad - HSPCB",2026-12-16 11:00:00,SO2,10.0,8.0,ug/m3,mean24,False
+"Sector 11, Faridabad - HSPCB",2026-12-16 18:00:00,CO,51.0,1.02,mg/m3,mean8,False
+"Sector 11, Faridabad - HSPCB",2026-12-16 18:00:00,NO2,31.0,24.8,ug/m3,mean24,False
+"Sector 11, Faridabad - HSPCB",2026-12-16 18:00:00,OZONE,6.0,6.0,ug/m3,mean8,False
+"Sector 11, Faridabad - HSPCB",2026-12-16 18:00:00,PM10,104.0,106.0,ug/m3,mean24,False
+"Sector 11, Faridabad - HSPCB",2026-12-16 18:00:00,PM2.5,88.0,52.8,ug/m3,mean24,False
+"Sector 11, Faridabad - HSPCB",2026-12-16 18:00:00,SO2,10.0,8.0,ug/m3,mean24,False
 "Sector 30, Faridabad - HSPCB",2026-09-17 01:00:00,CO,26.0,0.52,mg/m3,mean8,False
 "Sector 30, Faridabad - HSPCB",2026-09-17 01:00:00,NO2,38.0,30.4,ug/m3,mean24,False
 "Sector 30, Faridabad - HSPCB",2026-09-17 01:00:00,OZONE,16.0,16.0,ug/m3,mean8,False
@@ -30235,6 +30559,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sector 30, Faridabad - HSPCB",2026-12-16 11:00:00,PM10,88.0,88.0,ug/m3,mean24,False
 "Sector 30, Faridabad - HSPCB",2026-12-16 11:00:00,PM2.5,74.0,44.4,ug/m3,mean24,False
 "Sector 30, Faridabad - HSPCB",2026-12-16 11:00:00,SO2,3.0,2.4,ug/m3,mean24,False
+"Sector 30, Faridabad - HSPCB",2026-12-16 18:00:00,CO,26.0,0.52,mg/m3,mean8,False
+"Sector 30, Faridabad - HSPCB",2026-12-16 18:00:00,NO2,38.0,30.4,ug/m3,mean24,False
+"Sector 30, Faridabad - HSPCB",2026-12-16 18:00:00,OZONE,17.0,17.0,ug/m3,mean8,False
+"Sector 30, Faridabad - HSPCB",2026-12-16 18:00:00,PM10,86.0,86.0,ug/m3,mean24,False
+"Sector 30, Faridabad - HSPCB",2026-12-16 18:00:00,PM2.5,72.0,43.2,ug/m3,mean24,False
+"Sector 30, Faridabad - HSPCB",2026-12-16 18:00:00,SO2,2.0,1.6,ug/m3,mean24,False
 "Sector-1, Noida - UPPCB",2026-09-17 01:00:00,CO,56.0,1.12,mg/m3,mean8,False
 "Sector-1, Noida - UPPCB",2026-09-17 01:00:00,NO2,30.0,24.0,ug/m3,mean24,False
 "Sector-1, Noida - UPPCB",2026-09-17 01:00:00,OZONE,45.0,45.0,ug/m3,mean8,False
@@ -30781,6 +31111,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sector-1, Noida - UPPCB",2026-12-16 11:00:00,PM10,143.0,164.5,ug/m3,mean24,False
 "Sector-1, Noida - UPPCB",2026-12-16 11:00:00,PM2.5,194.0,88.2,ug/m3,mean24,False
 "Sector-1, Noida - UPPCB",2026-12-16 11:00:00,SO2,8.0,6.4,ug/m3,mean24,False
+"Sector-1, Noida - UPPCB",2026-12-16 18:00:00,CO,45.0,0.9,mg/m3,mean8,False
+"Sector-1, Noida - UPPCB",2026-12-16 18:00:00,NO2,107.0,87.0,ug/m3,mean24,False
+"Sector-1, Noida - UPPCB",2026-12-16 18:00:00,OZONE,72.0,72.0,ug/m3,mean8,False
+"Sector-1, Noida - UPPCB",2026-12-16 18:00:00,PM10,150.0,175.0,ug/m3,mean24,False
+"Sector-1, Noida - UPPCB",2026-12-16 18:00:00,PM2.5,212.0,93.6,ug/m3,mean24,False
+"Sector-1, Noida - UPPCB",2026-12-16 18:00:00,SO2,9.0,7.2,ug/m3,mean24,False
 "Sector-110, Noida-UPPCB",2026-10-27 11:00:00,CO,114.0,3.12,mg/m3,mean8,False
 "Sector-110, Noida-UPPCB",2026-10-27 11:00:00,NO2,25.0,20.0,ug/m3,mean24,False
 "Sector-110, Noida-UPPCB",2026-10-27 11:00:00,OZONE,14.0,14.0,ug/m3,mean8,False
@@ -31107,6 +31443,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sector-110, Noida-UPPCB",2026-12-16 11:00:00,PM10,166.0,199.0,ug/m3,mean24,False
 "Sector-110, Noida-UPPCB",2026-12-16 11:00:00,PM2.5,277.0,113.1,ug/m3,mean24,False
 "Sector-110, Noida-UPPCB",2026-12-16 11:00:00,SO2,12.0,9.6,ug/m3,mean24,False
+"Sector-110, Noida-UPPCB",2026-12-16 18:00:00,CO,24.0,0.48,mg/m3,mean8,False
+"Sector-110, Noida-UPPCB",2026-12-16 18:00:00,NO2,45.0,36.0,ug/m3,mean24,False
+"Sector-110, Noida-UPPCB",2026-12-16 18:00:00,OZONE,18.0,18.0,ug/m3,mean8,False
+"Sector-110, Noida-UPPCB",2026-12-16 18:00:00,PM10,180.0,220.0,ug/m3,mean24,False
+"Sector-110, Noida-UPPCB",2026-12-16 18:00:00,PM2.5,304.0,125.2,ug/m3,mean24,False
+"Sector-110, Noida-UPPCB",2026-12-16 18:00:00,SO2,13.0,10.4,ug/m3,mean24,False
 "Sector-116, Noida - UPPCB",2026-09-17 01:00:00,CO,78.0,1.56,mg/m3,mean8,False
 "Sector-116, Noida - UPPCB",2026-09-17 01:00:00,NO2,55.0,44.0,ug/m3,mean24,False
 "Sector-116, Noida - UPPCB",2026-09-17 01:00:00,OZONE,69.0,69.0,ug/m3,mean8,False
@@ -31648,6 +31990,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sector-116, Noida - UPPCB",2026-12-16 11:00:00,PM10,111.0,116.5,ug/m3,mean24,False
 "Sector-116, Noida - UPPCB",2026-12-16 11:00:00,PM2.5,225.0,97.5,ug/m3,mean24,False
 "Sector-116, Noida - UPPCB",2026-12-16 11:00:00,SO2,20.0,16.0,ug/m3,mean24,False
+"Sector-116, Noida - UPPCB",2026-12-16 18:00:00,CO,33.0,0.66,mg/m3,mean8,False
+"Sector-116, Noida - UPPCB",2026-12-16 18:00:00,NO2,124.0,104.0,ug/m3,mean24,False
+"Sector-116, Noida - UPPCB",2026-12-16 18:00:00,OZONE,22.0,22.0,ug/m3,mean8,False
+"Sector-116, Noida - UPPCB",2026-12-16 18:00:00,PM10,118.0,127.0,ug/m3,mean24,False
+"Sector-116, Noida - UPPCB",2026-12-16 18:00:00,PM2.5,237.0,101.1,ug/m3,mean24,False
+"Sector-116, Noida - UPPCB",2026-12-16 18:00:00,SO2,20.0,16.0,ug/m3,mean24,False
 "Sector-125, Noida - UPPCB",2026-11-07 12:00:00,CO,44.0,0.88,mg/m3,mean8,False
 "Sector-125, Noida - UPPCB",2026-11-07 12:00:00,OZONE,16.0,16.0,ug/m3,mean8,False
 "Sector-125, Noida - UPPCB",2026-11-07 12:00:00,PM10,167.0,200.5,ug/m3,mean24,False
@@ -31882,6 +32230,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sector-125, Noida - UPPCB",2026-12-16 11:00:00,PM10,156.0,184.0,ug/m3,mean24,False
 "Sector-125, Noida - UPPCB",2026-12-16 11:00:00,PM2.5,254.0,106.2,ug/m3,mean24,False
 "Sector-125, Noida - UPPCB",2026-12-16 11:00:00,SO2,13.0,10.4,ug/m3,mean24,False
+"Sector-125, Noida - UPPCB",2026-12-16 18:00:00,CO,17.0,0.34,mg/m3,mean8,False
+"Sector-125, Noida - UPPCB",2026-12-16 18:00:00,NO2,29.0,23.2,ug/m3,mean24,False
+"Sector-125, Noida - UPPCB",2026-12-16 18:00:00,OZONE,73.0,73.0,ug/m3,mean8,False
+"Sector-125, Noida - UPPCB",2026-12-16 18:00:00,PM10,164.0,196.0,ug/m3,mean24,False
+"Sector-125, Noida - UPPCB",2026-12-16 18:00:00,PM2.5,267.0,110.1,ug/m3,mean24,False
+"Sector-125, Noida - UPPCB",2026-12-16 18:00:00,SO2,13.0,10.4,ug/m3,mean24,False
 "Sector-143, Noida-UPPCB",2026-12-07 22:00:00,CO,39.0,0.78,mg/m3,mean8,False
 "Sector-143, Noida-UPPCB",2026-12-07 22:00:00,NO2,107.0,87.0,ug/m3,mean24,False
 "Sector-143, Noida-UPPCB",2026-12-07 22:00:00,OZONE,50.0,50.0,ug/m3,mean8,False
@@ -31967,6 +32321,8 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sector-143, Noida-UPPCB",2026-12-14 11:00:00,PM2.5,69.0,41.4,ug/m3,mean24,False
 "Sector-143, Noida-UPPCB",2026-12-14 11:00:00,SO2,8.0,6.4,ug/m3,mean24,False
 "Sector-143, Noida-UPPCB",2026-12-15 11:00:00,OZONE,13.0,13.0,ug/m3,mean8,False
+"Sector-143, Noida-UPPCB",2026-12-16 18:00:00,CO,44.0,0.88,mg/m3,mean8,False
+"Sector-143, Noida-UPPCB",2026-12-16 18:00:00,OZONE,28.0,28.0,ug/m3,mean8,False
 "Sector-150, Noida-UPPCB",2026-10-27 11:00:00,CO,60.0,1.2,mg/m3,mean8,False
 "Sector-150, Noida-UPPCB",2026-10-27 11:00:00,NO2,57.0,45.6,ug/m3,mean24,False
 "Sector-150, Noida-UPPCB",2026-10-27 11:00:00,OZONE,9.0,9.0,ug/m3,mean8,False
@@ -32318,6 +32674,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sector-150, Noida-UPPCB",2026-12-16 11:00:00,PM10,203.0,253.0,ug/m3,mean24,False
 "Sector-150, Noida-UPPCB",2026-12-16 11:00:00,PM2.5,231.0,99.3,ug/m3,mean24,False
 "Sector-150, Noida-UPPCB",2026-12-16 11:00:00,SO2,12.0,9.6,ug/m3,mean24,False
+"Sector-150, Noida-UPPCB",2026-12-16 18:00:00,CO,62.0,1.24,mg/m3,mean8,False
+"Sector-150, Noida-UPPCB",2026-12-16 18:00:00,NO2,83.0,66.4,ug/m3,mean24,False
+"Sector-150, Noida-UPPCB",2026-12-16 18:00:00,OZONE,14.0,14.0,ug/m3,mean8,False
+"Sector-150, Noida-UPPCB",2026-12-16 18:00:00,PM10,223.0,273.0,ug/m3,mean24,False
+"Sector-150, Noida-UPPCB",2026-12-16 18:00:00,PM2.5,263.0,108.9,ug/m3,mean24,False
+"Sector-150, Noida-UPPCB",2026-12-16 18:00:00,SO2,12.0,9.6,ug/m3,mean24,False
 "Sector-39, Noida-UPPCB",2026-10-27 11:00:00,CO,129.0,4.32,mg/m3,mean8,False
 "Sector-39, Noida-UPPCB",2026-10-27 11:00:00,OZONE,24.0,24.0,ug/m3,mean8,False
 "Sector-39, Noida-UPPCB",2026-10-27 11:00:00,PM10,135.0,152.5,ug/m3,mean24,False
@@ -32650,6 +33012,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sector-39, Noida-UPPCB",2026-12-16 11:00:00,PM10,134.0,151.0,ug/m3,mean24,False
 "Sector-39, Noida-UPPCB",2026-12-16 11:00:00,PM2.5,139.0,71.7,ug/m3,mean24,False
 "Sector-39, Noida-UPPCB",2026-12-16 11:00:00,SO2,20.0,16.0,ug/m3,mean24,False
+"Sector-39, Noida-UPPCB",2026-12-16 18:00:00,CO,38.0,0.76,mg/m3,mean8,False
+"Sector-39, Noida-UPPCB",2026-12-16 18:00:00,NO2,47.0,37.6,ug/m3,mean24,False
+"Sector-39, Noida-UPPCB",2026-12-16 18:00:00,OZONE,37.0,37.0,ug/m3,mean8,False
+"Sector-39, Noida-UPPCB",2026-12-16 18:00:00,PM10,145.0,167.5,ug/m3,mean24,False
+"Sector-39, Noida-UPPCB",2026-12-16 18:00:00,PM2.5,158.0,77.4,ug/m3,mean24,False
+"Sector-39, Noida-UPPCB",2026-12-16 18:00:00,SO2,22.0,17.6,ug/m3,mean24,False
 "Sector-51, Gurugram - HSPCB",2026-09-17 01:00:00,CO,34.0,0.68,mg/m3,mean8,False
 "Sector-51, Gurugram - HSPCB",2026-09-17 01:00:00,NO2,30.0,24.0,ug/m3,mean24,False
 "Sector-51, Gurugram - HSPCB",2026-09-17 01:00:00,OZONE,19.0,19.0,ug/m3,mean8,False
@@ -33211,6 +33579,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sector-51, Gurugram - HSPCB",2026-12-16 11:00:00,PM10,233.0,283.0,ug/m3,mean24,False
 "Sector-51, Gurugram - HSPCB",2026-12-16 11:00:00,PM2.5,283.0,114.9,ug/m3,mean24,False
 "Sector-51, Gurugram - HSPCB",2026-12-16 11:00:00,SO2,7.0,5.6,ug/m3,mean24,False
+"Sector-51, Gurugram - HSPCB",2026-12-16 18:00:00,CO,33.0,0.66,mg/m3,mean8,False
+"Sector-51, Gurugram - HSPCB",2026-12-16 18:00:00,NO2,40.0,32.0,ug/m3,mean24,False
+"Sector-51, Gurugram - HSPCB",2026-12-16 18:00:00,OZONE,48.0,48.0,ug/m3,mean8,False
+"Sector-51, Gurugram - HSPCB",2026-12-16 18:00:00,PM10,243.0,293.0,ug/m3,mean24,False
+"Sector-51, Gurugram - HSPCB",2026-12-16 18:00:00,PM2.5,309.0,131.7,ug/m3,mean24,False
+"Sector-51, Gurugram - HSPCB",2026-12-16 18:00:00,SO2,7.0,5.6,ug/m3,mean24,False
 "Sector-62, Noida - IITM",2026-11-07 12:00:00,CO,63.0,1.26,mg/m3,mean8,False
 "Sector-62, Noida - IITM",2026-11-07 12:00:00,NO2,24.0,19.2,ug/m3,mean24,False
 "Sector-62, Noida - IITM",2026-11-07 12:00:00,OZONE,27.0,27.0,ug/m3,mean8,False
@@ -33420,6 +33794,11 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sector-62, Noida - IITM",2026-12-16 11:00:00,OZONE,11.0,11.0,ug/m3,mean8,False
 "Sector-62, Noida - IITM",2026-12-16 11:00:00,PM10,203.0,253.0,ug/m3,mean24,False
 "Sector-62, Noida - IITM",2026-12-16 11:00:00,PM2.5,268.0,110.4,ug/m3,mean24,False
+"Sector-62, Noida - IITM",2026-12-16 18:00:00,CO,78.0,1.56,mg/m3,mean8,False
+"Sector-62, Noida - IITM",2026-12-16 18:00:00,NO2,57.0,45.6,ug/m3,mean24,False
+"Sector-62, Noida - IITM",2026-12-16 18:00:00,OZONE,59.0,59.0,ug/m3,mean8,False
+"Sector-62, Noida - IITM",2026-12-16 18:00:00,PM10,216.0,266.0,ug/m3,mean24,False
+"Sector-62, Noida - IITM",2026-12-16 18:00:00,PM2.5,307.0,129.1,ug/m3,mean24,False
 "Shadipur, Delhi - CPCB",2026-09-17 01:00:00,CO,61.0,1.22,mg/m3,mean8,False
 "Shadipur, Delhi - CPCB",2026-09-17 01:00:00,NO2,65.0,52.0,ug/m3,mean24,False
 "Shadipur, Delhi - CPCB",2026-09-17 01:00:00,OZONE,12.0,12.0,ug/m3,mean8,False
@@ -33986,6 +34365,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Shadipur, Delhi - CPCB",2026-12-16 11:00:00,PM10,248.0,298.0,ug/m3,mean24,False
 "Shadipur, Delhi - CPCB",2026-12-16 11:00:00,PM2.5,255.0,106.5,ug/m3,mean24,False
 "Shadipur, Delhi - CPCB",2026-12-16 11:00:00,SO2,13.0,10.4,ug/m3,mean24,False
+"Shadipur, Delhi - CPCB",2026-12-16 18:00:00,CO,15.0,0.3,mg/m3,mean8,False
+"Shadipur, Delhi - CPCB",2026-12-16 18:00:00,NO2,71.0,56.8,ug/m3,mean24,False
+"Shadipur, Delhi - CPCB",2026-12-16 18:00:00,OZONE,73.0,73.0,ug/m3,mean8,False
+"Shadipur, Delhi - CPCB",2026-12-16 18:00:00,PM10,252.0,302.0,ug/m3,mean24,False
+"Shadipur, Delhi - CPCB",2026-12-16 18:00:00,PM2.5,269.0,110.7,ug/m3,mean24,False
+"Shadipur, Delhi - CPCB",2026-12-16 18:00:00,SO2,13.0,10.4,ug/m3,mean24,False
 "Sirifort, Delhi - CPCB",2026-09-17 01:00:00,CO,64.0,1.28,mg/m3,mean8,False
 "Sirifort, Delhi - CPCB",2026-09-17 01:00:00,NO2,33.0,26.4,ug/m3,mean24,False
 "Sirifort, Delhi - CPCB",2026-09-17 01:00:00,OZONE,16.0,16.0,ug/m3,mean8,False
@@ -34538,6 +34923,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sirifort, Delhi - CPCB",2026-12-16 11:00:00,PM10,235.0,285.0,ug/m3,mean24,False
 "Sirifort, Delhi - CPCB",2026-12-16 11:00:00,PM2.5,302.0,122.6,ug/m3,mean24,False
 "Sirifort, Delhi - CPCB",2026-12-16 11:00:00,SO2,20.0,16.0,ug/m3,mean24,False
+"Sirifort, Delhi - CPCB",2026-12-16 18:00:00,CO,59.0,1.18,mg/m3,mean8,False
+"Sirifort, Delhi - CPCB",2026-12-16 18:00:00,NO2,42.0,33.6,ug/m3,mean24,False
+"Sirifort, Delhi - CPCB",2026-12-16 18:00:00,OZONE,11.0,11.0,ug/m3,mean8,False
+"Sirifort, Delhi - CPCB",2026-12-16 18:00:00,PM10,254.0,304.0,ug/m3,mean24,False
+"Sirifort, Delhi - CPCB",2026-12-16 18:00:00,PM2.5,336.0,166.8,ug/m3,mean24,False
+"Sirifort, Delhi - CPCB",2026-12-16 18:00:00,SO2,19.0,15.2,ug/m3,mean24,False
 "Sonia Vihar, Delhi - DPCC",2026-09-17 01:00:00,CO,67.0,1.34,mg/m3,mean8,False
 "Sonia Vihar, Delhi - DPCC",2026-09-17 01:00:00,NO2,24.0,19.2,ug/m3,mean24,False
 "Sonia Vihar, Delhi - DPCC",2026-09-17 01:00:00,OZONE,13.0,13.0,ug/m3,mean8,False
@@ -35085,6 +35476,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sonia Vihar, Delhi - DPCC",2026-12-16 11:00:00,PM10,278.0,328.0,ug/m3,mean24,False
 "Sonia Vihar, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,350.0,185.0,ug/m3,mean24,False
 "Sonia Vihar, Delhi - DPCC",2026-12-16 11:00:00,SO2,30.0,24.0,ug/m3,mean24,False
+"Sonia Vihar, Delhi - DPCC",2026-12-16 18:00:00,CO,103.0,2.24,mg/m3,mean8,False
+"Sonia Vihar, Delhi - DPCC",2026-12-16 18:00:00,NO2,70.0,56.0,ug/m3,mean24,False
+"Sonia Vihar, Delhi - DPCC",2026-12-16 18:00:00,OZONE,23.0,23.0,ug/m3,mean8,False
+"Sonia Vihar, Delhi - DPCC",2026-12-16 18:00:00,PM10,312.0,359.6,ug/m3,mean24,False
+"Sonia Vihar, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,381.0,225.3,ug/m3,mean24,False
+"Sonia Vihar, Delhi - DPCC",2026-12-16 18:00:00,SO2,37.0,29.6,ug/m3,mean24,False
 "Sri Aurobindo Marg, Delhi - DPCC",2026-09-17 01:00:00,CO,73.0,1.46,mg/m3,mean8,False
 "Sri Aurobindo Marg, Delhi - DPCC",2026-09-17 01:00:00,NO2,16.0,12.8,ug/m3,mean24,False
 "Sri Aurobindo Marg, Delhi - DPCC",2026-09-17 01:00:00,OZONE,8.0,8.0,ug/m3,mean8,False
@@ -35642,6 +36039,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Sri Aurobindo Marg, Delhi - DPCC",2026-12-16 11:00:00,PM10,162.0,193.0,ug/m3,mean24,False
 "Sri Aurobindo Marg, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,264.0,109.2,ug/m3,mean24,False
 "Sri Aurobindo Marg, Delhi - DPCC",2026-12-16 11:00:00,SO2,21.0,16.8,ug/m3,mean24,False
+"Sri Aurobindo Marg, Delhi - DPCC",2026-12-16 18:00:00,CO,57.0,1.14,mg/m3,mean8,False
+"Sri Aurobindo Marg, Delhi - DPCC",2026-12-16 18:00:00,NO2,44.0,35.2,ug/m3,mean24,False
+"Sri Aurobindo Marg, Delhi - DPCC",2026-12-16 18:00:00,OZONE,35.0,35.0,ug/m3,mean8,False
+"Sri Aurobindo Marg, Delhi - DPCC",2026-12-16 18:00:00,PM10,176.0,214.0,ug/m3,mean24,False
+"Sri Aurobindo Marg, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,307.0,129.1,ug/m3,mean24,False
+"Sri Aurobindo Marg, Delhi - DPCC",2026-12-16 18:00:00,SO2,19.0,15.2,ug/m3,mean24,False
 "Talkatora Garden, Delhi - DPCC",2026-09-17 01:00:00,CO,77.0,1.54,mg/m3,mean8,False
 "Talkatora Garden, Delhi - DPCC",2026-09-17 01:00:00,NO2,17.0,13.6,ug/m3,mean24,False
 "Talkatora Garden, Delhi - DPCC",2026-09-17 01:00:00,OZONE,10.0,10.0,ug/m3,mean8,False
@@ -36201,6 +36604,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Talkatora Garden, Delhi - DPCC",2026-12-16 11:00:00,PM10,138.0,157.0,ug/m3,mean24,False
 "Talkatora Garden, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,218.0,95.4,ug/m3,mean24,False
 "Talkatora Garden, Delhi - DPCC",2026-12-16 11:00:00,SO2,2.0,1.6,ug/m3,mean24,False
+"Talkatora Garden, Delhi - DPCC",2026-12-16 18:00:00,CO,44.0,0.88,mg/m3,mean8,False
+"Talkatora Garden, Delhi - DPCC",2026-12-16 18:00:00,NO2,40.0,32.0,ug/m3,mean24,False
+"Talkatora Garden, Delhi - DPCC",2026-12-16 18:00:00,OZONE,17.0,17.0,ug/m3,mean8,False
+"Talkatora Garden, Delhi - DPCC",2026-12-16 18:00:00,PM10,150.0,175.0,ug/m3,mean24,False
+"Talkatora Garden, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,244.0,103.2,ug/m3,mean24,False
+"Talkatora Garden, Delhi - DPCC",2026-12-16 18:00:00,SO2,2.0,1.6,ug/m3,mean24,False
 "Teri Gram, Gurugram - HSPCB",2026-09-17 01:00:00,CO,10.0,0.2,mg/m3,mean8,False
 "Teri Gram, Gurugram - HSPCB",2026-09-17 01:00:00,NO2,45.0,36.0,ug/m3,mean24,False
 "Teri Gram, Gurugram - HSPCB",2026-09-17 01:00:00,OZONE,15.0,15.0,ug/m3,mean8,False
@@ -36758,6 +37167,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Teri Gram, Gurugram - HSPCB",2026-12-16 11:00:00,PM10,169.0,203.5,ug/m3,mean24,False
 "Teri Gram, Gurugram - HSPCB",2026-12-16 11:00:00,PM2.5,227.0,98.1,ug/m3,mean24,False
 "Teri Gram, Gurugram - HSPCB",2026-12-16 11:00:00,SO2,16.0,12.8,ug/m3,mean24,False
+"Teri Gram, Gurugram - HSPCB",2026-12-16 18:00:00,CO,45.0,0.9,mg/m3,mean8,False
+"Teri Gram, Gurugram - HSPCB",2026-12-16 18:00:00,NO2,40.0,32.0,ug/m3,mean24,False
+"Teri Gram, Gurugram - HSPCB",2026-12-16 18:00:00,OZONE,25.0,25.0,ug/m3,mean8,False
+"Teri Gram, Gurugram - HSPCB",2026-12-16 18:00:00,PM10,175.0,212.5,ug/m3,mean24,False
+"Teri Gram, Gurugram - HSPCB",2026-12-16 18:00:00,PM2.5,246.0,103.8,ug/m3,mean24,False
+"Teri Gram, Gurugram - HSPCB",2026-12-16 18:00:00,SO2,16.0,12.8,ug/m3,mean24,False
 "Tikri Kalan ,Delhi-DPCC",2026-10-13 16:00:00,CO,32.0,0.64,mg/m3,mean8,False
 "Tikri Kalan ,Delhi-DPCC",2026-10-13 16:00:00,NO2,69.0,55.2,ug/m3,mean24,False
 "Tikri Kalan ,Delhi-DPCC",2026-10-13 16:00:00,OZONE,185.0,157.8,ug/m3,mean8,False
@@ -37225,6 +37640,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Tikri Kalan, Delhi-DPCC",2026-12-16 11:00:00,PM10,172.0,208.0,ug/m3,mean24,False
 "Tikri Kalan, Delhi-DPCC",2026-12-16 11:00:00,PM2.5,268.0,110.4,ug/m3,mean24,False
 "Tikri Kalan, Delhi-DPCC",2026-12-16 11:00:00,SO2,7.0,5.6,ug/m3,mean24,False
+"Tikri Kalan, Delhi-DPCC",2026-12-16 18:00:00,CO,44.0,0.88,mg/m3,mean8,False
+"Tikri Kalan, Delhi-DPCC",2026-12-16 18:00:00,NO2,80.0,64.0,ug/m3,mean24,False
+"Tikri Kalan, Delhi-DPCC",2026-12-16 18:00:00,OZONE,155.0,137.4,ug/m3,mean8,False
+"Tikri Kalan, Delhi-DPCC",2026-12-16 18:00:00,PM10,180.0,220.0,ug/m3,mean24,False
+"Tikri Kalan, Delhi-DPCC",2026-12-16 18:00:00,PM2.5,274.0,112.2,ug/m3,mean24,False
+"Tikri Kalan, Delhi-DPCC",2026-12-16 18:00:00,SO2,8.0,6.4,ug/m3,mean24,False
 "Uttam Nagar ,Delhi-DPCC",2026-10-13 16:00:00,CO,66.0,1.32,mg/m3,mean8,False
 "Uttam Nagar ,Delhi-DPCC",2026-10-13 16:00:00,NO2,66.0,52.8,ug/m3,mean24,False
 "Uttam Nagar ,Delhi-DPCC",2026-10-13 16:00:00,OZONE,208.0,171.2,ug/m3,mean8,False
@@ -37649,6 +38070,11 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Uttam Nagar, Delhi-DPCC",2026-12-16 11:00:00,OZONE,8.0,8.0,ug/m3,mean8,False
 "Uttam Nagar, Delhi-DPCC",2026-12-16 11:00:00,PM10,249.0,299.0,ug/m3,mean24,False
 "Uttam Nagar, Delhi-DPCC",2026-12-16 11:00:00,SO2,4.0,3.2,ug/m3,mean24,False
+"Uttam Nagar, Delhi-DPCC",2026-12-16 18:00:00,CO,52.0,1.04,mg/m3,mean8,False
+"Uttam Nagar, Delhi-DPCC",2026-12-16 18:00:00,NO2,13.0,10.4,ug/m3,mean24,False
+"Uttam Nagar, Delhi-DPCC",2026-12-16 18:00:00,OZONE,24.0,24.0,ug/m3,mean8,False
+"Uttam Nagar, Delhi-DPCC",2026-12-16 18:00:00,PM10,259.0,309.0,ug/m3,mean24,False
+"Uttam Nagar, Delhi-DPCC",2026-12-16 18:00:00,SO2,4.0,3.2,ug/m3,mean24,False
 "Vasundhara Enclave, Delhi - DPCC",2026-10-13 16:00:00,CO,76.0,1.52,mg/m3,mean8,False
 "Vasundhara Enclave, Delhi - DPCC",2026-10-13 16:00:00,NO2,75.0,60.0,ug/m3,mean24,False
 "Vasundhara Enclave, Delhi - DPCC",2026-10-13 16:00:00,OZONE,97.0,97.0,ug/m3,mean8,False
@@ -38110,6 +38536,11 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Vasundhara Enclave, Delhi - DPCC",2026-12-16 11:00:00,OZONE,2.0,2.0,ug/m3,mean8,False
 "Vasundhara Enclave, Delhi - DPCC",2026-12-16 11:00:00,PM10,163.0,194.5,ug/m3,mean24,False
 "Vasundhara Enclave, Delhi - DPCC",2026-12-16 11:00:00,SO2,8.0,6.4,ug/m3,mean24,False
+"Vasundhara Enclave, Delhi - DPCC",2026-12-16 18:00:00,CO,68.0,1.36,mg/m3,mean8,False
+"Vasundhara Enclave, Delhi - DPCC",2026-12-16 18:00:00,NO2,49.0,39.2,ug/m3,mean24,False
+"Vasundhara Enclave, Delhi - DPCC",2026-12-16 18:00:00,OZONE,23.0,23.0,ug/m3,mean8,False
+"Vasundhara Enclave, Delhi - DPCC",2026-12-16 18:00:00,PM10,174.0,211.0,ug/m3,mean24,False
+"Vasundhara Enclave, Delhi - DPCC",2026-12-16 18:00:00,SO2,10.0,8.0,ug/m3,mean24,False
 "Vasundhara, Ghaziabad - UPPCB",2026-09-17 01:00:00,CO,29.0,0.58,mg/m3,mean8,False
 "Vasundhara, Ghaziabad - UPPCB",2026-09-17 01:00:00,NO2,44.0,35.2,ug/m3,mean24,False
 "Vasundhara, Ghaziabad - UPPCB",2026-09-17 01:00:00,OZONE,37.0,37.0,ug/m3,mean8,False
@@ -38611,6 +39042,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Vasundhara, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM10,121.0,131.5,ug/m3,mean24,False
 "Vasundhara, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM2.5,220.0,96.0,ug/m3,mean24,False
 "Vasundhara, Ghaziabad - UPPCB",2026-12-16 11:00:00,SO2,17.0,13.6,ug/m3,mean24,False
+"Vasundhara, Ghaziabad - UPPCB",2026-12-16 18:00:00,CO,59.0,1.18,mg/m3,mean8,False
+"Vasundhara, Ghaziabad - UPPCB",2026-12-16 18:00:00,NO2,80.0,64.0,ug/m3,mean24,False
+"Vasundhara, Ghaziabad - UPPCB",2026-12-16 18:00:00,OZONE,22.0,22.0,ug/m3,mean8,False
+"Vasundhara, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM10,130.0,145.0,ug/m3,mean24,False
+"Vasundhara, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM2.5,253.0,105.9,ug/m3,mean24,False
+"Vasundhara, Ghaziabad - UPPCB",2026-12-16 18:00:00,SO2,18.0,14.4,ug/m3,mean24,False
 "Ved Vihar-Loni, Ghaziabad - UPPCB",2026-09-17 01:00:00,CO,92.0,1.84,mg/m3,mean8,False
 "Ved Vihar-Loni, Ghaziabad - UPPCB",2026-09-17 01:00:00,NO2,34.0,27.2,ug/m3,mean24,False
 "Ved Vihar-Loni, Ghaziabad - UPPCB",2026-09-17 01:00:00,OZONE,16.0,16.0,ug/m3,mean8,False
@@ -39067,6 +39504,11 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Ved Vihar-Loni, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM10,229.0,279.0,ug/m3,mean24,False
 "Ved Vihar-Loni, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM2.5,349.0,183.7,ug/m3,mean24,False
 "Ved Vihar-Loni, Ghaziabad - UPPCB",2026-12-16 11:00:00,SO2,2.0,1.6,ug/m3,mean24,False
+"Ved Vihar-Loni, Ghaziabad - UPPCB",2026-12-16 18:00:00,CO,74.0,1.48,mg/m3,mean8,False
+"Ved Vihar-Loni, Ghaziabad - UPPCB",2026-12-16 18:00:00,OZONE,16.0,16.0,ug/m3,mean8,False
+"Ved Vihar-Loni, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM10,237.0,287.0,ug/m3,mean24,False
+"Ved Vihar-Loni, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM2.5,363.0,201.9,ug/m3,mean24,False
+"Ved Vihar-Loni, Ghaziabad - UPPCB",2026-12-16 18:00:00,SO2,1.0,0.8,ug/m3,mean24,False
 "Vikas Sadan, Gurugram - HSPCB",2026-09-17 01:00:00,CO,27.0,0.54,mg/m3,mean8,False
 "Vikas Sadan, Gurugram - HSPCB",2026-09-17 01:00:00,NO2,10.0,8.0,ug/m3,mean24,False
 "Vikas Sadan, Gurugram - HSPCB",2026-09-17 01:00:00,OZONE,2.0,2.0,ug/m3,mean8,False
@@ -39614,6 +40056,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Vikas Sadan, Gurugram - HSPCB",2026-12-16 11:00:00,PM10,134.0,151.0,ug/m3,mean24,False
 "Vikas Sadan, Gurugram - HSPCB",2026-12-16 11:00:00,PM2.5,107.0,62.1,ug/m3,mean24,False
 "Vikas Sadan, Gurugram - HSPCB",2026-12-16 11:00:00,SO2,11.0,8.8,ug/m3,mean24,False
+"Vikas Sadan, Gurugram - HSPCB",2026-12-16 18:00:00,CO,21.0,0.42,mg/m3,mean8,False
+"Vikas Sadan, Gurugram - HSPCB",2026-12-16 18:00:00,NO2,9.0,7.2,ug/m3,mean24,False
+"Vikas Sadan, Gurugram - HSPCB",2026-12-16 18:00:00,OZONE,19.0,19.0,ug/m3,mean8,False
+"Vikas Sadan, Gurugram - HSPCB",2026-12-16 18:00:00,PM10,135.0,152.5,ug/m3,mean24,False
+"Vikas Sadan, Gurugram - HSPCB",2026-12-16 18:00:00,PM2.5,120.0,66.0,ug/m3,mean24,False
+"Vikas Sadan, Gurugram - HSPCB",2026-12-16 18:00:00,SO2,12.0,9.6,ug/m3,mean24,False
 "Vivek Vihar, Delhi - DPCC",2026-09-17 01:00:00,CO,79.0,1.58,mg/m3,mean8,False
 "Vivek Vihar, Delhi - DPCC",2026-09-17 01:00:00,NO2,48.0,38.4,ug/m3,mean24,False
 "Vivek Vihar, Delhi - DPCC",2026-09-17 01:00:00,OZONE,21.0,21.0,ug/m3,mean8,False
@@ -40159,6 +40607,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Vivek Vihar, Delhi - DPCC",2026-12-16 11:00:00,PM10,237.0,287.0,ug/m3,mean24,False
 "Vivek Vihar, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,329.0,157.7,ug/m3,mean24,False
 "Vivek Vihar, Delhi - DPCC",2026-12-16 11:00:00,SO2,6.0,4.8,ug/m3,mean24,False
+"Vivek Vihar, Delhi - DPCC",2026-12-16 18:00:00,CO,12.0,0.24,mg/m3,mean8,False
+"Vivek Vihar, Delhi - DPCC",2026-12-16 18:00:00,NO2,97.0,77.6,ug/m3,mean24,False
+"Vivek Vihar, Delhi - DPCC",2026-12-16 18:00:00,OZONE,20.0,20.0,ug/m3,mean8,False
+"Vivek Vihar, Delhi - DPCC",2026-12-16 18:00:00,PM10,259.0,309.0,ug/m3,mean24,False
+"Vivek Vihar, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,357.0,194.1,ug/m3,mean24,False
+"Vivek Vihar, Delhi - DPCC",2026-12-16 18:00:00,SO2,10.0,8.0,ug/m3,mean24,False
 "Wave City, Ghaziabad - UPPCB",2026-09-17 01:00:00,CO,102.0,2.16,mg/m3,mean8,False
 "Wave City, Ghaziabad - UPPCB",2026-09-17 01:00:00,NO2,28.0,22.4,ug/m3,mean24,False
 "Wave City, Ghaziabad - UPPCB",2026-09-17 01:00:00,OZONE,14.0,14.0,ug/m3,mean8,False
@@ -40661,6 +41115,12 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Wave City, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM10,192.0,238.0,ug/m3,mean24,False
 "Wave City, Ghaziabad - UPPCB",2026-12-16 11:00:00,PM2.5,255.0,106.5,ug/m3,mean24,False
 "Wave City, Ghaziabad - UPPCB",2026-12-16 11:00:00,SO2,9.0,7.2,ug/m3,mean24,False
+"Wave City, Ghaziabad - UPPCB",2026-12-16 18:00:00,CO,23.0,0.46,mg/m3,mean8,False
+"Wave City, Ghaziabad - UPPCB",2026-12-16 18:00:00,NO2,25.0,20.0,ug/m3,mean24,False
+"Wave City, Ghaziabad - UPPCB",2026-12-16 18:00:00,OZONE,50.0,50.0,ug/m3,mean8,False
+"Wave City, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM10,213.0,263.0,ug/m3,mean24,False
+"Wave City, Ghaziabad - UPPCB",2026-12-16 18:00:00,PM2.5,295.0,118.5,ug/m3,mean24,False
+"Wave City, Ghaziabad - UPPCB",2026-12-16 18:00:00,SO2,11.0,8.8,ug/m3,mean24,False
 "Wazirpur, Delhi - DPCC",2026-09-17 01:00:00,CO,41.0,0.82,mg/m3,mean8,False
 "Wazirpur, Delhi - DPCC",2026-09-17 01:00:00,NO2,47.0,37.6,ug/m3,mean24,False
 "Wazirpur, Delhi - DPCC",2026-09-17 01:00:00,OZONE,8.0,8.0,ug/m3,mean8,False
@@ -41213,3 +41673,9 @@ Pusa_IMD,2026-09-25 18:00:00,SO2,14.0,11.2,ug/m3,mean24,False
 "Wazirpur, Delhi - DPCC",2026-12-16 11:00:00,PM10,334.0,377.2,ug/m3,mean24,False
 "Wazirpur, Delhi - DPCC",2026-12-16 11:00:00,PM2.5,349.0,183.7,ug/m3,mean24,False
 "Wazirpur, Delhi - DPCC",2026-12-16 11:00:00,SO2,14.0,11.2,ug/m3,mean24,False
+"Wazirpur, Delhi - DPCC",2026-12-16 18:00:00,CO,65.0,1.3,mg/m3,mean8,False
+"Wazirpur, Delhi - DPCC",2026-12-16 18:00:00,NO2,100.0,80.0,ug/m3,mean24,False
+"Wazirpur, Delhi - DPCC",2026-12-16 18:00:00,OZONE,28.0,28.0,ug/m3,mean8,False
+"Wazirpur, Delhi - DPCC",2026-12-16 18:00:00,PM10,344.0,385.2,ug/m3,mean24,False
+"Wazirpur, Delhi - DPCC",2026-12-16 18:00:00,PM2.5,372.0,213.6,ug/m3,mean24,False
+"Wazirpur, Delhi - DPCC",2026-12-16 18:00:00,SO2,18.0,14.4,ug/m3,mean24,False
