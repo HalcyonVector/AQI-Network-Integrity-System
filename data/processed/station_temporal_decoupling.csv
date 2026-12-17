@@ -1,62 +1,62 @@
 station,n_days,rho,network_median_rho,z,p_low,q_value,flag,reason
-"Govindpuram, Ghaziabad - UPPCB",47,0.231,0.674,-3.651,0.0,0.004,True,PM2.5 decoupled from satellite vs peers
-"Vikas Sadan, Gurugram - HSPCB",40,0.093,0.674,-4.163,0.0,0.001,True,PM2.5 decoupled from satellite vs peers
-"Sanjay Nagar, Ghaziabad - UPPCB",49,0.302,0.674,-3.242,0.001,0.012,True,PM2.5 decoupled from satellite vs peers
-"NSIT Dwarka, Delhi - CPCB",41,0.279,0.674,-3.094,0.001,0.012,True,PM2.5 decoupled from satellite vs peers
-"Ved Vihar-Loni, Ghaziabad - UPPCB",37,0.248,0.674,-3.107,0.001,0.012,True,PM2.5 decoupled from satellite vs peers
-"Sector 11, Faridabad - HSPCB",41,0.346,0.674,-2.663,0.004,0.036,True,PM2.5 decoupled from satellite vs peers
-"IGNOU_Maidan Garhi, Delhi - DPCC",48,0.381,0.674,-2.641,0.004,0.036,True,PM2.5 decoupled from satellite vs peers
-"Indirapuram, Ghaziabad - UPPCB",45,0.378,0.674,-2.569,0.005,0.039,True,PM2.5 decoupled from satellite vs peers
-"Wave City, Ghaziabad - UPPCB",49,0.435,0.674,-2.253,0.012,0.082,True,PM2.5 decoupled from satellite vs peers
-"Sector 30, Faridabad - HSPCB",45,0.452,0.674,-2.028,0.021,0.13,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
-"New Industrial Town, Faridabad - HSPCB",41,0.448,0.674,-1.957,0.025,0.14,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
-"IHBAS, Dilshad Garden, Delhi - CPCB",47,0.483,0.674,-1.822,0.034,0.174,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
-"Cantonment Area, Delhi - DPCC",33,0.465,0.674,-1.629,0.052,0.243,False,tracks satellite like the network
-"Sector-51, Gurugram - HSPCB",49,0.517,0.674,-1.577,0.057,0.25,False,tracks satellite like the network
-"Nangloi,Delhi-DPCC",13,0.341,0.674,-1.383,0.083,0.339,False,tracks satellite like the network
-"Sector - 125, Noida - UPPCB",18,0.432,0.674,-1.299,0.097,0.37,False,tracks satellite like the network
-"Sector-116, Noida - UPPCB",48,0.55,0.674,-1.261,0.104,0.372,False,tracks satellite like the network
-"Loni, Ghaziabad - UPPCB",46,0.554,0.674,-1.2,0.115,0.39,False,tracks satellite like the network
-"Narela, Delhi - DPCC",45,0.604,0.674,-0.727,0.234,0.75,False,tracks satellite like the network
-"Sector - 62, Noida - IITM",17,0.559,0.674,-0.661,0.254,0.776,False,tracks satellite like the network
-"Pusa, Delhi - DPCC",41,0.621,0.674,-0.532,0.297,0.857,False,tracks satellite like the network
-"Vasundhara, Ghaziabad - UPPCB",45,0.63,0.674,-0.467,0.32,0.857,False,tracks satellite like the network
-"Shadipur, Delhi - CPCB",47,0.632,0.674,-0.459,0.323,0.857,False,tracks satellite like the network
-"Anand Vihar, Delhi - DPCC",49,0.639,0.674,-0.397,0.346,0.879,False,tracks satellite like the network
-"Teri Gram, Gurugram - HSPCB",51,0.645,0.674,-0.334,0.369,0.901,False,tracks satellite like the network
-"IGI Airport (T3), Delhi - IITM",45,0.657,0.674,-0.187,0.426,0.914,False,tracks satellite like the network
-"NISE Gwal Pahari, Gurugram - IITM",48,0.662,0.674,-0.136,0.446,0.914,False,tracks satellite like the network
-"Mandir Marg, Delhi - DPCC",46,0.662,0.674,-0.131,0.448,0.914,False,tracks satellite like the network
-"Sri Aurobindo Marg, Delhi - DPCC",46,0.668,0.674,-0.068,0.473,0.914,False,tracks satellite like the network
-"Bawana, Delhi - DPCC",46,0.674,0.674,-0.002,0.499,0.914,False,tracks satellite like the network
-"Sector-1, Noida - UPPCB",47,0.674,0.674,0.0,0.5,0.914,False,tracks satellite like the network
-"Alipur, Delhi - DPCC",49,0.684,0.674,0.115,0.546,0.914,False,tracks satellite like the network
-"NSUT Jaffarpur, Delhi - DPCC",51,0.688,0.674,0.171,0.568,0.914,False,tracks satellite like the network
-"ITO, Delhi - CPCB",41,0.694,0.674,0.216,0.586,0.914,False,tracks satellite like the network
-"R K Puram, Delhi - DPCC",50,0.693,0.674,0.224,0.589,0.914,False,tracks satellite like the network
-"Vivek Vihar, Delhi - DPCC",48,0.7,0.674,0.315,0.624,0.914,False,tracks satellite like the network
-"Patparganj, Delhi - DPCC",49,0.701,0.674,0.325,0.627,0.914,False,tracks satellite like the network
-"IMD Lodhi Road, Delhi - IITM",50,0.706,0.674,0.393,0.653,0.914,False,tracks satellite like the network
-"Sonia Vihar, Delhi - DPCC",47,0.708,0.674,0.4,0.655,0.914,False,tracks satellite like the network
-"Najafgarh, Delhi - DPCC",52,0.706,0.674,0.405,0.657,0.914,False,tracks satellite like the network
-"Rohini, Delhi - DPCC",50,0.708,0.674,0.415,0.661,0.914,False,tracks satellite like the network
-"JNU, Delhi - DPCC",46,0.711,0.674,0.436,0.668,0.914,False,tracks satellite like the network
-"Sirifort, Delhi - CPCB",48,0.711,0.674,0.452,0.674,0.914,False,tracks satellite like the network
-"DTU, Delhi - CPCB",50,0.714,0.674,0.499,0.691,0.914,False,tracks satellite like the network
-"Talkatora Garden, Delhi - DPCC",47,0.722,0.674,0.581,0.719,0.914,False,tracks satellite like the network
-"Jahangirpuri, Delhi - DPCC",49,0.723,0.674,0.607,0.728,0.914,False,tracks satellite like the network
-"Jawaharlal Nehru Stadium, Delhi - DPCC",50,0.727,0.674,0.675,0.75,0.914,False,tracks satellite like the network
-"Okhla Phase-2, Delhi - DPCC",48,0.731,0.674,0.715,0.763,0.914,False,tracks satellite like the network
-"Nehru Nagar, Delhi - DPCC",49,0.734,0.674,0.765,0.778,0.914,False,tracks satellite like the network
-"Dwarka-Sector 8, Delhi - DPCC ",51,0.733,0.674,0.768,0.779,0.914,False,tracks satellite like the network
-"Punjabi Bagh, Delhi - DPCC",48,0.736,0.674,0.774,0.781,0.914,False,tracks satellite like the network
-"Major Dhyan Chand National Stadium, Delhi - DPCC",49,0.742,0.674,0.87,0.808,0.914,False,tracks satellite like the network
-"IIT Delhi, Delhi - IITM",49,0.748,0.674,0.959,0.831,0.914,False,tracks satellite like the network
-"Wazirpur, Delhi - DPCC",51,0.748,0.674,0.982,0.837,0.914,False,tracks satellite like the network
-"CRRI Mathura Road, Delhi - IITM",47,0.754,0.674,1.028,0.848,0.914,False,tracks satellite like the network
-"Ashok Vihar, Delhi - DPCC",46,0.756,0.674,1.04,0.851,0.914,False,tracks satellite like the network
-"Dr. Karni Singh Shooting Range, Delhi - DPCC",45,0.758,0.674,1.054,0.854,0.914,False,tracks satellite like the network
-"Mundka, Delhi - DPCC",50,0.759,0.674,1.133,0.871,0.916,False,tracks satellite like the network
-"Burari Crossing, Delhi - IITM",49,0.772,0.674,1.322,0.907,0.935,False,tracks satellite like the network
-"Commonwealth Sports Complex, Delhi - DPCC",51,0.776,0.674,1.418,0.922,0.935,False,tracks satellite like the network
-"Chandni Chowk, Delhi - IITM",48,0.785,0.674,1.514,0.935,0.935,False,tracks satellite like the network
+"Govindpuram, Ghaziabad - UPPCB",48,0.214,0.674,-3.802,0.0,0.002,True,PM2.5 decoupled from satellite vs peers
+"Sanjay Nagar, Ghaziabad - UPPCB",50,0.271,0.674,-3.495,0.0,0.005,True,PM2.5 decoupled from satellite vs peers
+"Vikas Sadan, Gurugram - HSPCB",41,0.095,0.674,-4.202,0.0,0.001,True,PM2.5 decoupled from satellite vs peers
+"NSIT Dwarka, Delhi - CPCB",42,0.265,0.674,-3.221,0.001,0.01,True,PM2.5 decoupled from satellite vs peers
+"Ved Vihar-Loni, Ghaziabad - UPPCB",37,0.248,0.674,-3.105,0.001,0.012,True,PM2.5 decoupled from satellite vs peers
+"IGNOU_Maidan Garhi, Delhi - DPCC",49,0.358,0.674,-2.839,0.002,0.022,True,PM2.5 decoupled from satellite vs peers
+"Sector 11, Faridabad - HSPCB",42,0.33,0.674,-2.797,0.003,0.022,True,PM2.5 decoupled from satellite vs peers
+"Indirapuram, Ghaziabad - UPPCB",45,0.378,0.674,-2.567,0.005,0.039,True,PM2.5 decoupled from satellite vs peers
+"Wave City, Ghaziabad - UPPCB",49,0.435,0.674,-2.251,0.012,0.083,True,PM2.5 decoupled from satellite vs peers
+"New Industrial Town, Faridabad - HSPCB",42,0.451,0.674,-1.959,0.025,0.14,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
+"Sector 30, Faridabad - HSPCB",46,0.464,0.674,-1.956,0.025,0.14,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
+"Cantonment Area, Delhi - DPCC",34,0.435,0.674,-1.851,0.032,0.163,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
+"IHBAS, Dilshad Garden, Delhi - CPCB",48,0.5,0.674,-1.697,0.045,0.21,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
+"Sector-51, Gurugram - HSPCB",50,0.52,0.674,-1.566,0.059,0.256,False,tracks satellite like the network
+"Nangloi,Delhi-DPCC",13,0.341,0.674,-1.382,0.084,0.34,False,tracks satellite like the network
+"Sector-116, Noida - UPPCB",49,0.546,0.674,-1.312,0.095,0.349,False,tracks satellite like the network
+"Sector - 125, Noida - UPPCB",18,0.432,0.674,-1.298,0.097,0.349,False,tracks satellite like the network
+"Loni, Ghaziabad - UPPCB",47,0.551,0.674,-1.244,0.107,0.362,False,tracks satellite like the network
+"Narela, Delhi - DPCC",46,0.597,0.674,-0.8,0.212,0.68,False,tracks satellite like the network
+"Sector - 62, Noida - IITM",17,0.559,0.674,-0.66,0.255,0.773,False,tracks satellite like the network
+"Pusa, Delhi - DPCC",42,0.612,0.674,-0.624,0.266,0.773,False,tracks satellite like the network
+"Vasundhara, Ghaziabad - UPPCB",45,0.63,0.674,-0.466,0.321,0.867,False,tracks satellite like the network
+"Anand Vihar, Delhi - DPCC",50,0.637,0.674,-0.415,0.339,0.867,False,tracks satellite like the network
+"Shadipur, Delhi - CPCB",48,0.639,0.674,-0.395,0.346,0.867,False,tracks satellite like the network
+"Sri Aurobindo Marg, Delhi - DPCC",47,0.643,0.674,-0.338,0.368,0.867,False,tracks satellite like the network
+"IGI Airport (T3), Delhi - IITM",46,0.644,0.674,-0.333,0.37,0.867,False,tracks satellite like the network
+"Mandir Marg, Delhi - DPCC",47,0.659,0.674,-0.171,0.432,0.904,False,tracks satellite like the network
+"Teri Gram, Gurugram - HSPCB",53,0.663,0.674,-0.128,0.449,0.904,False,tracks satellite like the network
+"NISE Gwal Pahari, Gurugram - IITM",49,0.665,0.674,-0.108,0.457,0.904,False,tracks satellite like the network
+"Bawana, Delhi - DPCC",46,0.674,0.674,0.0,0.5,0.904,False,tracks satellite like the network
+"Sector-1, Noida - UPPCB",48,0.674,0.674,-0.001,0.5,0.904,False,tracks satellite like the network
+"Alipur, Delhi - DPCC",49,0.684,0.674,0.117,0.546,0.904,False,tracks satellite like the network
+"NSUT Jaffarpur, Delhi - DPCC",52,0.687,0.674,0.165,0.566,0.904,False,tracks satellite like the network
+"R K Puram, Delhi - DPCC",51,0.691,0.674,0.21,0.583,0.904,False,tracks satellite like the network
+"Patparganj, Delhi - DPCC",50,0.695,0.674,0.254,0.6,0.904,False,tracks satellite like the network
+"ITO, Delhi - CPCB",42,0.697,0.674,0.259,0.602,0.904,False,tracks satellite like the network
+"Vivek Vihar, Delhi - DPCC",49,0.697,0.674,0.272,0.607,0.904,False,tracks satellite like the network
+"Sonia Vihar, Delhi - DPCC",48,0.698,0.674,0.291,0.615,0.904,False,tracks satellite like the network
+"IMD Lodhi Road, Delhi - IITM",51,0.702,0.674,0.353,0.638,0.904,False,tracks satellite like the network
+"Najafgarh, Delhi - DPCC",53,0.704,0.674,0.377,0.647,0.904,False,tracks satellite like the network
+"JNU, Delhi - DPCC",47,0.707,0.674,0.396,0.654,0.904,False,tracks satellite like the network
+"Rohini, Delhi - DPCC",51,0.706,0.674,0.398,0.655,0.904,False,tracks satellite like the network
+"Sirifort, Delhi - CPCB",49,0.711,0.674,0.45,0.674,0.904,False,tracks satellite like the network
+"DTU, Delhi - CPCB",51,0.713,0.674,0.489,0.687,0.904,False,tracks satellite like the network
+"Talkatora Garden, Delhi - DPCC",48,0.717,0.674,0.525,0.7,0.904,False,tracks satellite like the network
+"Jawaharlal Nehru Stadium, Delhi - DPCC",51,0.717,0.674,0.544,0.707,0.904,False,tracks satellite like the network
+"Jahangirpuri, Delhi - DPCC",50,0.719,0.674,0.572,0.716,0.904,False,tracks satellite like the network
+"Punjabi Bagh, Delhi - DPCC",49,0.72,0.674,0.572,0.716,0.904,False,tracks satellite like the network
+"Wazirpur, Delhi - DPCC",52,0.728,0.674,0.709,0.761,0.904,False,tracks satellite like the network
+"Dwarka-Sector 8, Delhi - DPCC ",53,0.728,0.674,0.714,0.762,0.904,False,tracks satellite like the network
+"Major Dhyan Chand National Stadium, Delhi - DPCC",50,0.73,0.674,0.72,0.764,0.904,False,tracks satellite like the network
+"Okhla Phase-2, Delhi - DPCC",49,0.741,0.674,0.863,0.806,0.904,False,tracks satellite like the network
+"Nehru Nagar, Delhi - DPCC",50,0.741,0.674,0.868,0.807,0.904,False,tracks satellite like the network
+"IIT Delhi, Delhi - IITM",50,0.742,0.674,0.89,0.813,0.904,False,tracks satellite like the network
+"CRRI Mathura Road, Delhi - IITM",48,0.747,0.674,0.94,0.826,0.904,False,tracks satellite like the network
+"Ashok Vihar, Delhi - DPCC",47,0.754,0.674,1.034,0.849,0.904,False,tracks satellite like the network
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",45,0.758,0.674,1.055,0.854,0.904,False,tracks satellite like the network
+"Mundka, Delhi - DPCC",51,0.754,0.674,1.079,0.86,0.904,False,tracks satellite like the network
+"Burari Crossing, Delhi - IITM",50,0.76,0.674,1.152,0.875,0.905,False,tracks satellite like the network
+"Chandni Chowk, Delhi - IITM",49,0.775,0.674,1.367,0.914,0.924,False,tracks satellite like the network
+"Commonwealth Sports Complex, Delhi - DPCC",52,0.776,0.674,1.435,0.924,0.924,False,tracks satellite like the network
