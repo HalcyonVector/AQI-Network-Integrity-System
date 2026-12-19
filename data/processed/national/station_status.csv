@@ -436,8 +436,8 @@ openaq_id,last_hour,hours_audit_window,completeness,latest_day,pm25_latest_day,l
 3409409,2026-12-15 23:00:00,275,0.3819444444444444,2026-12-15,,none,,False,insufficient hours (0 < 72),"Govt. Girls Inter College, Kashipur - UKPCB",Kashipur,Uttarakhand,29.2124114,78.96117530000001
 3409408,2026-12-15 23:00:00,454,0.6305555555555555,2026-12-15,,none,,False,insufficient hours (0 < 72),"Shivaji Nagar, Rishikesh - UKPCB",Rishikesh,Uttarakhand,30.075911,78.2859547
 5602,2026-12-15 23:00:00,638,0.8861111111111111,2026-12-15,43.854166666666664,ok,0.0,False,consistent with neighbours,"Asansol Court Area, Asansol - WBPCB",Asansol,West Bengal,23.685297,86.945968
-3409521,2026-12-15 23:00:00,599,0.8319444444444445,2026-12-15,52.64166666666667,flag,0.02355072463768116,False,sustained departure from neighbours x1 (13 h),"Evelyn Lodge, Asansol - WBPCB",Asansol,West Bengal,23.697936,86.944395
-3409522,2026-12-15 23:00:00,629,0.8736111111111111,2026-12-15,79.61578947368422,ok,0.0,False,consistent with neighbours,"Mahabir Colliery, Asansol - WBPCB",Asansol,West Bengal,23.618183,87.105718
+3409521,2026-12-15 23:00:00,599,0.8319444444444445,2026-12-15,52.64166666666667,flag,0.02462121212121212,False,sustained departure from neighbours x1 (13 h),"Evelyn Lodge, Asansol - WBPCB",Asansol,West Bengal,23.697936,86.944395
+3409522,2026-12-15 23:00:00,605,0.8402777777777778,2026-12-15,79.61578947368422,ok,0.0,False,consistent with neighbours,"Mahabir Colliery, Asansol - WBPCB",Asansol,West Bengal,23.618183,87.105718
 3409525,2026-12-15 22:00:00,665,0.9236111111111112,2026-12-15,44.92173913043479,ok,0.0,False,consistent with neighbours,"Trivenidevi Bhalotia College, Asansol - WBPCB",Asansol,West Bengal,23.616515,87.119133
 3409509,2026-12-15 23:00:00,666,0.925,2026-12-15,43.39166666666667,ok,0.0,False,consistent with neighbours,"SVSPA Campus, Barrackpore - WBPCB",Barrackpore,West Bengal,22.7605581,88.3617589
 3409529,2026-12-15 23:00:00,628,0.8722222222222222,2026-12-15,40.733333333333334,ok,0.0,False,consistent with neighbours,"Mahishkapur Road_B-Zone, Durgapur - WBPCB",Durgapur,West Bengal,23.567923,87.306843
