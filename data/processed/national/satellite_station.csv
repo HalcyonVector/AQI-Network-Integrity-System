@@ -1,356 +1,356 @@
 n_days,rho,network_median_rho,z,p_low,q_value,flag,reason,group,q_global,openaq_id,name,city,region
 10,-0.83,0.474,-4.253,0.0,0.0,True,PM2.5 decoupled from the satellite vs regional peers,7,0.0,3409372,"Gangineni Cheruvu, Chittoor - APPCB",Chittoor,Chennai
-14,-0.077,0.474,-1.853,0.032,0.112,False,"watch: looks decoupled, not significant across the country",7,0.49391304347826087,2586,"Manali, Chennai - CPCB",Chennai,Chennai
-10,0.358,0.474,-0.352,0.363,0.846,False,tracks the satellite like its peers,7,0.9484871794871795,12046,"Perungudi, Chennai - TNPCB",Chennai,Chennai
-11,0.474,0.474,0.0,0.5,0.875,False,tracks the satellite like its peers,7,0.9484871794871795,10780,"Manali Village, Chennai - TNPCB",Chennai,Chennai
-12,0.594,0.474,0.48,0.684,0.958,False,tracks the satellite like its peers,7,0.97375,45008,"Anthoni Pillai Nagar, Gummidipoondi - TNPCB",Gummidipoondi,Chennai
+14,-0.077,0.474,-1.853,0.032,0.112,False,"watch: looks decoupled, not significant across the country",7,0.5325,2586,"Manali, Chennai - CPCB",Chennai,Chennai
+10,0.358,0.474,-0.352,0.363,0.846,False,tracks the satellite like its peers,7,0.9514720812182741,12046,"Perungudi, Chennai - TNPCB",Chennai,Chennai
+11,0.474,0.474,0.0,0.5,0.875,False,tracks the satellite like its peers,7,0.9514720812182741,10780,"Manali Village, Chennai - TNPCB",Chennai,Chennai
+12,0.594,0.474,0.48,0.684,0.958,False,tracks the satellite like its peers,7,0.9806560283687944,45008,"Anthoni Pillai Nagar, Gummidipoondi - TNPCB",Gummidipoondi,Chennai
 14,0.758,0.474,1.493,0.932,0.986,False,tracks the satellite like its peers,7,0.999,11581,"Arumbakkam, Chennai - TNPCB",Chennai,Chennai
 12,0.86,0.474,2.204,0.986,0.986,False,tracks the satellite like its peers,7,0.999,11579,"Kodungaiyur, Chennai - TNPCB",Chennai,Chennai
-21,-0.613,-0.116,-2.39,0.008,0.04,False,no flag: this region's stations do not track the satellite,8,0.20285714285714285,44513,"Kadri, Mangalore - KSPCB",Mangalore,Chikkamagaluru
+21,-0.613,-0.116,-2.39,0.008,0.04,False,no flag: this region's stations do not track the satellite,8,0.23666666666666666,44513,"Kadri, Mangalore - KSPCB",Mangalore,Chikkamagaluru
 11,-0.738,-0.116,-2.214,0.013,0.04,False,no flag: this region's stations do not track the satellite,8,0.3076666666666667,10902,"Kalyana Nagara, Chikkamagaluru - KSPCB",Chikkamagaluru,Chikkamagaluru
-16,-0.297,-0.116,-0.645,0.259,0.519,False,no flag: this region's stations do not track the satellite,8,0.9299115044247788,7289,"Hebbal 1st Stage, Mysuru - KSPCB",Mysuru,Chikkamagaluru
-19,0.065,-0.116,0.685,0.753,0.99,False,no flag: this region's stations do not track the satellite,8,0.97375,10747,"Thavakkara, Kannur - Kerala PCB",Kannur,Chikkamagaluru
-13,0.214,-0.116,0.997,0.841,0.99,False,no flag: this region's stations do not track the satellite,8,0.9853300330033004,11582,"Stuart Hill, Madikeri - KSPCB",Madikeri,Chikkamagaluru
+16,-0.297,-0.116,-0.645,0.259,0.519,False,no flag: this region's stations do not track the satellite,8,0.9194500000000001,7289,"Hebbal 1st Stage, Mysuru - KSPCB",Mysuru,Chikkamagaluru
+19,0.065,-0.116,0.685,0.753,0.99,False,no flag: this region's stations do not track the satellite,8,0.9806560283687944,10747,"Thavakkara, Kannur - Kerala PCB",Kannur,Chikkamagaluru
+13,0.214,-0.116,0.997,0.841,0.99,False,no flag: this region's stations do not track the satellite,8,0.9914309210526315,11582,"Stuart Hill, Madikeri - KSPCB",Madikeri,Chikkamagaluru
 23,0.412,-0.116,2.338,0.99,0.99,False,no flag: this region's stations do not track the satellite,8,0.999,220353,"Brahmagiri, Udupi - KSPCB",Udupi,Chikkamagaluru
-12,0.035,0.279,-0.713,0.238,0.831,False,no flag: this region's stations do not track the satellite,9,0.8988297872340425,5607,"Peenya, Bengaluru - CPCB",Bengaluru,Bengaluru
-14,0.138,0.279,-0.461,0.322,0.831,False,no flag: this region's stations do not track the satellite,9,0.9484871794871795,6954,"Chikkaballapur Rural, Chikkaballapur - KSPCB",Chikkaballapur,Bengaluru
-15,0.168,0.279,-0.384,0.351,0.831,False,no flag: this region's stations do not track the satellite,9,0.9484871794871795,6974,"Bapuji Nagar, Bengaluru - KSPCB",Bengaluru,Bengaluru
-18,0.264,0.279,-0.059,0.477,0.831,False,no flag: this region's stations do not track the satellite,9,0.9484871794871795,5548,"BTM Layout, Bengaluru - CPCB",Bengaluru,Bengaluru
-11,0.273,0.279,-0.019,0.493,0.831,False,no flag: this region's stations do not track the satellite,9,0.9484871794871795,6983,"Hombegowda Nagar, Bengaluru - KSPCB",Bengaluru,Bengaluru
-13,0.286,0.279,0.021,0.508,0.831,False,no flag: this region's stations do not track the satellite,9,0.9484871794871795,60656,"Tamaka Ind. Area, Kolar - KSPCB",Kolar,Bengaluru
-16,0.352,0.279,0.274,0.608,0.831,False,no flag: this region's stations do not track the satellite,9,0.97375,6973,"Jayanagar 5th Block, Bengaluru - KSPCB",Bengaluru,Bengaluru
-13,0.451,0.279,0.592,0.723,0.831,False,no flag: this region's stations do not track the satellite,9,0.97375,6975,"Silk Board, Bengaluru - KSPCB",Bengaluru,Bengaluru
-11,0.491,0.279,0.668,0.748,0.831,False,no flag: this region's stations do not track the satellite,9,0.97375,6984,"Hebbal, Bengaluru - KSPCB",Bengaluru,Bengaluru
+12,0.035,0.279,-0.713,0.238,0.831,False,no flag: this region's stations do not track the satellite,9,0.9179797979797979,5607,"Peenya, Bengaluru - CPCB",Bengaluru,Bengaluru
+14,0.138,0.279,-0.461,0.322,0.831,False,no flag: this region's stations do not track the satellite,9,0.9514720812182741,6954,"Chikkaballapur Rural, Chikkaballapur - KSPCB",Chikkaballapur,Bengaluru
+15,0.168,0.279,-0.384,0.351,0.831,False,no flag: this region's stations do not track the satellite,9,0.9514720812182741,6974,"Bapuji Nagar, Bengaluru - KSPCB",Bengaluru,Bengaluru
+18,0.264,0.279,-0.059,0.477,0.831,False,no flag: this region's stations do not track the satellite,9,0.9514720812182741,5548,"BTM Layout, Bengaluru - CPCB",Bengaluru,Bengaluru
+11,0.273,0.279,-0.019,0.493,0.831,False,no flag: this region's stations do not track the satellite,9,0.9514720812182741,6983,"Hombegowda Nagar, Bengaluru - KSPCB",Bengaluru,Bengaluru
+13,0.286,0.279,0.021,0.508,0.831,False,no flag: this region's stations do not track the satellite,9,0.9514720812182741,60656,"Tamaka Ind. Area, Kolar - KSPCB",Kolar,Bengaluru
+16,0.352,0.279,0.274,0.608,0.831,False,no flag: this region's stations do not track the satellite,9,0.9806560283687944,6973,"Jayanagar 5th Block, Bengaluru - KSPCB",Bengaluru,Bengaluru
+13,0.451,0.279,0.592,0.723,0.831,False,no flag: this region's stations do not track the satellite,9,0.9806560283687944,6975,"Silk Board, Bengaluru - KSPCB",Bengaluru,Bengaluru
+11,0.491,0.279,0.668,0.748,0.831,False,no flag: this region's stations do not track the satellite,9,0.9806560283687944,6984,"Hebbal, Bengaluru - KSPCB",Bengaluru,Bengaluru
 13,0.654,0.279,1.477,0.93,0.93,False,no flag: this region's stations do not track the satellite,9,0.999,10909,"Vijay Nagar, Ramanagara - KSPCB",Ramanagara,Bengaluru
-56,-0.32,0.085,-2.863,0.002,0.107,False,no flag: this region's stations do not track the satellite,11,0.142,6968,"Phase-1 GIDC, Vapi - GPCB",Vapi,Mumbai
-51,-0.22,0.085,-2.021,0.022,0.398,False,no flag: this region's stations do not track the satellite,11,0.39049999999999996,3409479,"Mindspace-Malad West, Mumbai - MPCB",Mumbai,Mumbai
-31,-0.277,0.085,-1.847,0.032,0.398,False,no flag: this region's stations do not track the satellite,11,0.49391304347826087,3409331,"Bhosari, Pune - IITM",Pune,Mumbai
-48,-0.193,0.085,-1.779,0.038,0.398,False,no flag: this region's stations do not track the satellite,11,0.5188461538461538,3409438,"Katraj Dairy, Pune - MPCB",Pune,Mumbai
-35,-0.237,0.085,-1.742,0.041,0.398,False,no flag: this region's stations do not track the satellite,11,0.5198214285714287,3409435,"Gavalinagar, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,Mumbai
-32,-0.233,0.085,-1.64,0.05,0.398,False,no flag: this region's stations do not track the satellite,11,0.5546875,3409436,"Park Street Wakad, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,Mumbai
-50,-0.145,0.085,-1.495,0.067,0.398,False,no flag: this region's stations do not track the satellite,11,0.5961320754716981,3409485,"Gokul Nagar, Bhiwandi - MPCB",Bhiwandi,Mumbai
-46,-0.144,0.085,-1.424,0.077,0.398,False,no flag: this region's stations do not track the satellite,11,0.5961320754716981,3409475,"Tondare-Taloja, Navi Mumbai - MPCB",Navi Mumbai,Mumbai
-56,-0.113,0.085,-1.365,0.086,0.398,False,no flag: this region's stations do not track the satellite,11,0.5961320754716981,3409511,"Shivaji Nagar, Mumbai - BMC",Mumbai,Mumbai
-44,-0.137,0.085,-1.348,0.089,0.398,False,no flag: this region's stations do not track the satellite,11,0.5961320754716981,3409470,"Katrap, Badlapur - MPCB",Badlapur,Mumbai
-57,-0.104,0.085,-1.316,0.094,0.398,False,no flag: this region's stations do not track the satellite,11,0.6077118644067797,3409480,"Bolinj, Virar - MPCB",Virar,Mumbai
-50,-0.112,0.085,-1.28,0.1,0.398,False,no flag: this region's stations do not track the satellite,11,0.6077118644067797,3409469,"Kasarvadavali, Thane - MPCB",Thane,Mumbai
-43,-0.127,0.085,-1.274,0.101,0.398,False,no flag: this region's stations do not track the satellite,11,0.6077118644067797,6967,"Sion, Mumbai - MPCB",Mumbai,Mumbai
-52,-0.096,0.085,-1.202,0.115,0.418,False,no flag: this region's stations do not track the satellite,11,0.6434375,3409484,"Sidhi Vinayak Nagar, Ulhasnagar - MPCB",Ulhasnagar,Mumbai
-37,-0.122,0.085,-1.142,0.127,0.431,False,no flag: this region's stations do not track the satellite,11,0.672910447761194,3409528,"Savta Mali Nagar, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad,Mumbai
-35,-0.099,0.085,-0.986,0.162,0.499,False,no flag: this region's stations do not track the satellite,11,0.7771621621621623,6927,"Colaba, Mumbai - MPCB",Mumbai,Mumbai
-39,-0.077,0.085,-0.922,0.178,0.499,False,no flag: this region's stations do not track the satellite,11,0.7943125,11609,"Mhada Colony, Pune - IITM",Pune,Mumbai
-43,-0.068,0.085,-0.918,0.179,0.499,False,no flag: this region's stations do not track the satellite,11,0.7943125,60658,"Hadapsar, Pune - IITM",Pune,Mumbai
-50,-0.053,0.085,-0.893,0.186,0.499,False,no flag: this region's stations do not track the satellite,11,0.8151851851851852,11613,"Revenue Colony-Shivajinagar, Pune - IITM",Pune,Mumbai
-45,-0.003,0.085,-0.537,0.296,0.754,False,no flag: this region's stations do not track the satellite,11,0.9299115044247788,3409476,"CBD Belapur, Belapur - MPCB",Belapur,Mumbai
-38,0.018,0.085,-0.377,0.353,0.837,False,no flag: this region's stations do not track the satellite,11,0.9484871794871795,3409455,"Kamble Tarf Birwadi, Mahad - MPCB",Mahad,Mumbai
-19,-0.009,0.085,-0.355,0.361,0.837,False,no flag: this region's stations do not track the satellite,11,0.9484871794871795,3409478,"Bhayandar West, Mira-Bhayandar - MPCB",Mira-Bhayandar,Mumbai
-43,0.034,0.085,-0.308,0.379,0.84,False,no flag: this region's stations do not track the satellite,11,0.9484871794871795,3409487,"Sanpada, Navi Mumbai - MPCB",Navi Mumbai,Mumbai
-38,0.038,0.085,-0.262,0.397,0.843,False,no flag: this region's stations do not track the satellite,11,0.9484871794871795,3409439,"Savitribai Phule Pune University, Pune - MPCB",Pune,Mumbai
-42,0.058,0.085,-0.159,0.437,0.872,False,no flag: this region's stations do not track the satellite,11,0.9484871794871795,3409526,"Panchawati_Pashan, Pune - IITM",Pune,Mumbai
-49,0.085,0.085,0.0,0.5,0.872,False,no flag: this region's stations do not track the satellite,11,0.9484871794871795,3409472,"Upvan Fort, Thane - MPCB",Thane,Mumbai
-31,0.09,0.085,0.022,0.509,0.872,False,no flag: this region's stations do not track the satellite,11,0.9484871794871795,11610,"Transport Nagar-Nigdi, Pune - IITM",Pune,Mumbai
-52,0.102,0.085,0.114,0.546,0.872,False,no flag: this region's stations do not track the satellite,11,0.9489423076923078,3409486,"Kherwadi_Bandra East, Mumbai - MPCB",Mumbai,Mumbai
-44,0.105,0.085,0.118,0.547,0.872,False,no flag: this region's stations do not track the satellite,11,0.9489423076923078,3409471,"Sector-2E Kalamboli, Navi Mumbai - MPCB",Navi Mumbai,Mumbai
-48,0.106,0.085,0.131,0.552,0.872,False,no flag: this region's stations do not track the satellite,11,0.9489423076923078,3409482,"Bandra Kurla Complex, Mumbai - IITM",Mumbai,Mumbai
-54,0.104,0.085,0.132,0.552,0.872,False,no flag: this region's stations do not track the satellite,11,0.9489423076923078,3409481,"Khaira, Boisar - MPCB",Boisar,Mumbai
-47,0.112,0.085,0.172,0.568,0.872,False,no flag: this region's stations do not track the satellite,11,0.9590047393364929,7752,"Khadakpada, Kalyan - MPCB",Kalyan,Mumbai
-36,0.119,0.085,0.185,0.573,0.872,False,no flag: this region's stations do not track the satellite,11,0.959504716981132,3409523,"Bhumkar Nagar, Pune - IITM",Pune,Mumbai
-48,0.119,0.085,0.217,0.586,0.872,False,no flag: this region's stations do not track the satellite,11,0.97375,12024,"Chakala-Andheri East, Mumbai - IITM",Mumbai,Mumbai
-53,0.133,0.085,0.322,0.626,0.872,False,no flag: this region's stations do not track the satellite,11,0.97375,3409512,"Kandivali West, Mumbai - BMC",Mumbai,Mumbai
-50,0.135,0.085,0.329,0.629,0.872,False,no flag: this region's stations do not track the satellite,11,0.97375,3409483,"Chembur, Mumbai - MPCB",Mumbai,Mumbai
-43,0.15,0.085,0.392,0.652,0.872,False,no flag: this region's stations do not track the satellite,11,0.97375,3409451,"Pandav Nagari, Nashik - MPCB",Nashik,Mumbai
-47,0.147,0.085,0.394,0.653,0.872,False,no flag: this region's stations do not track the satellite,11,0.97375,3409453,"MIDC Ambad, Nashik - MPCB",Nashik,Mumbai
-42,0.162,0.085,0.462,0.678,0.872,False,no flag: this region's stations do not track the satellite,11,0.97375,3409514,"Ghatkopar, Mumbai - BMC",Mumbai,Mumbai
-44,0.168,0.085,0.51,0.695,0.872,False,no flag: this region's stations do not track the satellite,11,0.97375,6943,"Mahape, Navi Mumbai - MPCB",Navi Mumbai,Mumbai
-54,0.169,0.085,0.577,0.718,0.872,False,no flag: this region's stations do not track the satellite,11,0.97375,3409329,"Deonar, Mumbai - IITM",Mumbai,Mumbai
-50,0.173,0.085,0.577,0.718,0.872,False,no flag: this region's stations do not track the satellite,11,0.97375,3409454,"Hirawadi, Nashik - MPCB",Nashik,Mumbai
-33,0.22,0.085,0.715,0.763,0.905,False,no flag: this region's stations do not track the satellite,11,0.97375,3409437,"Thergaon, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,Mumbai
-8,0.476,0.085,0.913,0.819,0.95,False,no flag: this region's stations do not track the satellite,11,0.9853300330033004,12039,"Khindipada-Bhandup West, Mumbai - IITM",Mumbai,Mumbai
-37,0.284,0.085,1.137,0.872,0.971,False,no flag: this region's stations do not track the satellite,11,0.999,12040,"Mulund West, Mumbai - MPCB",Mumbai,Mumbai
-55,0.258,0.085,1.218,0.888,0.971,False,no flag: this region's stations do not track the satellite,11,0.999,5592,"Gangapur Road, Nashik - MPCB",Nashik,Mumbai
-48,0.292,0.085,1.36,0.913,0.971,False,no flag: this region's stations do not track the satellite,11,0.999,6945,"Kurla, Mumbai - MPCB",Mumbai,Mumbai
-39,0.331,0.085,1.465,0.929,0.971,False,no flag: this region's stations do not track the satellite,11,0.999,11611,"Malad West, Mumbai - IITM",Mumbai,Mumbai
-14,0.51,0.085,1.496,0.933,0.971,False,no flag: this region's stations do not track the satellite,11,0.999,3409510,"Byculla, Mumbai - BMC",Mumbai,Mumbai
-44,0.42,0.085,2.191,0.986,0.992,False,no flag: this region's stations do not track the satellite,11,0.999,6965,"Borivali East, Mumbai - IITM",Mumbai,Mumbai
-42,0.459,0.085,2.421,0.992,0.992,False,no flag: this region's stations do not track the satellite,11,0.999,3409477,"Kopripada-Vashi, Navi Mumbai - MPCB",Navi Mumbai,Mumbai
-38,-0.072,0.197,-1.516,0.065,0.316,False,no flag: this region's stations do not track the satellite,12,0.5961320754716981,3409461,"Rachnakar Colony, Aurangabad - MPCB",Aurangabad,Aurangabad
-38,-0.053,0.197,-1.411,0.079,0.316,False,no flag: this region's stations do not track the satellite,12,0.5961320754716981,5642,"More Chowk Waluj, Aurangabad - MPCB",Aurangabad,Aurangabad
-37,0.102,0.197,-0.537,0.295,0.653,False,no flag: this region's stations do not track the satellite,12,0.9299115044247788,3409474,"Mahesh Nagar, Malegaon - MPCB",Malegaon,Aurangabad
-30,0.108,0.197,-0.449,0.327,0.653,False,no flag: this region's stations do not track the satellite,12,0.9484871794871795,3409457,"Tarakpur, Ahmednagar - MPCB",Ahmednagar,Aurangabad
-42,0.287,0.197,0.56,0.712,0.943,False,no flag: this region's stations do not track the satellite,12,0.97375,3409473,"Deopur, Dhule - MPCB",Dhule,Aurangabad
-39,0.317,0.197,0.729,0.767,0.943,False,no flag: this region's stations do not track the satellite,12,0.97375,3409463,"Old MIDC, Jalna - MPCB",Jalna,Aurangabad
-41,0.364,0.197,1.056,0.855,0.943,False,no flag: this region's stations do not track the satellite,12,0.9898371335504886,3409460,"MIDC Chilkalthana, Aurangabad - MPCB",Aurangabad,Aurangabad
-45,0.428,0.197,1.578,0.943,0.943,False,no flag: this region's stations do not track the satellite,12,0.999,3409462,"Prabhat Colony, Jalgaon - MPCB",Jalgaon,Aurangabad
-18,-0.129,0.253,-1.418,0.078,0.347,False,no flag: this region's stations do not track the satellite,13,0.5961320754716981,11577,"Vinoba Nagara, Shivamogga - KSPCB",Shivamogga,Hubballi
-24,-0.039,0.253,-1.286,0.099,0.347,False,no flag: this region's stations do not track the satellite,13,0.6077118644067797,3409359,"Kalabhavan, Dharwad - KSPCB",Dharwad,Hubballi
-29,0.103,0.253,-0.747,0.227,0.531,False,no flag: this region's stations do not track the satellite,13,0.8797826086956522,3409387,"Lingaraj Nagar, Hubballi - KSPCB",Hubballi,Hubballi
-14,0.253,0.253,0.0,0.5,0.723,False,no flag: this region's stations do not track the satellite,13,0.9484871794871795,358665,"Ramteerth Nagar, Belgaum - KSPCB",Belgaum,Hubballi
-18,0.263,0.253,0.041,0.516,0.723,False,no flag: this region's stations do not track the satellite,13,0.9484871794871795,44515,"Panchal Nagar, Gadag - KSPCB",Gadag,Hubballi
-17,0.385,0.253,0.52,0.699,0.8,False,no flag: this region's stations do not track the satellite,13,0.97375,60657,"Devaraj Urs Badavane, Davanagere - KSPCB",Davanagere,Hubballi
-11,0.518,0.253,0.842,0.8,0.8,False,no flag: this region's stations do not track the satellite,13,0.9853300330033004,12041,"Diwator Nagar, Koppal - KSPCB",Koppal,Hubballi
-31,-0.347,0.056,-2.086,0.018,0.203,False,no flag: this region's stations do not track the satellite,18,0.355,344142,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",Hyderabad,Hyderabad
-28,-0.275,0.056,-1.593,0.056,0.306,False,no flag: this region's stations do not track the satellite,18,0.5847058823529412,344104,"Kompally Municipal Office, Hyderabad - TSPCB",Hyderabad,Hyderabad
-29,-0.223,0.056,-1.358,0.087,0.32,False,no flag: this region's stations do not track the satellite,18,0.5961320754716981,5624,"IDA Pashamylaram, Hyderabad - TSPCB",Hyderabad,Hyderabad
-29,-0.056,0.056,-0.537,0.296,0.813,False,no flag: this region's stations do not track the satellite,18,0.9299115044247788,346257,"Ramachandrapuram, Hyderabad - TSPCB",Hyderabad,Hyderabad
-30,-0.011,0.056,-0.33,0.371,0.816,False,no flag: this region's stations do not track the satellite,18,0.9484871794871795,344103,"ECIL Kapra, Hyderabad - TSPCB",Hyderabad,Hyderabad
-28,0.056,0.056,0.0,0.5,0.905,False,no flag: this region's stations do not track the satellite,18,0.9484871794871795,5645,"ICRISAT Patancheru, Hyderabad - TSPCB",Hyderabad,Hyderabad
-42,0.106,0.056,0.299,0.617,0.905,False,no flag: this region's stations do not track the satellite,18,0.97375,344144,"IITH Kandi, Hyderabad - TSPCB",Hyderabad,Hyderabad
-28,0.141,0.056,0.407,0.658,0.905,False,no flag: this region's stations do not track the satellite,18,0.97375,352465,"New Malakpet, Hyderabad - TSPCB",Hyderabad,Hyderabad
-22,0.286,0.056,0.981,0.837,0.981,False,no flag: this region's stations do not track the satellite,18,0.9853300330033004,5623,"Central University, Hyderabad - TSPCB",Hyderabad,Hyderabad
-23,0.395,0.056,1.528,0.937,0.981,False,no flag: this region's stations do not track the satellite,18,0.999,407,"Zoo Park, Hyderabad - TSPCB",Hyderabad,Hyderabad
-27,0.468,0.056,2.085,0.981,0.981,False,no flag: this region's stations do not track the satellite,18,0.999,5599,"Bollaram Industrial Area, Hyderabad - TSPCB",Hyderabad,Hyderabad
-36,-0.078,0.169,-1.348,0.089,0.464,False,no flag: this region's stations do not track the satellite,22,0.5961320754716981,6939,"Hardev Nagar, Bathinda - PPCB",Bathinda,Bathinda
+57,-0.337,0.074,-2.947,0.002,0.082,False,no flag: this region's stations do not track the satellite,11,0.11833333333333333,6968,"Phase-1 GIDC, Vapi - GPCB",Vapi,Mumbai
+52,-0.231,0.074,-2.04,0.021,0.435,False,no flag: this region's stations do not track the satellite,11,0.3923684210526316,3409479,"Mindspace-Malad West, Mumbai - MPCB",Mumbai,Mumbai
+36,-0.256,0.074,-1.822,0.034,0.435,False,no flag: this region's stations do not track the satellite,11,0.5325,3409435,"Gavalinagar, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,Mumbai
+32,-0.265,0.074,-1.756,0.04,0.435,False,no flag: this region's stations do not track the satellite,11,0.5325,3409331,"Bhosari, Pune - IITM",Pune,Mumbai
+49,-0.168,0.074,-1.562,0.059,0.435,False,no flag: this region's stations do not track the satellite,11,0.5984285714285714,3409438,"Katraj Dairy, Pune - MPCB",Pune,Mumbai
+51,-0.155,0.074,-1.508,0.066,0.435,False,no flag: this region's stations do not track the satellite,11,0.6332432432432432,3409485,"Gokul Nagar, Bhiwandi - MPCB",Bhiwandi,Mumbai
+33,-0.198,0.074,-1.419,0.078,0.435,False,no flag: this region's stations do not track the satellite,11,0.6626666666666666,3409436,"Park Street Wakad, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,Mumbai
+57,-0.123,0.074,-1.369,0.086,0.435,False,no flag: this region's stations do not track the satellite,11,0.6626666666666666,3409511,"Shivaji Nagar, Mumbai - BMC",Mumbai,Mumbai
+51,-0.122,0.074,-1.288,0.099,0.435,False,no flag: this region's stations do not track the satellite,11,0.6626666666666666,3409469,"Kasarvadavali, Thane - MPCB",Thane,Mumbai
+58,-0.106,0.074,-1.263,0.103,0.435,False,no flag: this region's stations do not track the satellite,11,0.6626666666666666,3409480,"Bolinj, Virar - MPCB",Virar,Mumbai
+47,-0.125,0.074,-1.248,0.106,0.435,False,no flag: this region's stations do not track the satellite,11,0.6626666666666666,3409475,"Tondare-Taloja, Navi Mumbai - MPCB",Navi Mumbai,Mumbai
+44,-0.129,0.074,-1.231,0.109,0.435,False,no flag: this region's stations do not track the satellite,11,0.6626666666666666,6967,"Sion, Mumbai - MPCB",Mumbai,Mumbai
+45,-0.125,0.074,-1.221,0.111,0.435,False,no flag: this region's stations do not track the satellite,11,0.6626666666666666,3409470,"Katrap, Badlapur - MPCB",Badlapur,Mumbai
+53,-0.1,0.074,-1.165,0.122,0.445,False,no flag: this region's stations do not track the satellite,11,0.6663076923076924,3409484,"Sidhi Vinayak Nagar, Ulhasnagar - MPCB",Ulhasnagar,Mumbai
+38,-0.122,0.074,-1.096,0.137,0.463,False,no flag: this region's stations do not track the satellite,11,0.7149305555555555,3409528,"Savta Mali Nagar, Pimpri-Chinchwad - IITM",Pimpri-Chinchwad,Mumbai
+36,-0.12,0.074,-1.057,0.145,0.463,False,no flag: this region's stations do not track the satellite,11,0.7149305555555555,6927,"Colaba, Mumbai - MPCB",Mumbai,Mumbai
+44,-0.075,0.074,-0.902,0.184,0.55,False,no flag: this region's stations do not track the satellite,11,0.8268354430379746,60658,"Hadapsar, Pune - IITM",Pune,Mumbai
+51,-0.058,0.074,-0.863,0.194,0.55,False,no flag: this region's stations do not track the satellite,11,0.850246913580247,11613,"Revenue Colony-Shivajinagar, Pune - IITM",Pune,Mumbai
+40,-0.041,0.074,-0.662,0.254,0.682,False,no flag: this region's stations do not track the satellite,11,0.9179797979797979,11609,"Mhada Colony, Pune - IITM",Pune,Mumbai
+46,-0.009,0.074,-0.512,0.304,0.776,False,no flag: this region's stations do not track the satellite,11,0.9514720812182741,3409476,"CBD Belapur, Belapur - MPCB",Belapur,Mumbai
+20,-0.017,0.074,-0.353,0.362,0.851,False,no flag: this region's stations do not track the satellite,11,0.9514720812182741,3409478,"Bhayandar West, Mira-Bhayandar - MPCB",Mira-Bhayandar,Mumbai
+39,0.017,0.074,-0.322,0.374,0.851,False,no flag: this region's stations do not track the satellite,11,0.9514720812182741,3409455,"Kamble Tarf Birwadi, Mahad - MPCB",Mahad,Mumbai
+44,0.028,0.074,-0.28,0.39,0.851,False,no flag: this region's stations do not track the satellite,11,0.9514720812182741,3409487,"Sanpada, Navi Mumbai - MPCB",Navi Mumbai,Mumbai
+39,0.03,0.074,-0.253,0.4,0.851,False,no flag: this region's stations do not track the satellite,11,0.9514720812182741,3409439,"Savitribai Phule Pune University, Pune - MPCB",Pune,Mumbai
+43,0.056,0.074,-0.108,0.457,0.881,False,no flag: this region's stations do not track the satellite,11,0.9514720812182741,3409526,"Panchawati_Pashan, Pune - IITM",Pune,Mumbai
+32,0.074,0.074,0.0,0.5,0.881,False,no flag: this region's stations do not track the satellite,11,0.9514720812182741,11610,"Transport Nagar-Nigdi, Pune - IITM",Pune,Mumbai
+49,0.085,0.074,0.071,0.528,0.881,False,no flag: this region's stations do not track the satellite,11,0.9514720812182741,3409472,"Upvan Fort, Thane - MPCB",Thane,Mumbai
+53,0.092,0.074,0.118,0.547,0.881,False,no flag: this region's stations do not track the satellite,11,0.9613118811881188,3409486,"Kherwadi_Bandra East, Mumbai - MPCB",Mumbai,Mumbai
+45,0.098,0.074,0.15,0.56,0.881,False,no flag: this region's stations do not track the satellite,11,0.9697560975609757,3409471,"Sector-2E Kalamboli, Navi Mumbai - MPCB",Navi Mumbai,Mumbai
+54,0.104,0.074,0.207,0.582,0.881,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,3409481,"Khaira, Boisar - MPCB",Boisar,Mumbai
+49,0.108,0.074,0.217,0.586,0.881,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,3409482,"Bandra Kurla Complex, Mumbai - IITM",Mumbai,Mumbai
+48,0.114,0.074,0.255,0.601,0.881,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,7752,"Khadakpada, Kalyan - MPCB",Kalyan,Mumbai
+49,0.114,0.074,0.258,0.602,0.881,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,12024,"Chakala-Andheri East, Mumbai - IITM",Mumbai,Mumbai
+37,0.121,0.074,0.259,0.602,0.881,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,3409523,"Bhumkar Nagar, Pune - IITM",Pune,Mumbai
+54,0.113,0.074,0.264,0.604,0.881,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,3409512,"Kandivali West, Mumbai - BMC",Mumbai,Mumbai
+48,0.129,0.074,0.348,0.636,0.901,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,3409453,"MIDC Ambad, Nashik - MPCB",Nashik,Mumbai
+51,0.143,0.074,0.455,0.675,0.907,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,3409483,"Chembur, Mumbai - MPCB",Mumbai,Mumbai
+45,0.148,0.074,0.457,0.676,0.907,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,6943,"Mahape, Navi Mumbai - MPCB",Navi Mumbai,Mumbai
+44,0.179,0.074,0.647,0.741,0.937,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,3409451,"Pandav Nagari, Nashik - MPCB",Nashik,Mumbai
+43,0.182,0.074,0.655,0.744,0.937,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,3409514,"Ghatkopar, Mumbai - BMC",Mumbai,Mumbai
+55,0.175,0.074,0.701,0.758,0.937,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,3409329,"Deonar, Mumbai - IITM",Mumbai,Mumbai
+51,0.186,0.074,0.743,0.771,0.937,False,no flag: this region's stations do not track the satellite,11,0.9806560283687944,3409454,"Hirawadi, Nashik - MPCB",Nashik,Mumbai
+8,0.476,0.074,0.936,0.825,0.958,False,no flag: this region's stations do not track the satellite,11,0.9842642140468226,12039,"Khindipada-Bhandup West, Mumbai - IITM",Mumbai,Mumbai
+34,0.248,0.074,0.94,0.826,0.958,False,no flag: this region's stations do not track the satellite,11,0.9842642140468226,3409437,"Thergaon, Pimpri Chinchwad - MPCB",Pimpri-Chinchwad,Mumbai
+38,0.262,0.074,1.08,0.86,0.975,False,no flag: this region's stations do not track the satellite,11,0.9977124183006536,12040,"Mulund West, Mumbai - MPCB",Mumbai,Mumbai
+56,0.259,0.074,1.307,0.904,0.981,False,no flag: this region's stations do not track the satellite,11,0.999,5592,"Gangapur Road, Nashik - MPCB",Nashik,Mumbai
+49,0.29,0.074,1.434,0.924,0.981,False,no flag: this region's stations do not track the satellite,11,0.999,6945,"Kurla, Mumbai - MPCB",Mumbai,Mumbai
+14,0.51,0.074,1.531,0.937,0.981,False,no flag: this region's stations do not track the satellite,11,0.999,3409510,"Byculla, Mumbai - BMC",Mumbai,Mumbai
+40,0.335,0.074,1.576,0.942,0.981,False,no flag: this region's stations do not track the satellite,11,0.999,11611,"Malad West, Mumbai - IITM",Mumbai,Mumbai
+45,0.379,0.074,1.986,0.976,0.994,False,no flag: this region's stations do not track the satellite,11,0.999,6965,"Borivali East, Mumbai - IITM",Mumbai,Mumbai
+43,0.46,0.074,2.526,0.994,0.994,False,no flag: this region's stations do not track the satellite,11,0.999,3409477,"Kopripada-Vashi, Navi Mumbai - MPCB",Navi Mumbai,Mumbai
+39,-0.079,0.209,-1.652,0.049,0.33,False,no flag: this region's stations do not track the satellite,12,0.5486363636363637,3409461,"Rachnakar Colony, Aurangabad - MPCB",Aurangabad,Aurangabad
+39,-0.033,0.209,-1.389,0.082,0.33,False,no flag: this region's stations do not track the satellite,12,0.6626666666666666,5642,"More Chowk Waluj, Aurangabad - MPCB",Aurangabad,Aurangabad
+38,0.093,0.209,-0.665,0.253,0.675,False,no flag: this region's stations do not track the satellite,12,0.9179797979797979,3409474,"Mahesh Nagar, Malegaon - MPCB",Malegaon,Aurangabad
+31,0.15,0.209,-0.308,0.379,0.758,False,no flag: this region's stations do not track the satellite,12,0.9514720812182741,3409457,"Tarakpur, Ahmednagar - MPCB",Ahmednagar,Aurangabad
+40,0.269,0.209,0.363,0.642,0.848,False,no flag: this region's stations do not track the satellite,12,0.9806560283687944,3409463,"Old MIDC, Jalna - MPCB",Jalna,Aurangabad
+43,0.274,0.209,0.407,0.658,0.848,False,no flag: this region's stations do not track the satellite,12,0.9806560283687944,3409473,"Deopur, Dhule - MPCB",Dhule,Aurangabad
+42,0.312,0.209,0.649,0.742,0.848,False,no flag: this region's stations do not track the satellite,12,0.9806560283687944,3409460,"MIDC Chilkalthana, Aurangabad - MPCB",Aurangabad,Aurangabad
+46,0.406,0.209,1.348,0.911,0.911,False,no flag: this region's stations do not track the satellite,12,0.999,3409462,"Prabhat Colony, Jalgaon - MPCB",Jalgaon,Aurangabad
+18,-0.129,0.263,-1.459,0.072,0.377,False,no flag: this region's stations do not track the satellite,13,0.6626666666666666,11577,"Vinoba Nagara, Shivamogga - KSPCB",Shivamogga,Hubballi
+25,-0.01,0.263,-1.238,0.108,0.377,False,no flag: this region's stations do not track the satellite,13,0.6626666666666666,3409359,"Kalabhavan, Dharwad - KSPCB",Dharwad,Hubballi
+30,0.103,0.263,-0.812,0.208,0.486,False,no flag: this region's stations do not track the satellite,13,0.8977011494252873,3409387,"Lingaraj Nagar, Hubballi - KSPCB",Hubballi,Hubballi
+18,0.263,0.263,0.0,0.5,0.799,False,no flag: this region's stations do not track the satellite,13,0.9514720812182741,44515,"Panchal Nagar, Gadag - KSPCB",Gadag,Hubballi
+15,0.371,0.263,0.394,0.653,0.799,False,no flag: this region's stations do not track the satellite,13,0.9806560283687944,358665,"Ramteerth Nagar, Belgaum - KSPCB",Belgaum,Hubballi
+17,0.385,0.263,0.481,0.685,0.799,False,no flag: this region's stations do not track the satellite,13,0.9806560283687944,60657,"Devaraj Urs Badavane, Davanagere - KSPCB",Davanagere,Hubballi
+12,0.531,0.263,0.913,0.819,0.819,False,no flag: this region's stations do not track the satellite,13,0.9842642140468226,12041,"Diwator Nagar, Koppal - KSPCB",Koppal,Hubballi
+32,-0.347,0.046,-2.071,0.019,0.211,False,no flag: this region's stations do not track the satellite,18,0.37472222222222223,344142,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",Hyderabad,Hyderabad
+30,-0.182,0.046,-1.126,0.13,0.609,False,no flag: this region's stations do not track the satellite,18,0.6888059701492537,5624,"IDA Pashamylaram, Hyderabad - TSPCB",Hyderabad,Hyderabad
+29,-0.155,0.046,-0.97,0.166,0.609,False,no flag: this region's stations do not track the satellite,18,0.7904666666666668,344104,"Kompally Municipal Office, Hyderabad - TSPCB",Hyderabad,Hyderabad
+30,-0.01,0.046,-0.274,0.392,0.815,False,no flag: this region's stations do not track the satellite,18,0.9514720812182741,346257,"Ramachandrapuram, Hyderabad - TSPCB",Hyderabad,Hyderabad
+31,-0.008,0.046,-0.267,0.395,0.815,False,no flag: this region's stations do not track the satellite,18,0.9514720812182741,344103,"ECIL Kapra, Hyderabad - TSPCB",Hyderabad,Hyderabad
+29,0.046,0.046,0.0,0.5,0.815,False,no flag: this region's stations do not track the satellite,18,0.9514720812182741,352465,"New Malakpet, Hyderabad - TSPCB",Hyderabad,Hyderabad
+28,0.056,0.046,0.047,0.519,0.815,False,no flag: this region's stations do not track the satellite,18,0.9514720812182741,5645,"ICRISAT Patancheru, Hyderabad - TSPCB",Hyderabad,Hyderabad
+43,0.152,0.046,0.638,0.738,0.973,False,no flag: this region's stations do not track the satellite,18,0.9806560283687944,344144,"IITH Kandi, Hyderabad - TSPCB",Hyderabad,Hyderabad
+22,0.286,0.046,1.023,0.847,0.973,False,no flag: this region's stations do not track the satellite,18,0.9914309210526315,5623,"Central University, Hyderabad - TSPCB",Hyderabad,Hyderabad
+24,0.312,0.046,1.198,0.885,0.973,False,no flag: this region's stations do not track the satellite,18,0.999,407,"Zoo Park, Hyderabad - TSPCB",Hyderabad,Hyderabad
+27,0.468,0.046,2.132,0.983,0.983,False,no flag: this region's stations do not track the satellite,18,0.999,5599,"Bollaram Industrial Area, Hyderabad - TSPCB",Hyderabad,Hyderabad
+36,-0.078,0.169,-1.348,0.089,0.464,False,no flag: this region's stations do not track the satellite,22,0.6626666666666666,6939,"Hardev Nagar, Bathinda - PPCB",Bathinda,Bathinda
 46,0.006,0.169,-1.017,0.155,0.464,False,no flag: this region's stations do not track the satellite,22,0.7537671232876713,6952,"F-Block, Sirsa - HSPCB",Sirsa,Bathinda
-50,0.106,0.169,-0.413,0.34,0.68,False,no flag: this region's stations do not track the satellite,22,0.9484871794871795,6969,"Huda Sector, Fatehabad - HSPCB",Fatehabad,Bathinda
-47,0.231,0.169,0.408,0.658,0.895,False,no flag: this region's stations do not track the satellite,22,0.97375,6935,"Urban Estate-II, Hisar - HSPCB",Hisar,Bathinda
-56,0.261,0.169,0.663,0.746,0.895,False,no flag: this region's stations do not track the satellite,22,0.97375,3409424,"Old City, Sri Ganganagar - RSPCB",Sri Ganganagar,Bathinda
+50,0.106,0.169,-0.413,0.34,0.68,False,no flag: this region's stations do not track the satellite,22,0.9514720812182741,6969,"Huda Sector, Fatehabad - HSPCB",Fatehabad,Bathinda
+47,0.231,0.169,0.408,0.658,0.895,False,no flag: this region's stations do not track the satellite,22,0.9806560283687944,6935,"Urban Estate-II, Hisar - HSPCB",Hisar,Bathinda
+56,0.261,0.169,0.663,0.746,0.895,False,no flag: this region's stations do not track the satellite,22,0.9806560283687944,3409424,"Old City, Sri Ganganagar - RSPCB",Sri Ganganagar,Bathinda
 40,0.534,0.169,2.442,0.993,0.993,False,no flag: this region's stations do not track the satellite,22,0.999,3409420,"Housing Board, Hanumangarh - RSPCB",Hanumangarh,Bathinda
-40,-0.044,0.265,-1.81,0.035,0.563,False,no flag: this region's stations do not track the satellite,25,0.5177083333333333,6958,"Sector-18, Panipat - HSPCB",Panipat,Chandigarh
-49,0.102,0.265,-1.079,0.14,0.867,False,no flag: this region's stations do not track the satellite,25,0.7100000000000001,2583,"Sector-6, Panchkula - HSPCB ",Panchkula,Chandigarh
-37,0.128,0.265,-0.786,0.216,0.867,False,no flag: this region's stations do not track the satellite,25,0.8713636363636362,6442,"Ratanpura, Rupnagar - Ambuja Cements",Rupnagar,Chandigarh
-46,0.185,0.265,-0.519,0.302,0.867,False,no flag: this region's stations do not track the satellite,25,0.9384347826086956,10910,"Sector-12, Karnal - HSPCB",Karnal,Chandigarh
-44,0.188,0.265,-0.488,0.313,0.867,False,no flag: this region's stations do not track the satellite,25,0.9484871794871795,5625,"RIMT University, Mandi Gobindgarh - PPCB",Mandi Gobindgarh,Chandigarh
-37,0.206,0.265,-0.344,0.365,0.867,False,no flag: this region's stations do not track the satellite,25,0.9484871794871795,6971,"Rishi Nagar, Kaithal - HSPCB",Kaithal,Chandigarh
-43,0.216,0.265,-0.307,0.379,0.867,False,no flag: this region's stations do not track the satellite,25,0.9484871794871795,6964,"Patti Mehar, Ambala - HSPCB",Ambala,Chandigarh
-41,0.252,0.265,-0.079,0.469,0.936,False,no flag: this region's stations do not track the satellite,25,0.9484871794871795,7282,"Sector-7, Kurukshetra - HSPCB",Kurukshetra ,Chandigarh
-30,0.277,0.265,0.067,0.527,0.936,False,no flag: this region's stations do not track the satellite,25,0.9489423076923078,6930,"Gobind Pura, Yamuna Nagar - HSPCB",Yamuna Nagar,Chandigarh
-49,0.344,0.265,0.558,0.712,0.991,False,no flag: this region's stations do not track the satellite,25,0.97375,6940,"Kalal Majra, Khanna - PPCB",Khanna,Chandigarh
-45,0.375,0.265,0.751,0.774,0.991,False,no flag: this region's stations do not track the satellite,25,0.97375,6963,"Police Lines, Jind - HSPCB",Jind,Chandigarh
-49,0.385,0.265,0.865,0.807,0.991,False,no flag: this region's stations do not track the satellite,25,0.9853300330033004,301389,"HIMUDA Complex Phase-1, Baddi - HPPCB",Baddi,Chandigarh
-40,0.404,0.265,0.9,0.816,0.991,False,no flag: this region's stations do not track the satellite,25,0.9853300330033004,278418,"Sector-53, Chandigarh - CPCC",Chandigarh,Chandigarh
+40,-0.044,0.265,-1.81,0.035,0.563,False,no flag: this region's stations do not track the satellite,25,0.5325,6958,"Sector-18, Panipat - HSPCB",Panipat,Chandigarh
+49,0.102,0.265,-1.079,0.14,0.867,False,no flag: this region's stations do not track the satellite,25,0.7149305555555555,2583,"Sector-6, Panchkula - HSPCB ",Panchkula,Chandigarh
+37,0.128,0.265,-0.786,0.216,0.867,False,no flag: this region's stations do not track the satellite,25,0.8977011494252873,6442,"Ratanpura, Rupnagar - Ambuja Cements",Rupnagar,Chandigarh
+46,0.185,0.265,-0.519,0.302,0.867,False,no flag: this region's stations do not track the satellite,25,0.9514720812182741,10910,"Sector-12, Karnal - HSPCB",Karnal,Chandigarh
+44,0.188,0.265,-0.488,0.313,0.867,False,no flag: this region's stations do not track the satellite,25,0.9514720812182741,5625,"RIMT University, Mandi Gobindgarh - PPCB",Mandi Gobindgarh,Chandigarh
+37,0.206,0.265,-0.344,0.365,0.867,False,no flag: this region's stations do not track the satellite,25,0.9514720812182741,6971,"Rishi Nagar, Kaithal - HSPCB",Kaithal,Chandigarh
+43,0.216,0.265,-0.307,0.379,0.867,False,no flag: this region's stations do not track the satellite,25,0.9514720812182741,6964,"Patti Mehar, Ambala - HSPCB",Ambala,Chandigarh
+41,0.252,0.265,-0.079,0.469,0.936,False,no flag: this region's stations do not track the satellite,25,0.9514720812182741,7282,"Sector-7, Kurukshetra - HSPCB",Kurukshetra ,Chandigarh
+30,0.277,0.265,0.067,0.527,0.936,False,no flag: this region's stations do not track the satellite,25,0.9514720812182741,6930,"Gobind Pura, Yamuna Nagar - HSPCB",Yamuna Nagar,Chandigarh
+49,0.344,0.265,0.558,0.712,0.991,False,no flag: this region's stations do not track the satellite,25,0.9806560283687944,6940,"Kalal Majra, Khanna - PPCB",Khanna,Chandigarh
+45,0.375,0.265,0.751,0.774,0.991,False,no flag: this region's stations do not track the satellite,25,0.9806560283687944,6963,"Police Lines, Jind - HSPCB",Jind,Chandigarh
+49,0.385,0.265,0.865,0.807,0.991,False,no flag: this region's stations do not track the satellite,25,0.9842642140468226,301389,"HIMUDA Complex Phase-1, Baddi - HPPCB",Baddi,Chandigarh
+40,0.404,0.265,0.9,0.816,0.991,False,no flag: this region's stations do not track the satellite,25,0.9842642140468226,278418,"Sector-53, Chandigarh - CPCC",Chandigarh,Chandigarh
 43,0.469,0.265,1.415,0.922,0.991,False,no flag: this region's stations do not track the satellite,25,0.999,5544,"Model Town, Patiala - PPCB",Patiala,Chandigarh
 48,0.465,0.265,1.472,0.93,0.991,False,no flag: this region's stations do not track the satellite,25,0.999,233415,"Sector 22, Chandigarh - CPCC",Chandigarh,Chandigarh
 49,0.566,0.265,2.369,0.991,0.991,False,no flag: this region's stations do not track the satellite,25,0.999,10914,"Sector-25, Chandigarh - CPCC",Chandigarh,Chandigarh
-48,0.453,0.556,-0.877,0.19,0.849,False,tracks the satellite like its peers,26,0.8225609756097562,5635,"Adarsh Nagar, Jaipur - RSPCB",Jaipur,Jaipur
-43,0.515,0.556,-0.336,0.368,0.849,False,tracks the satellite like its peers,26,0.9484871794871795,3409407,"Shastri Nagar, Tonk - RSPCB",Tonk,Jaipur
-44,0.518,0.556,-0.317,0.376,0.849,False,tracks the satellite like its peers,26,0.9484871794871795,3409418,"Khatikan Mohalla, Dausa - RSPCB",Dausa,Jaipur
-48,0.541,0.556,-0.132,0.447,0.849,False,tracks the satellite like its peers,26,0.9484871794871795,3409433,"RIICO Sitapura, Jaipur - RSPCB",Jaipur,Jaipur
-52,0.553,0.556,-0.024,0.491,0.849,False,tracks the satellite like its peers,26,0.9484871794871795,3409421,"Sahu Nagar, Sawai Madhopur - RSPCB",Sawai Madhopur,Jaipur
-50,0.558,0.556,0.023,0.509,0.849,False,tracks the satellite like its peers,26,0.9484871794871795,3409428,"Satyawati Vihar, Karauli - RSPCB",Karauli,Jaipur
-56,0.597,0.556,0.421,0.663,0.915,False,tracks the satellite like its peers,26,0.97375,5633,"Police Commissionerate, Jaipur - RSPCB",Jaipur,Jaipur
-53,0.628,0.556,0.749,0.773,0.915,False,tracks the satellite like its peers,26,0.97375,5612,"Shastri Nagar, Jaipur - RSPCB",Jaipur,Jaipur
-51,0.678,0.556,1.299,0.903,0.915,False,tracks the satellite like its peers,26,0.999,3409430,"Mansarovar Sector-12, Jaipur - RSPCB",Jaipur,Jaipur
-52,0.683,0.556,1.371,0.915,0.915,False,tracks the satellite like its peers,26,0.999,3409432,"Sector-2 Murlipura, Jaipur - RSPCB",Jaipur,Jaipur
-50,0.005,0.473,-3.292,0.0,0.007,True,PM2.5 decoupled from the satellite vs regional peers,28,0.0,278671,"Shivaji Nagar, Jhansi - UPPCB",Jhansi,Agra
-52,0.108,0.473,-2.675,0.004,0.026,False,"watch: looks decoupled, not significant across the country",28,0.16384615384615384,233414,"Omex Eternity, Vrindavan - UPPCB",Vrindavan,Agra
-54,0.401,0.473,-0.599,0.275,0.804,False,tracks the satellite like its peers,28,0.9299115044247788,278159,"Rohta, Agra - UPPCB",Agra,Agra
-55,0.402,0.473,-0.593,0.277,0.804,False,tracks the satellite like its peers,28,0.9299115044247788,227931,"Sector-3B Avas Vikas Colony, Agra - UPPCB",Agra,Agra
-45,0.398,0.473,-0.562,0.287,0.804,False,tracks the satellite like its peers,28,0.9299115044247788,3409405,"Raja Ganj, Dholpur - RSPCB",Dholpur,Agra
-51,0.438,0.473,-0.284,0.388,0.905,False,tracks the satellite like its peers,28,0.9484871794871795,860,"Sanjay Palace, Agra - UPPCB",Agra,Agra
-52,0.467,0.473,-0.047,0.481,0.905,False,tracks the satellite like its peers,28,0.9484871794871795,228352,"Shastripuram, Agra - UPPCB",Agra,Agra
-42,0.478,0.473,0.043,0.517,0.905,False,tracks the satellite like its peers,28,0.9484871794871795,330021,"Vibhab Nagar, Firozabad - UPPCB",Firozabad,Agra
+49,0.44,0.554,-0.964,0.167,0.836,False,tracks the satellite like its peers,26,0.7904666666666668,5635,"Adarsh Nagar, Jaipur - RSPCB",Jaipur,Jaipur
+44,0.508,0.554,-0.386,0.35,0.836,False,tracks the satellite like its peers,26,0.9514720812182741,3409407,"Shastri Nagar, Tonk - RSPCB",Tonk,Jaipur
+45,0.544,0.554,-0.087,0.466,0.836,False,tracks the satellite like its peers,26,0.9514720812182741,3409418,"Khatikan Mohalla, Dausa - RSPCB",Dausa,Jaipur
+49,0.547,0.554,-0.055,0.478,0.836,False,tracks the satellite like its peers,26,0.9514720812182741,3409433,"RIICO Sitapura, Jaipur - RSPCB",Jaipur,Jaipur
+52,0.553,0.554,-0.004,0.498,0.836,False,tracks the satellite like its peers,26,0.9514720812182741,3409421,"Sahu Nagar, Sawai Madhopur - RSPCB",Sawai Madhopur,Jaipur
+51,0.554,0.554,0.004,0.502,0.836,False,tracks the satellite like its peers,26,0.9514720812182741,3409428,"Satyawati Vihar, Karauli - RSPCB",Karauli,Jaipur
+57,0.603,0.554,0.513,0.696,0.935,False,tracks the satellite like its peers,26,0.9806560283687944,5633,"Police Commissionerate, Jaipur - RSPCB",Jaipur,Jaipur
+54,0.63,0.554,0.796,0.787,0.935,False,tracks the satellite like its peers,26,0.9827894736842107,5612,"Shastri Nagar, Jaipur - RSPCB",Jaipur,Jaipur
+52,0.683,0.554,1.391,0.918,0.935,False,tracks the satellite like its peers,26,0.999,3409432,"Sector-2 Murlipura, Jaipur - RSPCB",Jaipur,Jaipur
+52,0.692,0.554,1.513,0.935,0.935,False,tracks the satellite like its peers,26,0.999,3409430,"Mansarovar Sector-12, Jaipur - RSPCB",Jaipur,Jaipur
+51,0.009,0.473,-3.302,0.0,0.007,True,PM2.5 decoupled from the satellite vs regional peers,28,0.0,278671,"Shivaji Nagar, Jhansi - UPPCB",Jhansi,Agra
+52,0.108,0.473,-2.675,0.004,0.026,False,"watch: looks decoupled, not significant across the country",28,0.1775,233414,"Omex Eternity, Vrindavan - UPPCB",Vrindavan,Agra
+54,0.401,0.473,-0.599,0.275,0.804,False,tracks the satellite like its peers,28,0.9455288461538462,278159,"Rohta, Agra - UPPCB",Agra,Agra
+55,0.402,0.473,-0.593,0.277,0.804,False,tracks the satellite like its peers,28,0.9455288461538462,227931,"Sector-3B Avas Vikas Colony, Agra - UPPCB",Agra,Agra
+45,0.398,0.473,-0.562,0.287,0.804,False,tracks the satellite like its peers,28,0.9514720812182741,3409405,"Raja Ganj, Dholpur - RSPCB",Dholpur,Agra
+51,0.438,0.473,-0.284,0.388,0.905,False,tracks the satellite like its peers,28,0.9514720812182741,860,"Sanjay Palace, Agra - UPPCB",Agra,Agra
+52,0.467,0.473,-0.047,0.481,0.905,False,tracks the satellite like its peers,28,0.9514720812182741,228352,"Shastripuram, Agra - UPPCB",Agra,Agra
+42,0.478,0.473,0.043,0.517,0.905,False,tracks the satellite like its peers,28,0.9514720812182741,330021,"Vibhab Nagar, Firozabad - UPPCB",Firozabad,Agra
 39,0.618,0.473,1.177,0.88,0.999,False,tracks the satellite like its peers,28,0.999,229729,"Nagla Bhau, Firozabad - UPPCB",Firozabad,Agra
-48,0.658,0.473,1.745,0.96,0.999,False,tracks the satellite like its peers,28,0.999,3409369,"Maharaj Bada, Gwalior - MPPCB",Gwalior,Agra
+49,0.663,0.473,1.824,0.966,0.999,False,tracks the satellite like its peers,28,0.999,3409369,"Maharaj Bada, Gwalior - MPPCB",Gwalior,Agra
 45,0.748,0.473,2.781,0.997,0.999,False,tracks the satellite like its peers,28,0.999,3409402,"Krishna Nagar, Bharatpur - RSPCB",Bharatpur,Agra
-47,0.742,0.473,2.763,0.997,0.999,False,tracks the satellite like its peers,28,0.999,10907,"City Center, Gwalior - MPPCB",Gwalior,Agra
 51,0.746,0.473,2.937,0.998,0.999,False,tracks the satellite like its peers,28,0.999,227535,"Manoharpur, Agra - UPPCB",Agra,Agra
-50,0.753,0.473,3.021,0.999,0.999,False,tracks the satellite like its peers,28,0.999,3409374,"Deen Dayal Nagar, Gwalior - MPPCB",Gwalior,Agra
-38,0.03,0.328,-1.734,0.041,0.373,False,"watch: looks decoupled, not significant across the country",29,0.5198214285714287,346438,"Rajendra Nagar, Bareilly - UPPCB",Bareilly,Moradabad
-44,0.245,0.328,-0.548,0.292,0.828,False,tracks the satellite like its peers,29,0.9299115044247788,352777,"Kashiram Nagar, Moradabad - UPPCB",Moradabad,Moradabad
-49,0.273,0.328,-0.389,0.349,0.828,False,tracks the satellite like its peers,29,0.9484871794871795,270777,"Jigar Colony, Moradabad - UPPCB",Moradabad,Moradabad
-29,0.265,0.328,-0.332,0.37,0.828,False,tracks the satellite like its peers,29,0.9484871794871795,270771,"Buddhi Vihar, Moradabad - UPPCB",Moradabad,Moradabad
-51,0.328,0.328,0.0,0.5,0.828,False,tracks the satellite like its peers,29,0.9484871794871795,270697,"Employment Office, Moradabad - UPPCB",Moradabad,Moradabad
-47,0.388,0.328,0.431,0.667,0.828,False,tracks the satellite like its peers,29,0.97375,270877,"Eco Herbal Park, Moradabad - UPPCB",Moradabad,Moradabad
-22,0.474,0.328,0.717,0.763,0.828,False,tracks the satellite like its peers,29,0.97375,3409409,"Govt. Girls Inter College, Kashipur - UKPCB",Kashipur,Moradabad
-39,0.443,0.328,0.768,0.779,0.828,False,tracks the satellite like its peers,29,0.97375,358467,"Civil Lines, Bareilly - UPPCB",Bareilly,Moradabad
-47,0.455,0.328,0.945,0.828,0.828,False,tracks the satellite like its peers,29,0.9853300330033004,353715,"Transport Nagar, Moradabad - UPPCB",Moradabad,Moradabad
+48,0.755,0.473,2.98,0.999,0.999,False,tracks the satellite like its peers,28,0.999,10907,"City Center, Gwalior - MPPCB",Gwalior,Agra
+51,0.761,0.473,3.163,0.999,0.999,False,tracks the satellite like its peers,28,0.999,3409374,"Deen Dayal Nagar, Gwalior - MPPCB",Gwalior,Agra
+38,0.03,0.328,-1.734,0.041,0.373,False,"watch: looks decoupled, not significant across the country",29,0.5325,346438,"Rajendra Nagar, Bareilly - UPPCB",Bareilly,Moradabad
+44,0.245,0.328,-0.548,0.292,0.828,False,tracks the satellite like its peers,29,0.9514720812182741,352777,"Kashiram Nagar, Moradabad - UPPCB",Moradabad,Moradabad
+49,0.273,0.328,-0.389,0.349,0.828,False,tracks the satellite like its peers,29,0.9514720812182741,270777,"Jigar Colony, Moradabad - UPPCB",Moradabad,Moradabad
+29,0.265,0.328,-0.332,0.37,0.828,False,tracks the satellite like its peers,29,0.9514720812182741,270771,"Buddhi Vihar, Moradabad - UPPCB",Moradabad,Moradabad
+51,0.328,0.328,0.0,0.5,0.828,False,tracks the satellite like its peers,29,0.9514720812182741,270697,"Employment Office, Moradabad - UPPCB",Moradabad,Moradabad
+47,0.388,0.328,0.431,0.667,0.828,False,tracks the satellite like its peers,29,0.9806560283687944,270877,"Eco Herbal Park, Moradabad - UPPCB",Moradabad,Moradabad
+22,0.474,0.328,0.717,0.763,0.828,False,tracks the satellite like its peers,29,0.9806560283687944,3409409,"Govt. Girls Inter College, Kashipur - UKPCB",Kashipur,Moradabad
+39,0.443,0.328,0.768,0.779,0.828,False,tracks the satellite like its peers,29,0.9806560283687944,358467,"Civil Lines, Bareilly - UPPCB",Bareilly,Moradabad
+47,0.455,0.328,0.945,0.828,0.828,False,tracks the satellite like its peers,29,0.9842642140468226,353715,"Transport Nagar, Moradabad - UPPCB",Moradabad,Moradabad
 44,0.1,0.604,-3.614,0.0,0.004,True,PM2.5 decoupled from the satellite vs regional peers,30,0.0,301,"Vikas Sadan, Gurugram - HSPCB",Gurugram,Delhi
-52,-0.01,0.604,-4.678,0.0,0.0,True,PM2.5 decoupled from the satellite vs regional peers,30,0.0,7280,"Shyam Nagar, Palwal - HSPCB",Palwal ,Delhi
-43,0.246,0.604,-2.669,0.004,0.072,False,"watch: looks decoupled, not significant across the country",30,0.16384615384615384,10908,"Sector 11, Faridabad - HSPCB",Faridabad,Delhi
-52,0.308,0.604,-2.508,0.006,0.072,False,"watch: looks decoupled, not significant across the country",30,0.16384615384615384,10919,"Sanjay Nagar, Ghaziabad - UPPCB",Ghaziabad,Delhi
-44,0.277,0.604,-2.505,0.006,0.072,False,"watch: looks decoupled, not significant across the country",30,0.16384615384615384,5622,"NSIT Dwarka, Delhi - CPCB",Delhi,Delhi
+53,-0.053,0.604,-5.018,0.0,0.0,True,PM2.5 decoupled from the satellite vs regional peers,30,0.0,7280,"Shyam Nagar, Palwal - HSPCB",Palwal ,Delhi
+43,0.246,0.604,-2.669,0.004,0.072,False,"watch: looks decoupled, not significant across the country",30,0.1775,10908,"Sector 11, Faridabad - HSPCB",Faridabad,Delhi
+52,0.308,0.604,-2.508,0.006,0.072,False,"watch: looks decoupled, not significant across the country",30,0.213,10919,"Sanjay Nagar, Ghaziabad - UPPCB",Ghaziabad,Delhi
+44,0.277,0.604,-2.505,0.006,0.072,False,"watch: looks decoupled, not significant across the country",30,0.213,5622,"NSIT Dwarka, Delhi - CPCB",Delhi,Delhi
 44,0.321,0.604,-2.209,0.014,0.134,False,"watch: looks decoupled, not significant across the country",30,0.310625,8319,"Anand Vihar, Hapur - UPPCB",Hapur,Delhi
-42,0.333,0.604,-2.077,0.019,0.159,False,"watch: looks decoupled, not significant across the country",30,0.355,6923,"New Mandi, Muzaffarnagar - UPPCB",Muzaffarnagar,Delhi
-48,0.37,0.604,-1.966,0.025,0.182,False,"watch: looks decoupled, not significant across the country",30,0.4226190476190476,6924,"Indirapuram, Ghaziabad - UPPCB",Ghaziabad,Delhi
+42,0.333,0.604,-2.077,0.019,0.159,False,"watch: looks decoupled, not significant across the country",30,0.37472222222222223,6923,"New Mandi, Muzaffarnagar - UPPCB",Muzaffarnagar,Delhi
+48,0.37,0.604,-1.966,0.025,0.182,False,"watch: looks decoupled, not significant across the country",30,0.44375,6924,"Indirapuram, Ghaziabad - UPPCB",Ghaziabad,Delhi
 44,0.394,0.604,-1.706,0.044,0.289,False,"watch: looks decoupled, not significant across the country",30,0.5386206896551724,10920,"New Industrial Town, Faridabad - HSPCB",Faridabad,Delhi
-50,0.417,0.604,-1.644,0.05,0.294,False,tracks the satellite like its peers,30,0.5546875,10725,"Mini Secretariat, Charkhi Dadri - HSPCB",Charkhi Dadri,Delhi
-56,0.435,0.604,-1.6,0.055,0.294,False,tracks the satellite like its peers,30,0.5847058823529412,6944,"H.B. Colony, Bhiwani - HSPCB",Bhiwani,Delhi
-47,0.426,0.604,-1.522,0.064,0.315,False,tracks the satellite like its peers,30,0.5961320754716981,6972,"Nathu Colony, Ballabgarh - HSPCB",Ballabgarh,Delhi
-49,0.441,0.604,-1.438,0.075,0.341,False,tracks the satellite like its peers,30,0.5961320754716981,10820,"Sector 30, Faridabad - HSPCB",Faridabad,Delhi
-54,0.471,0.604,-1.261,0.104,0.411,False,tracks the satellite like its peers,30,0.6110655737704918,6951,"Murthal, Sonipat - HSPCB",Sonipat,Delhi
-41,0.448,0.604,-1.256,0.105,0.411,False,tracks the satellite like its peers,30,0.6110655737704918,7833,"Ganga Nagar, Meerut - UPPCB",Meerut,Delhi
-54,0.481,0.604,-1.173,0.12,0.444,False,tracks the satellite like its peers,30,0.6553846153846155,6949,"Municipal Corporation Office, Dharuhera -  HSPCB",Dharuhera,Delhi
-49,0.502,0.604,-0.935,0.175,0.581,False,tracks the satellite like its peers,30,0.7943125,6985,"Yamunapuram, Bulandshahr - UPPCB",Bulandshahr,Delhi
-52,0.507,0.604,-0.926,0.177,0.581,False,tracks the satellite like its peers,30,0.7943125,10825,"Sector-51, Gurugram - HSPCB",Gurugram,Delhi
-44,0.516,0.604,-0.775,0.219,0.68,False,tracks the satellite like its peers,30,0.8735393258426967,6976,"Jai Bhim Nagar, Meerut - UPPCB",Meerut,Delhi
-52,0.539,0.604,-0.632,0.264,0.778,False,tracks the satellite like its peers,30,0.9299115044247788,6986,"Knowledge Park - III, Greater Noida - UPPCB",Greater Noida,Delhi
-49,0.556,0.604,-0.455,0.324,0.825,False,tracks the satellite like its peers,30,0.9484871794871795,7005,"Loni, Ghaziabad - UPPCB",Ghaziabad,Delhi
-51,0.558,0.604,-0.454,0.325,0.825,False,tracks the satellite like its peers,30,0.9484871794871795,6988,"Sector-116, Noida - UPPCB",Noida,Delhi
-50,0.557,0.604,-0.453,0.325,0.825,False,tracks the satellite like its peers,30,0.9484871794871795,5665,"Vasundhara, Ghaziabad - UPPCB",Ghaziabad,Delhi
-51,0.561,0.604,-0.418,0.338,0.825,False,tracks the satellite like its peers,30,0.9484871794871795,301388,"Sardar Patel Inter College, Baghpat - UPPCB",Baghpat,Delhi
-49,0.564,0.604,-0.387,0.349,0.825,False,tracks the satellite like its peers,30,0.9484871794871795,7720,"Pallavpuram Phase 2, Meerut - UPPCB",Meerut,Delhi
-50,0.571,0.604,-0.318,0.375,0.838,False,tracks the satellite like its peers,30,0.9484871794871795,346439,"Kalindi Kunj, Khurja - UPPCB",Khurja,Delhi
-50,0.575,0.604,-0.28,0.39,0.838,False,tracks the satellite like its peers,30,0.9484871794871795,10484,"Sri Aurobindo Marg, Delhi - DPCC",Delhi,Delhi
-48,0.577,0.604,-0.259,0.398,0.838,False,tracks the satellite like its peers,30,0.9484871794871795,10485,"Narela, Delhi - DPCC",Delhi,Delhi
-50,0.582,0.604,-0.21,0.417,0.848,False,tracks the satellite like its peers,30,0.9484871794871795,6980,"Sector-1, Noida - UPPCB",Noida,Delhi
-50,0.604,0.604,0.0,0.5,0.923,False,tracks the satellite like its peers,30,0.9484871794871795,6936,"Arya Nagar, Bahadurgarh - HSPCB",Bahadurgarh,Delhi
-48,0.612,0.604,0.088,0.535,0.923,False,tracks the satellite like its peers,30,0.9489423076923078,5650,"IGI Airport (T3), Delhi - IMD",Delhi,Delhi
-54,0.613,0.604,0.104,0.542,0.923,False,tracks the satellite like its peers,30,0.9489423076923078,17,"R K Puram, Delhi - DPCC",Delhi,Delhi
-52,0.62,0.604,0.177,0.57,0.923,False,tracks the satellite like its peers,30,0.9590047393364929,10921,"NISE Gwal Pahari, Gurugram - IMD",Gurugram,Delhi
-56,0.628,0.604,0.271,0.607,0.923,False,tracks the satellite like its peers,30,0.97375,10488,"Najafgarh, Delhi - DPCC",Delhi,Delhi
-56,0.632,0.604,0.319,0.625,0.923,False,tracks the satellite like its peers,30,0.97375,10900,"Teri Gram, Gurugram - HSPCB",Gurugram,Delhi
-52,0.638,0.604,0.376,0.646,0.923,False,tracks the satellite like its peers,30,0.97375,5586,"Sirifort, Delhi - CPCB",Delhi,Delhi
-54,0.639,0.604,0.393,0.653,0.923,False,tracks the satellite like its peers,30,0.97375,8235,"Jahangirpuri, Delhi - DPCC",Delhi,Delhi
-47,0.644,0.604,0.417,0.662,0.923,False,tracks the satellite like its peers,30,0.97375,3409519,"Vasundhara Nagar_UIT, Bhiwadi - RSPCB",Bhiwadi,Delhi
-54,0.647,0.604,0.486,0.686,0.923,False,tracks the satellite like its peers,30,0.97375,6957,"Jawaharlal Nehru Stadium, Delhi - DPCC",Delhi,Delhi
-48,0.658,0.604,0.569,0.715,0.923,False,tracks the satellite like its peers,30,0.97375,6953,"Sector-2 IMT, Manesar - HSPCB",Manesar,Delhi
-52,0.657,0.604,0.583,0.72,0.923,False,tracks the satellite like its peers,30,0.97375,6929,"Major Dhyan Chand National Stadium, Delhi - DPCC",Delhi,Delhi
-57,0.655,0.604,0.594,0.724,0.923,False,tracks the satellite like its peers,30,0.97375,6931,"Dwarka-Sector 8, Delhi - DPCC ",Delhi,Delhi
-55,0.658,0.604,0.614,0.73,0.923,False,tracks the satellite like its peers,30,0.97375,8915,"Wazirpur, Delhi - DPCC",Delhi,Delhi
-52,0.661,0.604,0.637,0.738,0.923,False,tracks the satellite like its peers,30,0.97375,50,"Punjabi Bagh, Delhi - DPCC",Delhi,Delhi
-52,0.665,0.604,0.681,0.752,0.923,False,tracks the satellite like its peers,30,0.97375,8365,"Nehru Nagar, Delhi - DPCC",Delhi,Delhi
-50,0.667,0.604,0.695,0.756,0.923,False,tracks the satellite like its peers,30,0.97375,8917,"Ashok Vihar, Delhi - DPCC",Delhi,Delhi
-55,0.667,0.604,0.721,0.765,0.923,False,tracks the satellite like its peers,30,0.97375,5588,"RIICO Ind. Area III, Bhiwadi - RSPCB",Bhiwadi,Delhi
-52,0.674,0.604,0.794,0.786,0.923,False,tracks the satellite like its peers,30,0.9790526315789475,8239,"Okhla Phase-2, Delhi - DPCC",Delhi,Delhi
-48,0.685,0.604,0.883,0.811,0.923,False,tracks the satellite like its peers,30,0.9853300330033004,6934,"Dr. Karni Singh Shooting Range, Delhi - DPCC",Delhi,Delhi
-50,0.686,0.604,0.914,0.82,0.923,False,tracks the satellite like its peers,30,0.9853300330033004,6932,"Alipur, Delhi - DPCC",Delhi,Delhi
-48,0.688,0.604,0.923,0.822,0.923,False,tracks the satellite like its peers,30,0.9853300330033004,8472,"Bawana, Delhi - DPCC",Delhi,Delhi
-49,0.689,0.604,0.94,0.826,0.923,False,tracks the satellite like its peers,30,0.9853300330033004,6938,"Vivek Vihar, Delhi - DPCC",Delhi,Delhi
-50,0.689,0.604,0.95,0.829,0.923,False,tracks the satellite like its peers,30,0.9853300330033004,8475,"Sonia Vihar, Delhi - DPCC",Delhi,Delhi
+50,0.417,0.604,-1.644,0.05,0.294,False,tracks the satellite like its peers,30,0.5486363636363637,10725,"Mini Secretariat, Charkhi Dadri - HSPCB",Charkhi Dadri,Delhi
+56,0.435,0.604,-1.6,0.055,0.294,False,tracks the satellite like its peers,30,0.5742647058823529,6944,"H.B. Colony, Bhiwani - HSPCB",Bhiwani,Delhi
+47,0.426,0.604,-1.522,0.064,0.315,False,tracks the satellite like its peers,30,0.6311111111111111,6972,"Nathu Colony, Ballabgarh - HSPCB",Ballabgarh,Delhi
+49,0.441,0.604,-1.438,0.075,0.341,False,tracks the satellite like its peers,30,0.6626666666666666,10820,"Sector 30, Faridabad - HSPCB",Faridabad,Delhi
+54,0.471,0.604,-1.261,0.104,0.411,False,tracks the satellite like its peers,30,0.6626666666666666,6951,"Murthal, Sonipat - HSPCB",Sonipat,Delhi
+41,0.448,0.604,-1.256,0.105,0.411,False,tracks the satellite like its peers,30,0.6626666666666666,7833,"Ganga Nagar, Meerut - UPPCB",Meerut,Delhi
+54,0.481,0.604,-1.173,0.12,0.444,False,tracks the satellite like its peers,30,0.665625,6949,"Municipal Corporation Office, Dharuhera -  HSPCB",Dharuhera,Delhi
+49,0.502,0.604,-0.935,0.175,0.581,False,tracks the satellite like its peers,30,0.805576923076923,6985,"Yamunapuram, Bulandshahr - UPPCB",Bulandshahr,Delhi
+52,0.507,0.604,-0.926,0.177,0.581,False,tracks the satellite like its peers,30,0.805576923076923,10825,"Sector-51, Gurugram - HSPCB",Gurugram,Delhi
+44,0.516,0.604,-0.775,0.219,0.68,False,tracks the satellite like its peers,30,0.8977011494252873,6976,"Jai Bhim Nagar, Meerut - UPPCB",Meerut,Delhi
+52,0.539,0.604,-0.632,0.264,0.778,False,tracks the satellite like its peers,30,0.9223039215686275,6986,"Knowledge Park - III, Greater Noida - UPPCB",Greater Noida,Delhi
+49,0.556,0.604,-0.455,0.324,0.825,False,tracks the satellite like its peers,30,0.9514720812182741,7005,"Loni, Ghaziabad - UPPCB",Ghaziabad,Delhi
+51,0.558,0.604,-0.454,0.325,0.825,False,tracks the satellite like its peers,30,0.9514720812182741,6988,"Sector-116, Noida - UPPCB",Noida,Delhi
+50,0.557,0.604,-0.453,0.325,0.825,False,tracks the satellite like its peers,30,0.9514720812182741,5665,"Vasundhara, Ghaziabad - UPPCB",Ghaziabad,Delhi
+51,0.561,0.604,-0.418,0.338,0.825,False,tracks the satellite like its peers,30,0.9514720812182741,301388,"Sardar Patel Inter College, Baghpat - UPPCB",Baghpat,Delhi
+49,0.564,0.604,-0.387,0.349,0.825,False,tracks the satellite like its peers,30,0.9514720812182741,7720,"Pallavpuram Phase 2, Meerut - UPPCB",Meerut,Delhi
+50,0.571,0.604,-0.318,0.375,0.838,False,tracks the satellite like its peers,30,0.9514720812182741,346439,"Kalindi Kunj, Khurja - UPPCB",Khurja,Delhi
+50,0.575,0.604,-0.28,0.39,0.838,False,tracks the satellite like its peers,30,0.9514720812182741,10484,"Sri Aurobindo Marg, Delhi - DPCC",Delhi,Delhi
+48,0.577,0.604,-0.259,0.398,0.838,False,tracks the satellite like its peers,30,0.9514720812182741,10485,"Narela, Delhi - DPCC",Delhi,Delhi
+50,0.582,0.604,-0.21,0.417,0.848,False,tracks the satellite like its peers,30,0.9514720812182741,6980,"Sector-1, Noida - UPPCB",Noida,Delhi
+50,0.604,0.604,0.0,0.5,0.941,False,tracks the satellite like its peers,30,0.9514720812182741,6936,"Arya Nagar, Bahadurgarh - HSPCB",Bahadurgarh,Delhi
+48,0.612,0.604,0.088,0.535,0.941,False,tracks the satellite like its peers,30,0.9543969849246232,5650,"IGI Airport (T3), Delhi - IMD",Delhi,Delhi
+54,0.613,0.604,0.104,0.542,0.941,False,tracks the satellite like its peers,30,0.9572636815920399,17,"R K Puram, Delhi - DPCC",Delhi,Delhi
+52,0.62,0.604,0.177,0.57,0.941,False,tracks the satellite like its peers,30,0.9775362318840579,10921,"NISE Gwal Pahari, Gurugram - IMD",Gurugram,Delhi
+56,0.628,0.604,0.271,0.607,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,10488,"Najafgarh, Delhi - DPCC",Delhi,Delhi
+56,0.632,0.604,0.319,0.625,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,10900,"Teri Gram, Gurugram - HSPCB",Gurugram,Delhi
+52,0.638,0.604,0.376,0.646,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,5586,"Sirifort, Delhi - CPCB",Delhi,Delhi
+54,0.639,0.604,0.393,0.653,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,8235,"Jahangirpuri, Delhi - DPCC",Delhi,Delhi
+47,0.644,0.604,0.417,0.662,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,3409519,"Vasundhara Nagar_UIT, Bhiwadi - RSPCB",Bhiwadi,Delhi
+54,0.647,0.604,0.486,0.686,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,6957,"Jawaharlal Nehru Stadium, Delhi - DPCC",Delhi,Delhi
+49,0.654,0.604,0.534,0.703,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,6953,"Sector-2 IMT, Manesar - HSPCB",Manesar,Delhi
+52,0.657,0.604,0.583,0.72,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,6929,"Major Dhyan Chand National Stadium, Delhi - DPCC",Delhi,Delhi
+57,0.655,0.604,0.594,0.724,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,6931,"Dwarka-Sector 8, Delhi - DPCC ",Delhi,Delhi
+55,0.658,0.604,0.614,0.73,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,8915,"Wazirpur, Delhi - DPCC",Delhi,Delhi
+52,0.661,0.604,0.637,0.738,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,50,"Punjabi Bagh, Delhi - DPCC",Delhi,Delhi
+52,0.665,0.604,0.681,0.752,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,8365,"Nehru Nagar, Delhi - DPCC",Delhi,Delhi
+50,0.667,0.604,0.695,0.756,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,8917,"Ashok Vihar, Delhi - DPCC",Delhi,Delhi
+55,0.667,0.604,0.721,0.765,0.941,False,tracks the satellite like its peers,30,0.9806560283687944,5588,"RIICO Ind. Area III, Bhiwadi - RSPCB",Bhiwadi,Delhi
+52,0.674,0.604,0.794,0.786,0.941,False,tracks the satellite like its peers,30,0.9827894736842107,8239,"Okhla Phase-2, Delhi - DPCC",Delhi,Delhi
+48,0.685,0.604,0.883,0.811,0.941,False,tracks the satellite like its peers,30,0.9842642140468226,6934,"Dr. Karni Singh Shooting Range, Delhi - DPCC",Delhi,Delhi
+50,0.686,0.604,0.914,0.82,0.941,False,tracks the satellite like its peers,30,0.9842642140468226,6932,"Alipur, Delhi - DPCC",Delhi,Delhi
+48,0.688,0.604,0.923,0.822,0.941,False,tracks the satellite like its peers,30,0.9842642140468226,8472,"Bawana, Delhi - DPCC",Delhi,Delhi
+50,0.689,0.604,0.95,0.829,0.941,False,tracks the satellite like its peers,30,0.9842642140468226,8475,"Sonia Vihar, Delhi - DPCC",Delhi,Delhi
+50,0.695,0.604,1.032,0.849,0.945,False,tracks the satellite like its peers,30,0.9914309210526315,6938,"Vivek Vihar, Delhi - DPCC",Delhi,Delhi
 54,0.71,0.604,1.275,0.899,0.977,False,tracks the satellite like its peers,30,0.999,10831,"Rohini, Delhi - DPCC",Delhi,Delhi
 51,0.719,0.604,1.355,0.912,0.977,False,tracks the satellite like its peers,30,0.999,11603,"Chandni Chowk, Delhi - IITM",Delhi,Delhi
 54,0.723,0.604,1.453,0.927,0.977,False,tracks the satellite like its peers,30,0.999,6960,"Patparganj, Delhi - DPCC",Delhi,Delhi
 49,0.745,0.604,1.679,0.953,0.984,False,tracks the satellite like its peers,30,0.999,5610,"North Campus, DU, Delhi - IMD",Delhi,Delhi
 53,0.751,0.604,1.84,0.967,0.984,False,tracks the satellite like its peers,30,0.999,10486,"Mundka, Delhi - DPCC",Delhi,Delhi
 47,0.785,0.604,2.257,0.988,0.988,False,tracks the satellite like its peers,30,0.999,5404,"Pusa, Delhi - DPCC",Delhi,Delhi
-46,0.356,0.482,-0.951,0.171,0.827,False,tracks the satellite like its peers,33,0.7943125,5587,"Collectorate, Jodhpur - RSPCB",Jodhpur,Jodhpur
-47,0.394,0.482,-0.682,0.248,0.827,False,tracks the satellite like its peers,33,0.9267368421052632,5638,"Indira Colony Vistar, Pali - RSPCB",Pali,Jodhpur
-51,0.473,0.482,-0.078,0.469,0.827,False,tracks the satellite like its peers,33,0.9484871794871795,3409401,"Samrat Ashok Udhyan, Jodhpur - RSPCB",Jodhpur,Jodhpur
-62,0.477,0.482,-0.05,0.48,0.827,False,tracks the satellite like its peers,33,0.9484871794871795,3409410,"Vedhaynath Colony, Sirohi - RSPCB",Sirohi,Jodhpur
-43,0.487,0.482,0.042,0.517,0.827,False,tracks the satellite like its peers,33,0.9484871794871795,3409495,"Mudtra Sili, Jalore - RSPCB",Jalore,Jodhpur
-54,0.54,0.482,0.533,0.703,0.833,False,tracks the satellite like its peers,33,0.97375,3409425,"Jhalamand, Jodhpur - RSPCB",Jodhpur,Jodhpur
-59,0.551,0.482,0.664,0.747,0.833,False,tracks the satellite like its peers,33,0.97375,3409445,"Mandor, Jodhpur - RSPCB",Jodhpur,Jodhpur
-57,0.582,0.482,0.965,0.833,0.833,False,tracks the satellite like its peers,33,0.9853300330033004,3409431,"Digari Kalan, Jodhpur - RSPCB",Jodhpur,Jodhpur
-55,-0.07,0.296,-2.55,0.005,0.035,False,no flag: this region's stations do not track the satellite,35,0.16384615384615384,227533,"Rakhial, Ahmedabad - IITM",Ahmedabad,Ahmedabad
-49,-0.094,0.296,-2.555,0.005,0.035,False,no flag: this region's stations do not track the satellite,35,0.16384615384615384,227536,"Chandkheda, Ahmedabad - IITM",Ahmedabad,Ahmedabad
-56,-0.007,0.296,-2.143,0.016,0.07,False,no flag: this region's stations do not track the satellite,35,0.3341176470588235,3409336,"GIFT City, Gandhinagar - IITM",Gandhinagar,Ahmedabad
-58,0.08,0.296,-1.57,0.058,0.189,False,no flag: this region's stations do not track the satellite,35,0.5882857142857143,301387,"Raikhad, Ahmedabad - IITM",Ahmedabad,Ahmedabad
-58,0.108,0.296,-1.376,0.084,0.219,False,no flag: this region's stations do not track the satellite,35,0.5961320754716981,228303,"SAC ISRO Bopal, Ahmedabad - IITM",Ahmedabad,Ahmedabad
-56,0.151,0.296,-1.047,0.147,0.319,False,no flag: this region's stations do not track the satellite,35,0.7247916666666666,228301,"IIPHG Lekawada, Gandhinagar - IITM",Gandhinagar,Ahmedabad
-57,0.296,0.296,0.0,0.5,0.803,False,no flag: this region's stations do not track the satellite,35,0.9484871794871795,6942,"Phase-4 GIDC, Vatva - GPCB",Vatva,Ahmedabad
-54,0.302,0.296,0.044,0.517,0.803,False,no flag: this region's stations do not track the satellite,35,0.9484871794871795,228297,"SVPI Airport Hansol, Ahmedabad - IITM",Ahmedabad,Ahmedabad
-59,0.314,0.296,0.14,0.556,0.803,False,no flag: this region's stations do not track the satellite,35,0.9489423076923078,228300,"SAC ISRO Satellite, Ahmedabad - IITM",Ahmedabad,Ahmedabad
-57,0.398,0.296,0.81,0.791,0.988,False,no flag: this region's stations do not track the satellite,35,0.9818356643356644,6937,"Sector-10, Gandhinagar - GPCB",Gandhinagar,Ahmedabad
-61,0.414,0.296,0.978,0.836,0.988,False,no flag: this region's stations do not track the satellite,35,0.9853300330033004,227534,"Gyaspur, Ahmedabad - IITM",Ahmedabad,Ahmedabad
-29,0.542,0.296,1.455,0.927,0.991,False,no flag: this region's stations do not track the satellite,35,0.999,8171,"GIDC, Nandesari - Nandesari Ind. Association",Nandesari,Ahmedabad
-56,0.573,0.296,2.383,0.991,0.991,False,no flag: this region's stations do not track the satellite,35,0.999,5631,"Maninagar, Ahmedabad - GPCB",Ahmedabad,Ahmedabad
-15,0.072,0.323,-0.859,0.195,0.828,False,tracks the satellite like its peers,37,0.822764705882353,3409501,"Airport Area, Indore - IMC",Indore,Indore
-47,0.29,0.323,-0.225,0.411,0.828,False,tracks the satellite like its peers,37,0.9484871794871795,3409498,"Residency Area, Indore - IMC",Indore,Indore
-46,0.291,0.323,-0.217,0.414,0.828,False,tracks the satellite like its peers,37,0.9484871794871795,3409500,"Maguda Nagar, Indore - IMC",Indore,Indore
-52,0.354,0.323,0.237,0.594,0.89,False,tracks the satellite like its peers,37,0.97375,5667,"Bhopal Chauraha, Dewas - MPPCB",Dewas,Indore
-56,0.404,0.323,0.647,0.741,0.89,False,tracks the satellite like its peers,37,0.97375,5603,"Sector-2 Industrial Area, Pithampur - MPPCB",Pithampur,Indore
-52,0.533,0.323,1.718,0.957,0.957,False,tracks the satellite like its peers,37,0.999,7292,"Chhoti Gwaltoli, Indore - MPPCB",Indore,Indore
-55,0.53,0.604,-0.747,0.228,0.778,False,tracks the satellite like its peers,38,0.8797826086956522,3409429,"Rajlaxmi Nagar, Jhalawar - RSPCB",Jhalawar,Kota
-51,0.541,0.604,-0.616,0.269,0.778,False,tracks the satellite like its peers,38,0.9299115044247788,3409447,"Bamboliya, Baran - RSPCB",Baran,Kota
-45,0.592,0.604,-0.121,0.452,0.778,False,tracks the satellite like its peers,38,0.9484871794871795,5636,"Shrinath Puram, Kota - RSPCB",Kota,Kota
-56,0.617,0.604,0.139,0.555,0.778,False,tracks the satellite like its peers,38,0.9489423076923078,3409443,"New Colony, Bundi - RSPCB",Bundi,Kota
-48,0.67,0.604,0.706,0.76,0.778,False,tracks the satellite like its peers,38,0.97375,3409412,"Dhanmandi, Kota - RSPCB",Kota,Kota
-48,0.675,0.604,0.764,0.778,0.778,False,tracks the satellite like its peers,38,0.97375,3409406,"Nayapura, Kota - RSPCB",Kota,Kota
-37,-0.15,0.329,-2.712,0.003,0.061,False,"watch: looks decoupled, not significant across the country",45,0.16384615384615384,270774,"New DM Office, Arrah - BSPCB",Arrah,Patna
-32,-0.154,0.329,-2.525,0.006,0.061,False,"watch: looks decoupled, not significant across the country",45,0.16384615384615384,270703,"Dada Peer, Sasaram - BSPCB",Sasaram,Patna
-33,0.068,0.329,-1.412,0.079,0.425,False,tracks the satellite like its peers,45,0.5961320754716981,5652,"IGSC Planetarium Complex, Patna - BSPCB",Patna,Patna
-20,-0.018,0.329,-1.398,0.081,0.425,False,tracks the satellite like its peers,45,0.5961320754716981,10630,"Govt. High School Shikarpur, Patna - BSPCB",Patna,Patna
-23,0.068,0.329,-1.154,0.124,0.521,False,tracks the satellite like its peers,45,0.666969696969697,270724,"Kareemganj, Gaya - BSPCB",Gaya,Patna
-35,0.18,0.329,-0.853,0.197,0.688,False,tracks the satellite like its peers,45,0.822764705882353,229987,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",Muzaffarpur,Patna
-39,0.27,0.329,-0.363,0.358,0.926,False,tracks the satellite like its peers,45,0.9484871794871795,10697,"Samanpura, Patna - BSPCB",Patna,Patna
-29,0.281,0.329,-0.255,0.4,0.926,False,tracks the satellite like its peers,45,0.9484871794871795,301391,"DM Office_Kasipur, Samastipur - BSPCB",Samastipur,Patna
-25,0.294,0.329,-0.169,0.433,0.926,False,tracks the satellite like its peers,45,0.9484871794871795,270729,"Darshan Nagar, Chhapra - BSPCB",Chhapra,Patna
-32,0.302,0.329,-0.149,0.441,0.926,False,tracks the satellite like its peers,45,0.9484871794871795,5594,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",Muzaffarpur,Patna
-24,0.329,0.329,0.0,0.5,0.955,False,tracks the satellite like its peers,45,0.9484871794871795,7494,"SFTI Kusdihra, Gaya - BSPCB",Gaya,Patna
-19,0.412,0.329,0.366,0.643,0.974,False,tracks the satellite like its peers,45,0.97375,6551004,"Town Hall - Lal Bagh, Darbhanga - BSPCB",Darbhanga,Patna
-34,0.408,0.329,0.483,0.685,0.974,False,tracks the satellite like its peers,45,0.97375,10823,"Buddha Colony, Muzaffarpur - BSPCB",Muzaffarpur,Patna
-25,0.435,0.329,0.553,0.71,0.974,False,tracks the satellite like its peers,45,0.97375,5559,"Collectorate, Gaya - BSPCB",Gaya,Patna
-29,0.459,0.329,0.743,0.771,0.974,False,tracks the satellite like its peers,45,0.97375,10670,"Muradpur, Patna - BSPCB",Patna,Patna
-39,0.475,0.329,0.993,0.84,0.974,False,tracks the satellite like its peers,45,0.9853300330033004,10599,"Rajbansi Nagar, Patna - BSPCB",Patna,Patna
-30,0.507,0.329,1.062,0.856,0.974,False,tracks the satellite like its peers,45,0.9898371335504886,304956,"Gurdeo Nagar, Aurangabad - BSPCB",Aurangabad,Patna
-35,0.521,0.329,1.259,0.896,0.974,False,tracks the satellite like its peers,45,0.999,270730,"Dangi Tola, Rajgir - BSPCB",Rajgir,Patna
-42,0.53,0.329,1.468,0.929,0.974,False,tracks the satellite like its peers,45,0.999,10645,"Industrial Area, Hajipur - BSPCB",Hajipur,Patna
-34,0.567,0.329,1.584,0.943,0.974,False,tracks the satellite like its peers,45,0.999,229985,"D M Colony, Bihar Sharif - BSPCB",Bihar Sharif,Patna
-41,0.588,0.329,1.94,0.974,0.974,False,tracks the satellite like its peers,45,0.999,7495,"DRM Office Danapur, Patna - BSPCB",Patna,Patna
-30,0.275,0.421,-0.818,0.207,0.701,False,tracks the satellite like its peers,48,0.8544767441860465,270723,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",Bhagalpur,Bhagalpur
-38,0.297,0.421,-0.798,0.212,0.701,False,tracks the satellite like its peers,48,0.8650574712643677,270727,"SDM Office_Khagra, Kishanganj - BSPCB",Kishanganj,Bhagalpur
-20,0.278,0.421,-0.634,0.263,0.701,False,tracks the satellite like its peers,48,0.9299115044247788,270721,"Mayaganj, Bhagalpur - BSPCB",Bhagalpur,Bhagalpur
-21,0.401,0.421,-0.094,0.463,0.883,False,tracks the satellite like its peers,48,0.9484871794871795,270704,"Town Hall, Munger - BSPCB",Munger,Bhagalpur
-36,0.44,0.421,0.13,0.552,0.883,False,tracks the satellite like its peers,48,0.9489423076923078,270728,"Police Line, Saharsa - BSPCB",Saharsa,Bhagalpur
-31,0.503,0.421,0.521,0.699,0.932,False,tracks the satellite like its peers,48,0.97375,270725,"Mariam Nagar, Purnia - BSPCB",Purnia,Bhagalpur
-33,0.649,0.421,1.675,0.953,0.999,False,tracks the satellite like its peers,48,0.999,270720,"Mirchaibari, Katihar - BSPCB",Katihar,Bhagalpur
-41,0.761,0.421,3.202,0.999,0.999,False,tracks the satellite like its peers,48,0.999,270775,"Kharahiya Basti, Araria - BSPCB",Araria,Bhagalpur
-26,-0.112,0.137,-1.129,0.129,0.709,False,no flag: this region's stations do not track the satellite,49,0.6734558823529412,3409506,"CDA Area, Cuttack - OSPCB",Cuttack,Bhubaneswar
-30,-0.009,0.137,-0.718,0.236,0.709,False,no flag: this region's stations do not track the satellite,49,0.8988297872340425,3409505,"Lingraj Mandir, Bhubaneswar - OSPCB",Bhubaneswar,Bhubaneswar
-11,0.073,0.137,-0.172,0.432,0.821,False,no flag: this region's stations do not track the satellite,49,0.9484871794871795,5566,"Talcher Coalfields,Talcher - OSPCB",Talcher,Bhubaneswar
-24,0.2,0.137,0.284,0.612,0.821,False,no flag: this region's stations do not track the satellite,49,0.97375,3409508,"Patia, Bhubaneswar - OSPCB",Bhubaneswar,Bhubaneswar
-32,0.228,0.137,0.479,0.684,0.821,False,no flag: this region's stations do not track the satellite,49,0.97375,3409507,"Ferro Chrome Colony, Byasanagar - OSPCB",Byasanagar,Bhubaneswar
-29,0.479,0.137,1.851,0.968,0.968,False,no flag: this region's stations do not track the satellite,49,0.999,3409504,"Hakimapada, Angul - OSPCB",Angul,Bhubaneswar
-26,-0.014,0.299,-1.458,0.072,0.706,False,no flag: this region's stations do not track the satellite,50,0.5961320754716981,3409382,"Raghunathpali, Rourkela - OSPCB",Rourkela,Rourkela
-17,-0.005,0.299,-1.105,0.134,0.706,False,no flag: this region's stations do not track the satellite,50,0.6894202898550724,3409395,"Sector-2, Rourkela - OSPCB",Rourkela,Rourkela
-16,0.035,0.299,-0.928,0.177,0.706,False,no flag: this region's stations do not track the satellite,50,0.7943125,3409394,"Fertilizer Township, Rourkela - OSPCB",Rourkela,Rourkela
-19,0.13,0.299,-0.671,0.251,0.754,False,no flag: this region's stations do not track the satellite,50,0.9281770833333334,3409378,"Jagamohanpur, Keonjhar - OSPCB",Keonjhar,Rourkela
-40,0.237,0.299,-0.384,0.35,0.762,False,no flag: this region's stations do not track the satellite,50,0.9484871794871795,3409377,"Meher Colony, Baripada - OSPCB",Baripada,Rourkela
-30,0.288,0.299,-0.06,0.476,0.762,False,no flag: this region's stations do not track the satellite,50,0.9484871794871795,3409380,"Tata Township, Bileipada - OSPCB",Bileipada,Rourkela
-24,0.31,0.299,0.053,0.521,0.762,False,no flag: this region's stations do not track the satellite,50,0.9484871794871795,3409381,"Dabuna, Nayagarh - OSPCB",Nayagarh,Rourkela
-18,0.36,0.299,0.251,0.599,0.762,False,no flag: this region's stations do not track the satellite,50,0.97375,3409384,"Barsua Iron Ore Mines, Tensa - OSPCB",Tensa,Rourkela
-32,0.346,0.299,0.268,0.605,0.762,False,no flag: this region's stations do not track the satellite,50,0.97375,3409379,"Divisional Forest Office, Rairangpur - OSPCB",Rairangpur,Rourkela
-34,0.357,0.299,0.345,0.635,0.762,False,no flag: this region's stations do not track the satellite,50,0.97375,3409502,"Kalidaspur, Balasore - OSPCB",Balasore,Rourkela
-16,0.465,0.299,0.663,0.746,0.814,False,no flag: this region's stations do not track the satellite,50,0.97375,3409383,"OMC Colony, Suakati - OSPCB",Suakati,Rourkela
-31,0.566,0.299,1.662,0.952,0.952,False,no flag: this region's stations do not track the satellite,50,0.999,3409503,"Forest Office, Barbil - OSPCB",Barbil,Rourkela
-32,0.194,0.431,-1.347,0.089,0.709,False,tracks the satellite like its peers,51,0.5961320754716981,3409530,"Dasnagar, Howrah - WBPCB",Howrah,Kolkata
-25,0.306,0.431,-0.643,0.26,0.709,False,tracks the satellite like its peers,51,0.9299115044247788,10633,"Victoria, Kolkata - WBPCB",Kolkata,Kolkata
-16,0.284,0.431,-0.577,0.282,0.709,False,tracks the satellite like its peers,51,0.9299115044247788,5614,"Padmapukur, Howrah - WBPCB",Howrah,Kolkata
-17,0.35,0.431,-0.337,0.368,0.709,False,tracks the satellite like its peers,51,0.9484871794871795,6981,"Fort William, Kolkata - WBPCB",Kolkata,Kolkata
-14,0.407,0.431,-0.094,0.463,0.709,False,tracks the satellite like its peers,51,0.9484871794871795,10844,"Ghusuri, Howrah - WBPCB",Howrah,Kolkata
-26,0.421,0.431,-0.058,0.477,0.709,False,tracks the satellite like its peers,51,0.9484871794871795,10918,"Ballygunge, Kolkata - WBPCB",Kolkata,Kolkata
-17,0.431,0.431,0.0,0.5,0.709,False,tracks the satellite like its peers,51,0.9484871794871795,3409320,"Rabindra Bharati University, Kolkata - WBPCB",Kolkata,Kolkata
-31,0.439,0.431,0.048,0.519,0.709,False,tracks the satellite like its peers,51,0.9484871794871795,6950,"Jadavpur, Kolkata - WBPCB",Kolkata,Kolkata
-20,0.451,0.431,0.096,0.538,0.709,False,tracks the satellite like its peers,51,0.9489423076923078,3409509,"SVSPA Campus, Barrackpore - WBPCB",Barrackpore,Kolkata
-29,0.488,0.431,0.344,0.634,0.709,False,tracks the satellite like its peers,51,0.97375,10851,"Bidhannagar, Kolkata - WBPCB",Kolkata,Kolkata
-17,0.507,0.431,0.344,0.635,0.709,False,tracks the satellite like its peers,51,0.97375,6946,"Belur Math, Howrah - WBPCB",Howrah,Kolkata
-15,0.525,0.431,0.398,0.655,0.709,False,tracks the satellite like its peers,51,0.97375,3409524,"Botanical Garden, Howrah - WBPCB",Howrah,Kolkata
-29,0.588,0.431,1.028,0.848,0.848,False,tracks the satellite like its peers,51,0.989344262295082,10904,"Rabindra Sarobar, Kolkata - WBPCB",Kolkata,Kolkata
-38,0.177,0.282,-0.621,0.267,0.711,False,no flag: this region's stations do not track the satellite,52,0.9299115044247788,5602,"Asansol Court Area, Asansol - WBPCB",Asansol,Asansol
-34,0.248,0.282,-0.193,0.423,0.711,False,no flag: this region's stations do not track the satellite,52,0.9484871794871795,3409520,"PCBL Residential Complex, Durgapur - WBPCB",Durgapur,Asansol
-33,0.257,0.282,-0.142,0.444,0.711,False,no flag: this region's stations do not track the satellite,52,0.9484871794871795,3409522,"Mahabir Colliery, Asansol - WBPCB",Asansol,Asansol
-41,0.308,0.282,0.162,0.564,0.711,False,no flag: this region's stations do not track the satellite,52,0.9579904306220094,3409529,"Mahishkapur Road_B-Zone, Durgapur - WBPCB",Durgapur,Asansol
-36,0.321,0.282,0.233,0.592,0.711,False,no flag: this region's stations do not track the satellite,52,0.97375,3409521,"Evelyn Lodge, Asansol - WBPCB",Asansol,Asansol
-34,0.452,0.282,1.038,0.85,0.85,False,no flag: this region's stations do not track the satellite,52,0.989344262295082,3409525,"Trivenidevi Bhalotia College, Asansol - WBPCB",Asansol,Asansol
-26,0.117,0.394,-1.355,0.088,0.613,False,tracks the satellite like its peers,54,0.5961320754716981,7979,"Deen Dayal Nagar, Sagar - MPPCB",Sagar,Jabalpur
-39,0.275,0.394,-0.762,0.223,0.615,False,tracks the satellite like its peers,54,0.8796111111111112,6961,"Shrivastav Colony, Damoh - MPPCB",Damoh,Jabalpur
-45,0.385,0.394,-0.066,0.474,0.615,False,tracks the satellite like its peers,54,0.9484871794871795,8245,"Gole Bazar, Katni - MPPCB",Katni,Jabalpur
-52,0.394,0.394,0.0,0.5,0.615,False,tracks the satellite like its peers,54,0.9484871794871795,3409488,"Suhagi, Jabalpur - JMC",Jabalpur,Jabalpur
-38,0.396,0.394,0.01,0.504,0.615,False,tracks the satellite like its peers,54,0.9484871794871795,3409489,"Gupteshwar, Jabalpur - JMC",Jabalpur,Jabalpur
-48,0.403,0.394,0.069,0.527,0.615,False,tracks the satellite like its peers,54,0.9489423076923078,3409370,"Civil Lines, Sagar - MPPCB",Sagar,Jabalpur
-52,0.475,0.394,0.656,0.744,0.744,False,tracks the satellite like its peers,54,0.97375,10911,"Marhatal, Jabalpur - MPPCB",Jabalpur,Jabalpur
-44,0.325,0.489,-1.195,0.116,0.722,False,tracks the satellite like its peers,55,0.6434375,234568,"FTI Kidwai Nagar, Kanpur - UPPCB",Kanpur,Lucknow
-47,0.415,0.489,-0.582,0.28,0.722,False,tracks the satellite like its peers,55,0.9299115044247788,229252,"NSI Kalyanpur, Kanpur - UPPCB",Kanpur,Lucknow
-43,0.415,0.489,-0.556,0.289,0.722,False,tracks the satellite like its peers,55,0.9299115044247788,7140,"Gomti Nagar, Lucknow - UPPCB",Lucknow,Lucknow
-41,0.441,0.489,-0.356,0.361,0.722,False,tracks the satellite like its peers,55,0.9484871794871795,229404,"Kukrail Picnic Spot-1, Lucknow - UPPCB",Lucknow,Lucknow
-50,0.537,0.489,0.421,0.663,0.986,False,tracks the satellite like its peers,55,0.97375,5659,"Lalbagh, Lucknow - CPCB",Lucknow,Lucknow
+47,0.377,0.482,-0.807,0.21,0.826,False,tracks the satellite like its peers,33,0.8977011494252873,5587,"Collectorate, Jodhpur - RSPCB",Jodhpur,Jodhpur
+47,0.394,0.482,-0.682,0.248,0.826,False,tracks the satellite like its peers,33,0.9179797979797979,5638,"Indira Colony Vistar, Pali - RSPCB",Pali,Jodhpur
+63,0.465,0.482,-0.162,0.435,0.826,False,tracks the satellite like its peers,33,0.9514720812182741,3409410,"Vedhaynath Colony, Sirohi - RSPCB",Sirohi,Jodhpur
+52,0.477,0.482,-0.045,0.482,0.826,False,tracks the satellite like its peers,33,0.9514720812182741,3409401,"Samrat Ashok Udhyan, Jodhpur - RSPCB",Jodhpur,Jodhpur
+43,0.487,0.482,0.041,0.516,0.826,False,tracks the satellite like its peers,33,0.9514720812182741,3409495,"Mudtra Sili, Jalore - RSPCB",Jalore,Jodhpur
+60,0.544,0.482,0.6,0.726,0.852,False,tracks the satellite like its peers,33,0.9806560283687944,3409445,"Mandor, Jodhpur - RSPCB",Jodhpur,Jodhpur
+55,0.553,0.482,0.659,0.745,0.852,False,tracks the satellite like its peers,33,0.9806560283687944,3409425,"Jhalamand, Jodhpur - RSPCB",Jodhpur,Jodhpur
+58,0.591,0.482,1.072,0.858,0.858,False,tracks the satellite like its peers,33,0.9977124183006536,3409431,"Digari Kalan, Jodhpur - RSPCB",Jodhpur,Jodhpur
+50,-0.099,0.26,-2.369,0.009,0.076,False,no flag: this region's stations do not track the satellite,35,0.24576923076923077,227536,"Chandkheda, Ahmedabad - IITM",Ahmedabad,Ahmedabad
+56,-0.063,0.26,-2.267,0.012,0.076,False,no flag: this region's stations do not track the satellite,35,0.30428571428571427,227533,"Rakhial, Ahmedabad - IITM",Ahmedabad,Ahmedabad
+57,0.008,0.26,-1.792,0.037,0.159,False,no flag: this region's stations do not track the satellite,35,0.5325,3409336,"GIFT City, Gandhinagar - IITM",Gandhinagar,Ahmedabad
+59,0.089,0.26,-1.249,0.106,0.327,False,no flag: this region's stations do not track the satellite,35,0.6626666666666666,301387,"Raikhad, Ahmedabad - IITM",Ahmedabad,Ahmedabad
+59,0.104,0.26,-1.146,0.126,0.327,False,no flag: this region's stations do not track the satellite,35,0.6777272727272727,228303,"SAC ISRO Bopal, Ahmedabad - IITM",Ahmedabad,Ahmedabad
+56,0.151,0.26,-0.784,0.216,0.469,False,no flag: this region's stations do not track the satellite,35,0.8977011494252873,228301,"IIPHG Lekawada, Gandhinagar - IITM",Gandhinagar,Ahmedabad
+58,0.26,0.26,0.0,0.5,0.929,False,no flag: this region's stations do not track the satellite,35,0.9514720812182741,6942,"Phase-4 GIDC, Vatva - GPCB",Vatva,Ahmedabad
+55,0.312,0.26,0.383,0.649,0.952,False,no flag: this region's stations do not track the satellite,35,0.9806560283687944,228297,"SVPI Airport Hansol, Ahmedabad - IITM",Ahmedabad,Ahmedabad
+59,0.314,0.26,0.41,0.659,0.952,False,no flag: this region's stations do not track the satellite,35,0.9806560283687944,228300,"SAC ISRO Satellite, Ahmedabad - IITM",Ahmedabad,Ahmedabad
+58,0.4,0.26,1.102,0.865,0.996,False,no flag: this region's stations do not track the satellite,35,0.999,6937,"Sector-10, Gandhinagar - GPCB",Gandhinagar,Ahmedabad
+62,0.415,0.26,1.273,0.898,0.996,False,no flag: this region's stations do not track the satellite,35,0.999,227534,"Gyaspur, Ahmedabad - IITM",Ahmedabad,Ahmedabad
+29,0.542,0.26,1.639,0.949,0.996,False,no flag: this region's stations do not track the satellite,35,0.999,8171,"GIDC, Nandesari - Nandesari Ind. Association",Nandesari,Ahmedabad
+57,0.574,0.26,2.684,0.996,0.996,False,no flag: this region's stations do not track the satellite,35,0.999,5631,"Maninagar, Ahmedabad - GPCB",Ahmedabad,Ahmedabad
+16,0.134,0.34,-0.746,0.228,0.862,False,tracks the satellite like its peers,37,0.909438202247191,3409501,"Airport Area, Indore - IMC",Indore,Indore
+47,0.29,0.34,-0.346,0.365,0.862,False,tracks the satellite like its peers,37,0.9514720812182741,3409498,"Residency Area, Indore - IMC",Indore,Indore
+47,0.315,0.34,-0.173,0.431,0.862,False,tracks the satellite like its peers,37,0.9514720812182741,3409500,"Maguda Nagar, Indore - IMC",Indore,Indore
+53,0.365,0.34,0.188,0.575,0.862,False,tracks the satellite like its peers,37,0.9806560283687944,5667,"Bhopal Chauraha, Dewas - MPPCB",Dewas,Indore
+57,0.421,0.34,0.655,0.744,0.893,False,tracks the satellite like its peers,37,0.9806560283687944,5603,"Sector-2 Industrial Area, Pithampur - MPPCB",Pithampur,Indore
+53,0.552,0.34,1.781,0.963,0.963,False,tracks the satellite like its peers,37,0.999,7292,"Chhoti Gwaltoli, Indore - MPPCB",Indore,Indore
+55,0.53,0.605,-0.759,0.224,0.795,False,tracks the satellite like its peers,38,0.9036363636363636,3409429,"Rajlaxmi Nagar, Jhalawar - RSPCB",Jhalawar,Kota
+51,0.541,0.605,-0.628,0.265,0.795,False,tracks the satellite like its peers,38,0.9223039215686275,3409447,"Bamboliya, Baran - RSPCB",Baran,Kota
+46,0.596,0.605,-0.087,0.465,0.81,False,tracks the satellite like its peers,38,0.9514720812182741,5636,"Shrinath Puram, Kota - RSPCB",Kota,Kota
+57,0.615,0.605,0.1,0.54,0.81,False,tracks the satellite like its peers,38,0.9572636815920399,3409443,"New Colony, Bundi - RSPCB",Bundi,Kota
+49,0.685,0.605,0.874,0.809,0.821,False,tracks the satellite like its peers,38,0.9842642140468226,3409412,"Dhanmandi, Kota - RSPCB",Kota,Kota
+49,0.689,0.605,0.92,0.821,0.821,False,tracks the satellite like its peers,38,0.9842642140468226,3409406,"Nayapura, Kota - RSPCB",Kota,Kota
+37,-0.15,0.382,-3.045,0.001,0.024,True,PM2.5 decoupled from the satellite vs regional peers,45,0.071,270774,"New DM Office, Arrah - BSPCB",Arrah,Patna
+33,-0.076,0.382,-2.468,0.007,0.071,False,"watch: looks decoupled, not significant across the country",45,0.2259090909090909,270703,"Dada Peer, Sasaram - BSPCB",Sasaram,Patna
+33,0.068,0.382,-1.725,0.042,0.269,False,"watch: looks decoupled, not significant across the country",45,0.5325,5652,"IGSC Planetarium Complex, Patna - BSPCB",Patna,Patna
+20,-0.018,0.382,-1.634,0.051,0.269,False,tracks the satellite like its peers,45,0.5486363636363637,10630,"Govt. High School Shikarpur, Patna - BSPCB",Patna,Patna
+24,0.12,0.382,-1.214,0.112,0.419,False,tracks the satellite like its peers,45,0.6626666666666666,270724,"Kareemganj, Gaya - BSPCB",Gaya,Patna
+35,0.18,0.382,-1.176,0.12,0.419,False,tracks the satellite like its peers,45,0.665625,229987,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",Muzaffarpur,Patna
+39,0.27,0.382,-0.705,0.24,0.695,False,tracks the satellite like its peers,45,0.9179797979797979,10697,"Samanpura, Patna - BSPCB",Patna,Patna
+29,0.281,0.382,-0.546,0.293,0.695,False,tracks the satellite like its peers,45,0.9514720812182741,301391,"DM Office_Kasipur, Samastipur - BSPCB",Samastipur,Patna
+32,0.302,0.382,-0.456,0.324,0.695,False,tracks the satellite like its peers,45,0.9514720812182741,5594,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",Muzaffarpur,Patna
+25,0.294,0.382,-0.437,0.331,0.695,False,tracks the satellite like its peers,45,0.9514720812182741,270729,"Darshan Nagar, Chhapra - BSPCB",Chhapra,Patna
+25,0.382,0.382,0.0,0.5,0.908,False,tracks the satellite like its peers,45,0.9514720812182741,7494,"SFTI Kusdihra, Gaya - BSPCB",Gaya,Patna
+19,0.412,0.382,0.137,0.555,0.908,False,tracks the satellite like its peers,45,0.9658088235294118,6551004,"Town Hall - Lal Bagh, Darbhanga - BSPCB",Darbhanga,Patna
+34,0.408,0.382,0.165,0.566,0.908,False,tracks the satellite like its peers,45,0.975388349514563,10823,"Buddha Colony, Muzaffarpur - BSPCB",Muzaffarpur,Patna
+29,0.459,0.382,0.452,0.674,0.908,False,tracks the satellite like its peers,45,0.9806560283687944,10670,"Muradpur, Patna - BSPCB",Patna,Patna
+26,0.482,0.382,0.558,0.711,0.908,False,tracks the satellite like its peers,45,0.9806560283687944,5559,"Collectorate, Gaya - BSPCB",Gaya,Patna
+39,0.475,0.382,0.651,0.742,0.908,False,tracks the satellite like its peers,45,0.9806560283687944,10599,"Rajbansi Nagar, Patna - BSPCB",Patna,Patna
+36,0.48,0.382,0.653,0.743,0.908,False,tracks the satellite like its peers,45,0.9806560283687944,270730,"Dangi Tola, Rajgir - BSPCB",Rajgir,Patna
+30,0.507,0.382,0.765,0.778,0.908,False,tracks the satellite like its peers,45,0.9806560283687944,304956,"Gurdeo Nagar, Aurangabad - BSPCB",Aurangabad,Patna
+42,0.53,0.382,1.112,0.867,0.942,False,tracks the satellite like its peers,45,0.999,10645,"Industrial Area, Hajipur - BSPCB",Hajipur,Patna
+34,0.567,0.382,1.267,0.897,0.942,False,tracks the satellite like its peers,45,0.999,229985,"D M Colony, Bihar Sharif - BSPCB",Bihar Sharif,Patna
+41,0.588,0.382,1.588,0.944,0.944,False,tracks the satellite like its peers,45,0.999,7495,"DRM Office Danapur, Patna - BSPCB",Patna,Patna
+30,0.275,0.403,-0.709,0.239,0.809,False,tracks the satellite like its peers,48,0.9179797979797979,270723,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",Bhagalpur,Bhagalpur
+38,0.297,0.403,-0.675,0.25,0.809,False,tracks the satellite like its peers,48,0.9179797979797979,270727,"SDM Office_Khagra, Kishanganj - BSPCB",Kishanganj,Bhagalpur
+21,0.29,0.403,-0.515,0.303,0.809,False,tracks the satellite like its peers,48,0.9514720812182741,270721,"Mayaganj, Bhagalpur - BSPCB",Bhagalpur,Bhagalpur
+22,0.359,0.403,-0.209,0.417,0.835,False,tracks the satellite like its peers,48,0.9514720812182741,270704,"Town Hall, Munger - BSPCB",Munger,Bhagalpur
+37,0.446,0.403,0.291,0.614,0.983,False,tracks the satellite like its peers,48,0.9806560283687944,270728,"Police Line, Saharsa - BSPCB",Saharsa,Bhagalpur
+32,0.529,0.403,0.825,0.795,0.999,False,tracks the satellite like its peers,48,0.9833623693379792,270725,"Mariam Nagar, Purnia - BSPCB",Purnia,Bhagalpur
+34,0.647,0.403,1.807,0.965,0.999,False,tracks the satellite like its peers,48,0.999,270720,"Mirchaibari, Katihar - BSPCB",Katihar,Bhagalpur
+42,0.755,0.403,3.286,0.999,0.999,False,tracks the satellite like its peers,48,0.999,270775,"Kharahiya Basti, Araria - BSPCB",Araria,Bhagalpur
+26,-0.112,0.124,-1.073,0.142,0.767,False,no flag: this region's stations do not track the satellite,49,0.7149305555555555,3409506,"CDA Area, Cuttack - OSPCB",Cuttack,Bhubaneswar
+30,-0.009,0.124,-0.657,0.256,0.767,False,no flag: this region's stations do not track the satellite,49,0.9179797979797979,3409505,"Lingraj Mandir, Bhubaneswar - OSPCB",Bhubaneswar,Bhubaneswar
+11,0.073,0.124,-0.139,0.445,0.888,False,no flag: this region's stations do not track the satellite,49,0.9514720812182741,5566,"Talcher Coalfields,Talcher - OSPCB",Talcher,Bhubaneswar
+25,0.176,0.124,0.233,0.592,0.888,False,no flag: this region's stations do not track the satellite,49,0.9806560283687944,3409508,"Patia, Bhubaneswar - OSPCB",Bhubaneswar,Bhubaneswar
+33,0.266,0.124,0.762,0.777,0.932,False,no flag: this region's stations do not track the satellite,49,0.9806560283687944,3409507,"Ferro Chrome Colony, Byasanagar - OSPCB",Byasanagar,Bhubaneswar
+29,0.479,0.124,1.911,0.972,0.972,False,no flag: this region's stations do not track the satellite,49,0.999,3409504,"Hakimapada, Angul - OSPCB",Angul,Bhubaneswar
+27,0.036,0.3,-1.266,0.103,0.651,False,tracks the satellite like its peers,50,0.6626666666666666,3409382,"Raghunathpali, Rourkela - OSPCB",Rourkela,Rourkela
+18,-0.028,0.3,-1.234,0.109,0.651,False,tracks the satellite like its peers,50,0.6626666666666666,3409395,"Sector-2, Rourkela - OSPCB",Rourkela,Rourkela
+16,0.035,0.3,-0.934,0.175,0.7,False,tracks the satellite like its peers,50,0.805576923076923,3409394,"Fertilizer Township, Rourkela - OSPCB",Rourkela,Rourkela
+19,0.13,0.3,-0.677,0.249,0.748,False,tracks the satellite like its peers,50,0.9179797979797979,3409378,"Jagamohanpur, Keonjhar - OSPCB",Keonjhar,Rourkela
+41,0.252,0.3,-0.305,0.38,0.789,False,tracks the satellite like its peers,50,0.9514720812182741,3409377,"Meher Colony, Baripada - OSPCB",Baripada,Rourkela
+30,0.288,0.3,-0.068,0.473,0.789,False,tracks the satellite like its peers,50,0.9514720812182741,3409380,"Tata Township, Bileipada - OSPCB",Bileipada,Rourkela
+25,0.313,0.3,0.062,0.525,0.789,False,tracks the satellite like its peers,50,0.9514720812182741,3409381,"Dabuna, Nayagarh - OSPCB",Nayagarh,Rourkela
+19,0.391,0.3,0.39,0.652,0.789,False,tracks the satellite like its peers,50,0.9806560283687944,3409384,"Barsua Iron Ore Mines, Tensa - OSPCB",Tensa,Rourkela
+35,0.366,0.3,0.395,0.654,0.789,False,tracks the satellite like its peers,50,0.9806560283687944,3409502,"Kalidaspur, Balasore - OSPCB",Balasore,Rourkela
+33,0.37,0.3,0.405,0.657,0.789,False,tracks the satellite like its peers,50,0.9806560283687944,3409379,"Divisional Forest Office, Rairangpur - OSPCB",Rairangpur,Rourkela
+16,0.465,0.3,0.658,0.745,0.812,False,tracks the satellite like its peers,50,0.9806560283687944,3409383,"OMC Colony, Suakati - OSPCB",Suakati,Rourkela
+32,0.597,0.3,1.925,0.973,0.973,False,tracks the satellite like its peers,50,0.999,3409503,"Forest Office, Barbil - OSPCB",Barbil,Rourkela
+33,0.209,0.439,-1.339,0.09,0.692,False,tracks the satellite like its peers,51,0.6626666666666666,3409530,"Dasnagar, Howrah - WBPCB",Howrah,Kolkata
+26,0.311,0.439,-0.677,0.249,0.692,False,tracks the satellite like its peers,51,0.9179797979797979,10633,"Victoria, Kolkata - WBPCB",Kolkata,Kolkata
+17,0.32,0.439,-0.492,0.311,0.692,False,tracks the satellite like its peers,51,0.9514720812182741,5614,"Padmapukur, Howrah - WBPCB",Howrah,Kolkata
+18,0.35,0.439,-0.387,0.349,0.692,False,tracks the satellite like its peers,51,0.9514720812182741,6981,"Fort William, Kolkata - WBPCB",Kolkata,Kolkata
+17,0.431,0.439,-0.034,0.487,0.692,False,tracks the satellite like its peers,51,0.9514720812182741,3409320,"Rabindra Bharati University, Kolkata - WBPCB",Kolkata,Kolkata
+27,0.436,0.439,-0.018,0.493,0.692,False,tracks the satellite like its peers,51,0.9514720812182741,10918,"Ballygunge, Kolkata - WBPCB",Kolkata,Kolkata
+31,0.439,0.439,0.0,0.5,0.692,False,tracks the satellite like its peers,51,0.9514720812182741,6950,"Jadavpur, Kolkata - WBPCB",Kolkata,Kolkata
+15,0.443,0.439,0.015,0.506,0.692,False,tracks the satellite like its peers,51,0.9514720812182741,10844,"Ghusuri, Howrah - WBPCB",Howrah,Kolkata
+20,0.451,0.439,0.059,0.524,0.692,False,tracks the satellite like its peers,51,0.9514720812182741,3409509,"SVSPA Campus, Barrackpore - WBPCB",Barrackpore,Kolkata
+30,0.452,0.439,0.081,0.532,0.692,False,tracks the satellite like its peers,51,0.9538383838383839,10851,"Bidhannagar, Kolkata - WBPCB",Kolkata,Kolkata
+17,0.507,0.439,0.311,0.622,0.735,False,tracks the satellite like its peers,51,0.9806560283687944,6946,"Belur Math, Howrah - WBPCB",Howrah,Kolkata
+16,0.609,0.439,0.802,0.789,0.846,False,tracks the satellite like its peers,51,0.9827894736842107,3409524,"Botanical Garden, Howrah - WBPCB",Howrah,Kolkata
+30,0.591,0.439,1.02,0.846,0.846,False,tracks the satellite like its peers,51,0.9914309210526315,10904,"Rabindra Sarobar, Kolkata - WBPCB",Kolkata,Kolkata
+39,0.205,0.256,-0.307,0.379,0.705,False,no flag: this region's stations do not track the satellite,52,0.9514720812182741,5602,"Asansol Court Area, Asansol - WBPCB",Asansol,Asansol
+35,0.217,0.256,-0.223,0.412,0.705,False,no flag: this region's stations do not track the satellite,52,0.9514720812182741,3409520,"PCBL Residential Complex, Durgapur - WBPCB",Durgapur,Asansol
+42,0.256,0.256,-0.003,0.499,0.705,False,no flag: this region's stations do not track the satellite,52,0.9514720812182741,3409529,"Mahishkapur Road_B-Zone, Durgapur - WBPCB",Durgapur,Asansol
+33,0.257,0.256,0.002,0.501,0.705,False,no flag: this region's stations do not track the satellite,52,0.9514720812182741,3409522,"Mahabir Colliery, Asansol - WBPCB",Asansol,Asansol
+37,0.293,0.256,0.22,0.587,0.705,False,no flag: this region's stations do not track the satellite,52,0.9806560283687944,3409521,"Evelyn Lodge, Asansol - WBPCB",Asansol,Asansol
+35,0.451,0.256,1.195,0.884,0.884,False,no flag: this region's stations do not track the satellite,52,0.999,3409525,"Trivenidevi Bhalotia College, Asansol - WBPCB",Asansol,Asansol
+26,0.117,0.396,-1.364,0.086,0.604,False,tracks the satellite like its peers,54,0.6626666666666666,7979,"Deen Dayal Nagar, Sagar - MPPCB",Sagar,Jabalpur
+39,0.275,0.396,-0.772,0.22,0.645,False,tracks the satellite like its peers,54,0.8977011494252873,6961,"Shrivastav Colony, Damoh - MPPCB",Damoh,Jabalpur
+52,0.394,0.396,-0.012,0.495,0.645,False,tracks the satellite like its peers,54,0.9514720812182741,3409488,"Suhagi, Jabalpur - JMC",Jabalpur,Jabalpur
+38,0.396,0.396,0.0,0.5,0.645,False,tracks the satellite like its peers,54,0.9514720812182741,3409489,"Gupteshwar, Jabalpur - JMC",Jabalpur,Jabalpur
+48,0.403,0.396,0.057,0.523,0.645,False,tracks the satellite like its peers,54,0.9514720812182741,3409370,"Civil Lines, Sagar - MPPCB",Sagar,Jabalpur
+46,0.414,0.396,0.133,0.553,0.645,False,tracks the satellite like its peers,54,0.9658088235294118,8245,"Gole Bazar, Katni - MPPCB",Katni,Jabalpur
+52,0.475,0.396,0.644,0.74,0.74,False,tracks the satellite like its peers,54,0.9806560283687944,10911,"Marhatal, Jabalpur - MPPCB",Jabalpur,Jabalpur
+44,0.325,0.489,-1.195,0.116,0.722,False,tracks the satellite like its peers,55,0.6641935483870968,234568,"FTI Kidwai Nagar, Kanpur - UPPCB",Kanpur,Lucknow
+47,0.415,0.489,-0.582,0.28,0.722,False,tracks the satellite like its peers,55,0.9466666666666668,229252,"NSI Kalyanpur, Kanpur - UPPCB",Kanpur,Lucknow
+43,0.415,0.489,-0.556,0.289,0.722,False,tracks the satellite like its peers,55,0.9514720812182741,7140,"Gomti Nagar, Lucknow - UPPCB",Lucknow,Lucknow
+41,0.441,0.489,-0.356,0.361,0.722,False,tracks the satellite like its peers,55,0.9514720812182741,229404,"Kukrail Picnic Spot-1, Lucknow - UPPCB",Lucknow,Lucknow
+50,0.537,0.489,0.421,0.663,0.986,False,tracks the satellite like its peers,55,0.9806560283687944,5659,"Lalbagh, Lucknow - CPCB",Lucknow,Lucknow
 49,0.581,0.489,0.824,0.795,0.986,False,tracks the satellite like its peers,55,0.9833623693379792,5662,"Nehru Nagar, Kanpur - UPPCB",Kanpur,Lucknow
 55,0.613,0.489,1.217,0.888,0.986,False,tracks the satellite like its peers,55,0.999,2456,"Talkatora District Industries Center, Lucknow - CPCB",Lucknow,Lucknow
 45,0.713,0.489,2.184,0.986,0.986,False,tracks the satellite like its peers,55,0.999,227386,"B R Ambedkar University, Lucknow - UPPCB",Lucknow,Lucknow
-41,0.304,0.49,-1.289,0.099,0.333,False,tracks the satellite like its peers,56,0.6077118644067797,5590,"Ardhali Bazar, Varanasi - UPPCB",Varanasi,Varanasi
-30,0.284,0.49,-1.195,0.116,0.333,False,tracks the satellite like its peers,56,0.6434375,227384,"Jhunsi, Prayagraj - UPPCB",Prayagraj,Varanasi
-29,0.304,0.49,-1.068,0.143,0.333,False,tracks the satellite like its peers,56,0.7149999999999999,228403,"Bhelupur, Varanasi - UPPCB",Varanasi,Varanasi
-26,0.49,0.49,0.0,0.5,0.875,False,tracks the satellite like its peers,56,0.9484871794871795,227387,"Motilal Nehru NIT, Prayagraj - UPPCB",Prayagraj,Varanasi
-48,0.547,0.49,0.496,0.69,0.942,False,tracks the satellite like its peers,56,0.97375,233416,"Nagar Nigam, Prayagraj - UPPCB",Prayagraj,Varanasi
-36,0.614,0.49,0.973,0.835,0.942,False,tracks the satellite like its peers,56,0.9853300330033004,229195,"Maldahiya, Varanasi - UPPCB",Varanasi,Varanasi
+41,0.304,0.49,-1.289,0.099,0.333,False,tracks the satellite like its peers,56,0.6626666666666666,5590,"Ardhali Bazar, Varanasi - UPPCB",Varanasi,Varanasi
+30,0.284,0.49,-1.195,0.116,0.333,False,tracks the satellite like its peers,56,0.6641935483870968,227384,"Jhunsi, Prayagraj - UPPCB",Prayagraj,Varanasi
+29,0.304,0.49,-1.068,0.143,0.333,False,tracks the satellite like its peers,56,0.7149305555555555,228403,"Bhelupur, Varanasi - UPPCB",Varanasi,Varanasi
+26,0.49,0.49,0.0,0.5,0.875,False,tracks the satellite like its peers,56,0.9514720812182741,227387,"Motilal Nehru NIT, Prayagraj - UPPCB",Prayagraj,Varanasi
+48,0.547,0.49,0.496,0.69,0.942,False,tracks the satellite like its peers,56,0.9806560283687944,233416,"Nagar Nigam, Prayagraj - UPPCB",Prayagraj,Varanasi
+36,0.614,0.49,0.973,0.835,0.942,False,tracks the satellite like its peers,56,0.9880833333333334,229195,"Maldahiya, Varanasi - UPPCB",Varanasi,Varanasi
 26,0.708,0.49,1.575,0.942,0.942,False,tracks the satellite like its peers,56,0.999,228397,"IESD Banaras Hindu University, Varanasi - UPPCB",Varanasi,Varanasi
-42,0.085,0.176,-0.546,0.293,0.735,False,no flag: this region's stations do not track the satellite,58,0.9299115044247788,3409464,"Ambazari, Nagpur - MPCB",Nagpur,Nagpur
-28,0.157,0.176,-0.09,0.464,0.735,False,no flag: this region's stations do not track the satellite,58,0.9484871794871795,5565,"MIDC Khutala, Chandrapur - MPCB",Chandrapur,Nagpur
-33,0.162,0.176,-0.072,0.471,0.735,False,no flag: this region's stations do not track the satellite,58,0.9484871794871795,3409317,"Chauhan Colony, Chandrapur - MPCB",Chandrapur,Nagpur
-50,0.189,0.176,0.09,0.536,0.735,False,no flag: this region's stations do not track the satellite,58,0.9489423076923078,3409468,"Mahal, Nagpur - MPCB",Nagpur,Nagpur
-49,0.246,0.176,0.475,0.683,0.735,False,no flag: this region's stations do not track the satellite,58,0.97375,3409465,"Ram Nagar, Nagpur - MPCB",Nagpur,Nagpur
-49,0.269,0.176,0.627,0.735,0.735,False,no flag: this region's stations do not track the satellite,58,0.97375,5621,"Opp GPO Civil Lines, Nagpur - MPCB",Nagpur,Nagpur
-33,-0.119,0.219,-1.768,0.038,0.231,False,no flag: this region's stations do not track the satellite,59,0.5188461538461538,3409363,"Krishak Nagar, Raipur - CECB",Raipur,Raipur
-42,-0.007,0.219,-1.351,0.088,0.231,False,no flag: this region's stations do not track the satellite,59,0.5961320754716981,3409367,"Hathkhoj, Bhilai - CECB",Bhilai,Raipur
-42,0.004,0.219,-1.287,0.099,0.231,False,no flag: this region's stations do not track the satellite,59,0.6077118644067797,3409361,"AIIMS, Raipur - CECB",Raipur,Raipur
-43,0.219,0.219,0.0,0.5,0.875,False,no flag: this region's stations do not track the satellite,59,0.9484871794871795,3409364,"Bhatagaon New ISBT, Raipur - CECB",Raipur,Raipur
-45,0.293,0.219,0.486,0.687,0.889,False,no flag: this region's stations do not track the satellite,59,0.97375,3409368,"32Bungalows, Bhilai - CECB",Bhilai,Raipur
-40,0.333,0.219,0.713,0.762,0.889,False,no flag: this region's stations do not track the satellite,59,0.97375,3409362,"Siltara Phase-II, Raipur - CECB",Raipur,Raipur
+43,0.127,0.191,-0.392,0.347,0.75,False,no flag: this region's stations do not track the satellite,58,0.9514720812182741,3409464,"Ambazari, Nagpur - MPCB",Nagpur,Nagpur
+28,0.157,0.191,-0.167,0.434,0.75,False,no flag: this region's stations do not track the satellite,58,0.9514720812182741,5565,"MIDC Khutala, Chandrapur - MPCB",Chandrapur,Nagpur
+33,0.162,0.191,-0.156,0.438,0.75,False,no flag: this region's stations do not track the satellite,58,0.9514720812182741,3409317,"Chauhan Colony, Chandrapur - MPCB",Chandrapur,Nagpur
+51,0.221,0.191,0.2,0.579,0.75,False,no flag: this region's stations do not track the satellite,58,0.9806560283687944,3409468,"Mahal, Nagpur - MPCB",Nagpur,Nagpur
+50,0.264,0.191,0.496,0.69,0.75,False,no flag: this region's stations do not track the satellite,58,0.9806560283687944,3409465,"Ram Nagar, Nagpur - MPCB",Nagpur,Nagpur
+50,0.29,0.191,0.675,0.75,0.75,False,no flag: this region's stations do not track the satellite,58,0.9806560283687944,5621,"Opp GPO Civil Lines, Nagpur - MPCB",Nagpur,Nagpur
+33,-0.119,0.219,-1.768,0.038,0.231,False,no flag: this region's stations do not track the satellite,59,0.5325,3409363,"Krishak Nagar, Raipur - CECB",Raipur,Raipur
+42,-0.007,0.219,-1.351,0.088,0.231,False,no flag: this region's stations do not track the satellite,59,0.6626666666666666,3409367,"Hathkhoj, Bhilai - CECB",Bhilai,Raipur
+42,0.004,0.219,-1.287,0.099,0.231,False,no flag: this region's stations do not track the satellite,59,0.6626666666666666,3409361,"AIIMS, Raipur - CECB",Raipur,Raipur
+43,0.219,0.219,0.0,0.5,0.875,False,no flag: this region's stations do not track the satellite,59,0.9514720812182741,3409364,"Bhatagaon New ISBT, Raipur - CECB",Raipur,Raipur
+45,0.293,0.219,0.486,0.687,0.889,False,no flag: this region's stations do not track the satellite,59,0.9806560283687944,3409368,"32Bungalows, Bhilai - CECB",Bhilai,Raipur
+40,0.333,0.219,0.713,0.762,0.889,False,no flag: this region's stations do not track the satellite,59,0.9806560283687944,3409362,"Siltara Phase-II, Raipur - CECB",Raipur,Raipur
 30,0.516,0.219,1.712,0.957,0.957,False,no flag: this region's stations do not track the satellite,59,0.999,270708,"Civic Center, Bhilai - Bhilai Steel Plant",Bhilai,Raipur
-36,-0.092,0.211,-1.66,0.048,0.339,False,no flag: this region's stations do not track the satellite,60,0.5546875,3409396,"Nawapara SECL Colony, Chhal - CECB",Chhal,Korba
-38,0.06,0.211,-0.863,0.194,0.68,False,no flag: this region's stations do not track the satellite,60,0.822764705882353,3409366,"Urja Nagar, Korba - CECB",Korba,Korba
-35,0.118,0.211,-0.514,0.304,0.703,False,no flag: this region's stations do not track the satellite,60,0.9384347826086956,3409365,"Rampur, Korba - CECB",Korba,Korba
-40,0.211,0.211,0.0,0.5,0.703,False,no flag: this region's stations do not track the satellite,60,0.9484871794871795,3409397,"OP Jindal School, Kunjemura - CECB",Kunjemura,Korba
-42,0.212,0.211,0.006,0.502,0.703,False,no flag: this region's stations do not track the satellite,60,0.9484871794871795,3409399,"OP Jindal Industrial Park, Tumidih - CECB",Tumidih,Korba
-35,0.338,0.211,0.734,0.768,0.887,False,no flag: this region's stations do not track the satellite,60,0.97375,5608,"GM Office, Brajrajnagar - OSPCB",Brajrajnagar,Korba
+36,-0.092,0.211,-1.66,0.048,0.339,False,no flag: this region's stations do not track the satellite,60,0.5486363636363637,3409396,"Nawapara SECL Colony, Chhal - CECB",Chhal,Korba
+38,0.06,0.211,-0.863,0.194,0.68,False,no flag: this region's stations do not track the satellite,60,0.850246913580247,3409366,"Urja Nagar, Korba - CECB",Korba,Korba
+35,0.118,0.211,-0.514,0.304,0.703,False,no flag: this region's stations do not track the satellite,60,0.9514720812182741,3409365,"Rampur, Korba - CECB",Korba,Korba
+40,0.211,0.211,0.0,0.5,0.703,False,no flag: this region's stations do not track the satellite,60,0.9514720812182741,3409397,"OP Jindal School, Kunjemura - CECB",Kunjemura,Korba
+42,0.212,0.211,0.006,0.502,0.703,False,no flag: this region's stations do not track the satellite,60,0.9514720812182741,3409399,"OP Jindal Industrial Park, Tumidih - CECB",Tumidih,Korba
+35,0.338,0.211,0.734,0.768,0.887,False,no flag: this region's stations do not track the satellite,60,0.9806560283687944,5608,"GM Office, Brajrajnagar - OSPCB",Brajrajnagar,Korba
 37,0.409,0.211,1.213,0.887,0.887,False,no flag: this region's stations do not track the satellite,60,0.999,3409398,"Govt. Higher Secondary School, Milupara - CECB",Milupara,Korba
