@@ -1,0 +1,15 @@
+fetched_at_utc,state,city,station,last_update,latitude,longitude,PM10,PM2.5
+2026-12-20T06:31:31+00:00,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",20-12-2026 11:00:00,13.20488,79.097889,69.0,72.0
+2026-12-20T06:31:31+00:00,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",20-12-2026 11:00:00,16.711754,81.092095,97.0,92.0
+2026-12-20T06:31:31+00:00,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",20-12-2026 11:00:00,16.316553,80.413302,83.0,89.0
+2026-12-20T06:31:31+00:00,Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",20-12-2026 10:00:00,27.308328,84.531742,126.0,139.0
+2026-12-20T06:31:31+00:00,Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",20-12-2026 10:00:00,26.63086,84.90051,99.0,89.0
+2026-12-20T06:31:31+00:00,Bihar,Munger,"Town Hall, Munger - BSPCB",20-12-2026 10:00:00,25.376776,86.471523,92.0,139.0
+2026-12-20T06:31:31+00:00,Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",20-12-2026 10:00:00,26.11442,85.39813,98.0,162.0
+2026-12-20T06:31:31+00:00,Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",20-12-2026 10:00:00,26.1403345,85.3650192,104.0,79.0
+2026-12-20T06:31:31+00:00,Bihar,Kiul,"Forest Office , Kiul - BSPCB",20-12-2026 10:00:00,25.149489,86.092345,138.0,124.0
+2026-12-20T06:31:31+00:00,Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",20-12-2026 10:00:00,26.336563,86.073658,163.0,133.0
+2026-12-20T06:31:31+00:00,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20-12-2026 11:00:00,16.5150833,80.5181667,135.0,71.0
+2026-12-20T06:31:31+00:00,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",20-12-2026 11:00:00,14.675886,77.593027,83.0,80.0
+2026-12-20T06:31:31+00:00,Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",20-12-2026 10:00:00,26.1209,85.3647,,126.0
+2026-12-20T06:31:31+00:00,Bihar,Patna,"DRM Office Danapur, Patna - BSPCB",20-12-2026 10:00:00,25.586562,85.043586,,105.0

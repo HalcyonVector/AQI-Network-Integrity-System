@@ -4,7 +4,7 @@ station,n_days,rho,network_median_rho,z,p_low,q_value,flag,reason
 "Vikas Sadan, Gurugram - HSPCB",42,0.106,0.678,-4.24,0.0,0.001,True,PM2.5 decoupled from satellite vs peers
 "Sanjay Nagar, Ghaziabad - UPPCB",51,0.305,0.678,-3.337,0.0,0.006,True,PM2.5 decoupled from satellite vs peers
 "IGNOU_Maidan Garhi, Delhi - DPCC",50,0.345,0.678,-3.017,0.001,0.013,True,PM2.5 decoupled from satellite vs peers
-"Ved Vihar-Loni, Ghaziabad - UPPCB",38,0.242,0.678,-3.23,0.001,0.008,True,PM2.5 decoupled from satellite vs peers
+"Ved Vihar-Loni, Ghaziabad - UPPCB",39,0.242,0.678,-3.279,0.001,0.006,True,PM2.5 decoupled from satellite vs peers
 "Sector 11, Faridabad - HSPCB",43,0.336,0.678,-2.844,0.002,0.019,True,PM2.5 decoupled from satellite vs peers
 "Indirapuram, Ghaziabad - UPPCB",45,0.378,0.678,-2.616,0.004,0.034,True,PM2.5 decoupled from satellite vs peers
 "Wave City, Ghaziabad - UPPCB",50,0.46,0.678,-2.123,0.017,0.114,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
