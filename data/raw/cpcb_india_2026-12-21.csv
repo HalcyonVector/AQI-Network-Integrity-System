@@ -1,0 +1,28 @@
+fetched_at_utc,state,city,station,last_update,latitude,longitude,PM10,PM2.5
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",21-12-2026 12:00:00,13.20488,79.097889,77.0,79.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",21-12-2026 12:00:00,16.711754,81.092095,96.0,94.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",21-12-2026 12:00:00,14.465052,78.824187,79.0,36.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",21-12-2026 12:00:00,16.5150833,80.5181667,128.0,70.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",21-12-2026 12:00:00,14.675886,77.593027,83.0,86.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",21-12-2026 12:00:00,16.962488,82.229513,71.0,61.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",21-12-2026 12:00:00,15.83411,78.028546,69.0,70.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",21-12-2026 12:00:00,16.536107,80.594233,83.0,79.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",21-12-2026 12:00:00,16.509717,80.612222,94.0,96.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",21-12-2026 12:00:00,16.554731,80.64911,80.0,70.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",21-12-2026 12:00:00,17.72,83.3,151.0,183.0
+2026-12-21T07:38:01+00:00,Arunachal Pradesh,Naharlagun,"Naharlagun, Naharlagun - APSPCB",21-12-2026 12:00:00,27.103358,93.679645,74.0,84.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",21-12-2026 12:00:00,13.67,79.35,76.0,96.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB ",21-12-2026 12:00:00,14.438164,79.966814,64.0,67.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",21-12-2026 12:00:00,15.499868,80.046599,58.0,66.0
+2026-12-21T07:38:01+00:00,Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",21-12-2026 12:00:00,26.1875,91.744194,103.0,134.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",21-12-2026 12:00:00,16.186555,81.13219,93.0,62.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",21-12-2026 12:00:00,16.316553,80.413302,80.0,80.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",21-12-2026 12:00:00,16.9872867,81.7363176,108.0,115.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",21-12-2026 12:00:00,17.744546,83.300458,,134.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",21-12-2026 12:00:00,13.615387,79.40923,56.0,32.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",21-12-2026 12:00:00,18.292191,83.897173,84.0,78.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",21-12-2026 12:00:00,17.696098,83.27331,98.0,162.0
+2026-12-21T07:38:01+00:00,Assam,Guwahati,"Railway Colony, Guwahati - PCBA",21-12-2026 12:00:00,26.181742,91.78063,99.0,177.0
+2026-12-21T07:38:01+00:00,Andhra Pradesh,Visakhapatnam,"Pandurangapuram, Visakhapatnam-APPCB",21-12-2026 12:00:00,17.717901,83.317924,106.0,101.0
+2026-12-21T07:38:01+00:00,Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",21-12-2026 12:00:00,26.071318,91.87488,114.0,182.0
+2026-12-21T07:38:01+00:00,Assam,Guwahati,"IITG, Guwahati - PCBA",21-12-2026 12:00:00,26.2028636,91.70046436,71.0,16.0
