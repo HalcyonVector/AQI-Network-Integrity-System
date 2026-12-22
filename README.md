@@ -10,9 +10,7 @@ Built with Python, pandas, SciPy and xarray on public data (CPCB via data.gov.in
 
 ![Dashboard header: landmarks from Mumbai, Delhi, Bengaluru, Hyderabad, Chennai and Kolkata, each hazed by its city's latest PM2.5, beside the national median, a daily strip for India and Delhi, and the India live map](docs/screenshots/india-live.png)
 
-![Stubble replication: per-season partial correlation between smoke exposure and Delhi PM2.5 for 2015 to 2025, with the wind-blind baseline](docs/screenshots/replication.png)
-
-<sub>The first screenshot is from 13 December 2026, the second from late November 2026.</sub>
+![Stubble replication: per-season partial correlation between smoke exposure and Delhi PM2.5 for 2015 to 2025 and the 2026 pre-registered test, each beside the wind-blind baseline](docs/screenshots/replication.png)
 
 ---
 
