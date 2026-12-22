@@ -250,7 +250,11 @@ def replication_html(rows: pd.DataFrame | None, summary: dict | None, live: dict
     cps = "below 0.0001" if cp < 1e-4 else f"{cp:.4f}"
     legend = ('<div class="legend"><span><i class="dotc" style="background:#6fbfb2"></i>smoke exposure, p below 0.05</span>'
               '<span><i class="dotc" style="background:#98a3c2"></i>smoke exposure, not significant</span>'
-              '<span><i class="dotc" style="background:none;border:1.6px solid #dfb277"></i>wind-blind count of fires within 400 km</span></div>')
+              '<span><i class="dotc" style="background:none;border:1.6px solid #dfb277"></i>wind-blind count of fires within 400 km</span>'
+              + ('<span><i class="dotc" style="border-radius:1px;background:'
+                 + ("#6fbfb2" if live["p_one_sided"] < 0.05 and live["rho"] > 0 else "#98a3c2")
+                 + '"></i>2026, its own test run once on live data (colour as above; not in the combined result)</span>' if live else "")
+              + "</div>")
     return (f'<div class="scroll">{"".join(parts)}</div>{legend}'
             f'<div class="note"><b>Under the rule fixed in advance, the replication {verdict}.</b> {summary["seasons_positive"]} of {summary["testable_seasons"]} seasons have a positive '
             f'partial correlation (median {summary["median_rho"]:+.2f}) and {summary["seasons_p_below_0.05"]} are significant on their own; the seasons combined give p {cps}. '

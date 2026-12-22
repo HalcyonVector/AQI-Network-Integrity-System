@@ -211,3 +211,15 @@ def test_station_health_masks_cover_the_flatline_hours():
     a = health.set_index("station").loc["a"]
     assert a["flatline_hours"] >= 20 and masks["a"].iloc[100:120].all() and masks["a"].sum() >= a["flatline_hours"]
     assert masks.shape == pm.shape
+
+
+def test_replication_legend_explains_the_2026_square_only_when_it_is_drawn():
+    import dashboard_historical as dh
+    rows = pd.DataFrame({"year": [2024, 2025], "testable": [True, True], "rho": [0.3, 0.1], "p_one_sided": [0.01, 0.3],
+                         "baseline400_rho": [0.4, 0.2], "dry_days_with_pm": [40, 45], "median_delhi_stations": [30, 31]})
+    summary = {"holds": True, "combined_p": 0.01, "seasons_positive": 2, "testable_seasons": 2, "median_rho": 0.2, "seasons_p_below_0.05": 1}
+    live = {"rho": 0.41, "p_one_sided": 0.0046, "baseline400_rho": 0.51, "n": 40}
+    with_live, without = dh.replication_html(rows, summary, live), dh.replication_html(rows, summary)
+    assert "<rect" in with_live and "2026, its own test run once" in with_live and "border-radius:1px;background:#6fbfb2" in with_live
+    assert "<rect" not in without and "2026, its own test" not in without
+
