@@ -6,11 +6,11 @@ station,n_days,rho,network_median_rho,z,p_low,q_value,flag,reason
 "Sanjay Nagar, Ghaziabad - UPPCB",53,0.318,0.663,-3.131,0.001,0.009,True,PM2.5 decoupled from satellite vs peers
 "Sector 11, Faridabad - HSPCB",45,0.274,0.663,-3.163,0.001,0.009,True,PM2.5 decoupled from satellite vs peers
 "IGNOU_Maidan Garhi, Delhi - DPCC",52,0.329,0.663,-3.018,0.001,0.011,True,PM2.5 decoupled from satellite vs peers
-"Indirapuram, Ghaziabad - UPPCB",45,0.378,0.663,-2.45,0.007,0.054,True,PM2.5 decoupled from satellite vs peers
+"Indirapuram, Ghaziabad - UPPCB",47,0.33,0.663,-2.854,0.002,0.016,True,PM2.5 decoupled from satellite vs peers
 "Wave City, Ghaziabad - UPPCB",52,0.453,0.663,-2.054,0.02,0.135,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
 "Sector 30, Faridabad - HSPCB",49,0.454,0.663,-1.978,0.024,0.146,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
-"Cantonment Area, Delhi - DPCC",37,0.434,0.663,-1.841,0.033,0.167,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
-"New Industrial Town, Faridabad - HSPCB",41,0.448,0.663,-1.844,0.033,0.167,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
+"Cantonment Area, Delhi - DPCC",37,0.434,0.663,-1.841,0.033,0.17,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
+"New Industrial Town, Faridabad - HSPCB",45,0.461,0.663,-1.833,0.033,0.17,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
 "IHBAS, Dilshad Garden, Delhi - CPCB",51,0.485,0.663,-1.765,0.039,0.182,False,"watch: looks decoupled, not significant after multiple-comparison correction (needs more days)"
 "Nangloi,Delhi-DPCC",13,0.341,0.663,-1.325,0.093,0.397,False,tracks satellite like the network
 "Sector-51, Gurugram - HSPCB",53,0.54,0.663,-1.296,0.098,0.397,False,tracks satellite like the network
