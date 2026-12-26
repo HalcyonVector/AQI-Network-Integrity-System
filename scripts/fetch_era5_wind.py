@@ -28,6 +28,8 @@ import logging
 import os
 import sys
 import tempfile
+import threading
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -69,6 +71,12 @@ HOURS = [f"{h:02d}:00" for h in range(0, 24, 3)]  # 3-hourly, 00/03/06/09/12/15/
 WINDOW_NEWEST_DAYS_BACK = 5
 WINDOW_SPAN_DAYS = 8
 
+# The CDS client waits in the queue for as long as it takes (500 retries, 2 minutes apart), and Task
+# Scheduler's own limit does not reach this process. On 25-26 Dec 2026 three runs were left waiting at
+# once, about 0.6 GB each, and the steps after this one never ran. Four hours ends a 12:00 run well before
+# the 19:00 one. Nothing is lost: CDS keeps working on a request, and the next run asks for the same one.
+TIME_LIMIT_HOURS = 4.0
+
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_DATA_DIR = PROJECT_ROOT / "data" / "raw"
 LOG_DIR = PROJECT_ROOT / "logs"
@@ -83,6 +91,26 @@ def setup_logging() -> logging.Logger:
         handlers=[logging.FileHandler(log_path, encoding="utf-8"), logging.StreamHandler(sys.stdout)],
     )
     return logging.getLogger("fetch_era5_wind")
+
+
+def stop_after(hours: float, logger: logging.Logger, stop=os._exit, check_every_s: float = 30.0) -> threading.Thread:
+    """End this process once `hours` have passed, even while the CDS client is blocked waiting.
+
+    Uses the wall clock, so time the laptop spends asleep counts too. os._exit because nothing gentler
+    interrupts a blocked request; each date's file is already on disk by the time the next one is requested.
+    """
+    deadline = time.time() + hours * 3600
+
+    def watch():
+        while time.time() < deadline:
+            time.sleep(check_every_s)
+        logger.error("Stopping: still waiting for CDS after %g hours. The next run picks up the missing dates.", hours)
+        logging.shutdown()
+        stop(1)
+
+    thread = threading.Thread(target=watch, daemon=True, name="time-limit")
+    thread.start()
+    return thread
 
 
 def build_client():
@@ -312,10 +340,12 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--date", help="YYYY-MM-DD; default: re-process the trailing window of recent dates")
     parser.add_argument("--force", action="store_true", help="re-request dates whose wind file is already complete")
+    parser.add_argument("--max-hours", type=float, default=TIME_LIMIT_HOURS, help="give up waiting for CDS after this long")
     args = parser.parse_args()
 
     load_dotenv(PROJECT_ROOT / ".env")
     logger = setup_logging()
+    stop_after(args.max_hours, logger)
 
     if args.date:
         dates = [datetime.strptime(args.date, "%Y-%m-%d")]

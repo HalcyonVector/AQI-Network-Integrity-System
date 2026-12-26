@@ -1,5 +1,7 @@
 import logging
+import subprocess
 import sys
+import time
 from pathlib import Path
 
 import numpy as np
@@ -197,3 +199,25 @@ def test_merge_levels_refuses_to_write_holes_into_the_transport_wind(logger):
     pressure = fetch_era5_wind.dataset_to_dataframe(_pressure_ds(drop_point=True), logger)  # grids disagree
     with pytest.raises(ValueError, match="925 hPa wind"):
         fetch_era5_wind.merge_levels(single, pressure, logger)
+
+
+def test_a_run_stuck_waiting_for_cds_ends_itself(tmp_path):
+    # The real main(), with a CDS client that never answers, as on 25-26 Dec 2026.
+    code = f"""
+import sys, time
+from pathlib import Path
+sys.path.insert(0, {str(Path(fetch_era5_wind.__file__).parent)!r})
+import fetch_era5_wind as f
+f.LOG_DIR = f.RAW_DATA_DIR = Path({str(tmp_path)!r})
+f.stop_after.__defaults__ = (f.os._exit, 0.1)
+class Stuck:
+    def retrieve(self, *a): time.sleep(600)
+f.build_client = Stuck
+sys.argv = ["fetch", "--date", "2026-12-20", "--max-hours", "0.0003"]
+f.main()
+"""
+    began = time.time()
+    done = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, timeout=60)
+    assert done.returncode == 1
+    assert time.time() - began < 50
+    assert "still waiting for CDS" in next(tmp_path.glob("*.log")).read_text(encoding="utf-8")

@@ -138,7 +138,7 @@ python scripts/analyze_stubble_transport.py
 python scripts/build_dashboard.py
 ```
 
-Open `dashboard/index.html` in a browser. The ERA5 fetch (`scripts/fetch_era5_wind.py`) queues on Copernicus for hours, so the scheduled run puts it last.
+Open `dashboard/index.html` in a browser. The ERA5 fetch (`scripts/fetch_era5_wind.py`) queues on Copernicus for hours, so the scheduled run puts it last and it gives up after 4 hours; the next run picks up the missing dates.
 
 ### The 2015 to 2025 backfill
 
