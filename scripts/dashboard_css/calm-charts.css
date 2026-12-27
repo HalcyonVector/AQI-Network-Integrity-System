@@ -1,0 +1,150 @@
+.chart .bar {
+  fill: rgba(111, 191, 178, 0.42);
+}
+.chart .rain {
+  fill: rgba(127, 178, 214, 0.55);
+}
+.chart .area {
+  fill: rgba(223, 178, 119, 0.08);
+}
+.chart .std {
+  stroke: var(--coral);
+  stroke-width: 1.2;
+  stroke-dasharray: 5 6;
+}
+.chart .std-label {
+  fill: var(--coral);
+}
+.scard {
+  border-left: 3px solid var(--amber);
+  background: rgba(223, 178, 119, 0.045);
+}
+.scard.flag {
+  border-left-color: var(--coral);
+  background: rgba(217, 137, 124, 0.055);
+}
+.g-track {
+  height: 6px;
+  background: linear-gradient(90deg, var(--coral), var(--amber) 45%, var(--teal));
+  box-shadow: none;
+}
+.g-dot {
+  width: 16px;
+  height: 16px;
+  border: 3px solid var(--ink);
+  background: #f1f6f4;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.3);
+}
+.meter-track {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow: none;
+}
+.meter-fill {
+  background: linear-gradient(90deg, var(--teal), var(--sage));
+}
+.count-n {
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: var(--sage);
+}
+.rank-t {
+  height: 8px;
+  border: 0;
+}
+.rank-b {
+  opacity: 0.9;
+}
+.rank-lim {
+  background: var(--fg);
+  opacity: 0.5;
+}
+.city {
+  border-left-width: 3px;
+}
+.city-v {
+  font-weight: 600;
+}
+.sc {
+  fill: var(--teal);
+  fill-opacity: 0.7;
+  stroke: var(--ink);
+}
+.map-bg {
+  fill: rgba(111, 191, 178, 0.03);
+  stroke: var(--edge);
+}
+.map-lbl {
+  fill: #d6e2e0;
+  stroke: #0a1317;
+  stroke-width: 3px;
+}
+.heat .tick,
+.map .tick {
+  fill: #b3c3c3;
+}
+.heat .hole {
+  fill: rgba(255, 255, 255, 0.04);
+}
+.foot {
+  font: 500 12px/1.6 var(--sans);
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.foot a {
+  color: var(--sage);
+  border-bottom: 1px solid rgba(163, 210, 184, 0.4);
+  font-weight: 600;
+}
+.foot a:hover {
+  border-bottom-color: var(--sage);
+}
+.map .map-lbl {
+  fill: #e8f0ee;
+  paint-order: stroke fill;
+  stroke: #0b1519;
+  stroke-width: 3.5px;
+  stroke-linejoin: round;
+  font-size: 11px;
+  font-weight: 500;
+}
+.cities {
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+}
+.city {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 16px;
+  border-radius: 16px;
+}
+.city-n {
+  font: 600 11px/1.3 var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.city-v {
+  font-size: 38px;
+  line-height: 1.1;
+  margin: 4px 0 2px;
+}
+.city .muted {
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+.count {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.count-i {
+  gap: 20px;
+  align-items: center;
+}
+.count-n {
+  flex: 0 0 auto;
+  min-width: 0;
+  font-size: 30px;
+  line-height: 1.1;
+  white-space: nowrap;
+}

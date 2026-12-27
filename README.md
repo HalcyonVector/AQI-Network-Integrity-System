@@ -190,7 +190,8 @@ AQI NIS/
 │   ├── build_filled_series.py         # Gap-filled hourly PM2.5 with provenance
 │   ├── windfield.py, datewin.py       # Wind interpolation and trailing-window helpers
 │   ├── build_dashboard.py, dashboard_theme.py, dashboard_extras.py, dashboard_historical.py
-│   ├── dashboard.css, dashboard_theme.css   # The page's styles, read by the two scripts above
+│   ├── dashboard_panels.py, dashboard_charts.py, dashboard_footer.py, dashboard_config.py, source_health.py
+│   ├── dashboard_css/, dashboard_theme.css   # The page's styles, read by the scripts above
 │   └── run_and_push.ps1               # The scheduled driver
 │
 ├── historical/                        # The 2015 to 2025 backfill
