@@ -80,9 +80,33 @@ def compare(feed: pd.DataFrame, openaq: pd.DataFrame, shift_hours: int = 0) -> p
                 if station in stat.columns and ts in stat.index:
                     s_, m, h = stat.at[ts, station], mean24.at[ts, station], hour.at[ts, station]
                     if np.isfinite(s_):
-                        rows.append((station, ts, pollutant, kind, float(value), float(sub_index(pollutant, s_)),
-                                     float(m) if np.isfinite(m) else np.nan, float(h) if np.isfinite(h) else np.nan, float(s_)))
-    return pd.DataFrame(rows, columns=["station", "hour", "pollutant", "stat_kind", "feed", "h1_subindex", "h2_mean24", "h2_hour", "stat_conc"])
+                        rows.append(
+                            (
+                                station,
+                                ts,
+                                pollutant,
+                                kind,
+                                float(value),
+                                float(sub_index(pollutant, s_)),
+                                float(m) if np.isfinite(m) else np.nan,
+                                float(h) if np.isfinite(h) else np.nan,
+                                float(s_),
+                            )
+                        )
+    return pd.DataFrame(
+        rows,
+        columns=[
+            "station",
+            "hour",
+            "pollutant",
+            "stat_kind",
+            "feed",
+            "h1_subindex",
+            "h2_mean24",
+            "h2_hour",
+            "stat_conc",
+        ],
+    )
 
 
 def summarize(cmp: pd.DataFrame) -> pd.DataFrame:
@@ -94,15 +118,23 @@ def summarize(cmp: pd.DataFrame) -> pd.DataFrame:
         e1 = (g["feed"] - g["h1_subindex"]).abs()
         g2 = g.dropna(subset=["h2_mean24"])
         e2 = (g2["feed"] - g2["h2_mean24"]).abs()
-        out.append({
-            "pollutant": pollutant, "statistic": kind, "n": len(g),
-            "h1_spearman": round(float(stats.spearmanr(g["feed"], g["h1_subindex"]).statistic), 3),
-            "h1_mae_points": round(float(e1.mean()), 2), "h1_within_5": round(float((e1 <= 5).mean()), 3),
-            "h2_spearman": round(float(stats.spearmanr(g2["feed"], g2["h2_mean24"]).statistic), 3) if len(g2) > 10 else np.nan,
-            "h2_mae_units": round(float(e2.mean()), 2) if len(g2) else np.nan,
-            "feed_median": round(float(g["feed"].median()), 1), "h1_median": round(float(g["h1_subindex"].median()), 1),
-            "conc_mean24_median": round(float(g2["h2_mean24"].median()), 2) if len(g2) else np.nan,
-        })
+        out.append(
+            {
+                "pollutant": pollutant,
+                "statistic": kind,
+                "n": len(g),
+                "h1_spearman": round(float(stats.spearmanr(g["feed"], g["h1_subindex"]).statistic), 3),
+                "h1_mae_points": round(float(e1.mean()), 2),
+                "h1_within_5": round(float((e1 <= 5).mean()), 3),
+                "h2_spearman": round(float(stats.spearmanr(g2["feed"], g2["h2_mean24"]).statistic), 3)
+                if len(g2) > 10
+                else np.nan,
+                "h2_mae_units": round(float(e2.mean()), 2) if len(g2) else np.nan,
+                "feed_median": round(float(g["feed"].median()), 1),
+                "h1_median": round(float(g["h1_subindex"].median()), 1),
+                "conc_mean24_median": round(float(g2["h2_mean24"].median()), 2) if len(g2) else np.nan,
+            }
+        )
     return pd.DataFrame(out)
 
 
@@ -117,10 +149,17 @@ def inversion_error(cmp: pd.DataFrame) -> pd.DataFrame:
         inv = concentration_from_subindex(pollutant, g["feed"].to_numpy())
         err = np.abs(inv - g["stat_conc"].to_numpy())
         rel = err / np.maximum(g["stat_conc"].to_numpy(), 1e-9)
-        rows.append({"pollutant": pollutant, "n": len(g), "mae_conc": round(float(err.mean()), 3),
-                     "median_abs_err": round(float(np.median(err)), 3), "median_rel_err_pct": round(float(np.median(rel) * 100), 1),
-                     "p90_rel_err_pct": round(float(np.quantile(rel, 0.9) * 100), 1),
-                     "typical_conc": round(float(g["stat_conc"].median()), 2)})
+        rows.append(
+            {
+                "pollutant": pollutant,
+                "n": len(g),
+                "mae_conc": round(float(err.mean()), 3),
+                "median_abs_err": round(float(np.median(err)), 3),
+                "median_rel_err_pct": round(float(np.median(rel) * 100), 1),
+                "p90_rel_err_pct": round(float(np.quantile(rel, 0.9) * 100), 1),
+                "typical_conc": round(float(g["stat_conc"].median()), 2),
+            }
+        )
     return pd.DataFrame(rows)
 
 
@@ -162,7 +201,9 @@ def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     best[3].to_csv(OUT_DIR / "feed_unit_validation.csv", index=False)
     inv.to_csv(OUT_DIR / "feed_inversion_error.csv", index=False)
-    print(f"\nBest alignment: shift {best[1]:+d} h (mean H1 error {best[0]:.1f} index points). Written to feed_unit_validation.csv")
+    print(
+        f"\nBest alignment: shift {best[1]:+d} h (mean H1 error {best[0]:.1f} index points). Written to feed_unit_validation.csv"
+    )
     return 0
 
 

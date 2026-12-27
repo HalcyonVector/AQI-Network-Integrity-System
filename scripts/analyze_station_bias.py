@@ -94,7 +94,11 @@ def daily_residuals(joined: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
         out["resid_z"] = z
         rows.append(out)
         day_stats.append({"date": date, "n_stations": len(g), "spearman_rho": rho, "slope": slope})
-    resid_df = pd.concat(rows, ignore_index=True) if rows else pd.DataFrame(columns=["station", "date", "pm25", "aod", "resid_z"])
+    resid_df = (
+        pd.concat(rows, ignore_index=True)
+        if rows
+        else pd.DataFrame(columns=["station", "date", "pm25", "aod", "resid_z"])
+    )
     return resid_df, pd.DataFrame(day_stats, columns=["date", "n_stations", "spearman_rho", "slope"])
 
 
@@ -129,10 +133,21 @@ def station_scores(resid_df: pd.DataFrame, signal_ok: bool) -> pd.DataFrame:
         else:
             flag, reason = False, "consistent with network"
         out.append(
-            {"station": station, "n_days": n, "median_resid_z": round(med, 2), "frac_same_sign": round(same, 2),
-             "trend_z_per_day": None if np.isnan(trend) else round(trend, 3), "flag": flag, "reason": reason}
+            {
+                "station": station,
+                "n_days": n,
+                "median_resid_z": round(med, 2),
+                "frac_same_sign": round(same, 2),
+                "trend_z_per_day": None if np.isnan(trend) else round(trend, 3),
+                "flag": flag,
+                "reason": reason,
+            }
         )
-    return pd.DataFrame(out, columns=cols).sort_values("median_resid_z", key=np.abs, ascending=False).reset_index(drop=True)
+    return (
+        pd.DataFrame(out, columns=cols)
+        .sort_values("median_resid_z", key=np.abs, ascending=False)
+        .reset_index(drop=True)
+    )
 
 
 def temporal_decoupling(joined: pd.DataFrame, min_days: int = 8, fdr: float = 0.10) -> pd.DataFrame:
@@ -182,11 +197,16 @@ def temporal_decoupling(joined: pd.DataFrame, min_days: int = 8, fdr: float = 0.
     # NB: never use `~` on a Python bool here (~True == -2, which is truthy).
     watch = (~flag) & (df["p_low"] < 0.05) & (df["rho"] < center)
     df["reason"] = np.where(
-        no_signal, "no flag: network itself does not track the satellite",
+        no_signal,
+        "no flag: network itself does not track the satellite",
         np.where(
-            flag, "PM2.5 decoupled from satellite vs peers",
-            np.where(watch, "watch: looks decoupled, not significant after multiple-comparison correction (needs more days)",
-                     "tracks satellite like the network"),
+            flag,
+            "PM2.5 decoupled from satellite vs peers",
+            np.where(
+                watch,
+                "watch: looks decoupled, not significant after multiple-comparison correction (needs more days)",
+                "tracks satellite like the network",
+            ),
         ),
     )
     for c in ("rho", "z", "p_low", "q_value"):
@@ -207,8 +227,10 @@ def main() -> int:
 
     openaq, stuck = drop_flatlined_hours(openaq)
     if len(stuck):
-        print(f"QC: removed {int(stuck['hours_removed'].sum())} stuck-sensor station-hours "
-              f"({stuck['station'].nunique()} stations) before analysis")
+        print(
+            f"QC: removed {int(stuck['hours_removed'].sum())} stuck-sensor station-hours "
+            f"({stuck['station'].nunique()} stations) before analysis"
+        )
     joined = join_satellite(ground_window_daily(openaq), aod)
     resid_df, day_stats = daily_residuals(joined)
     ok, median_rho = signal_gate(day_stats)
@@ -221,17 +243,23 @@ def main() -> int:
     scores.to_csv(OUT_DIR / "station_bias_scores.csv", index=False)
     day_stats.to_csv(OUT_DIR / "daily_satellite_signal.csv", index=False)
 
-    print(f"Paired station-days: {len(joined)} over {joined['date'].nunique()} dates "
-          f"({len(day_stats)} dates with >= {MIN_STATIONS_PER_DAY} stations)")
-    print(f"Median daily Spearman(PM2.5, AOD): {median_rho:.2f}  (gate: >= {MIN_SIGNAL_RHO}) -> "
-          f"{'signal OK' if ok else 'SIGNAL TOO WEAK, no flags raised'}")
+    print(
+        f"Paired station-days: {len(joined)} over {joined['date'].nunique()} dates "
+        f"({len(day_stats)} dates with >= {MIN_STATIONS_PER_DAY} stations)"
+    )
+    print(
+        f"Median daily Spearman(PM2.5, AOD): {median_rho:.2f}  (gate: >= {MIN_SIGNAL_RHO}) -> "
+        f"{'signal OK' if ok else 'SIGNAL TOO WEAK, no flags raised'}"
+    )
     print(f"Cross-sectional detector flagged: {int(scores['flag'].sum())} of {len(scores)}")
     print()
     if temporal.empty:
         print("Temporal detector: no station has enough paired days yet.")
     else:
-        print(f"Temporal detector: network median rho = {temporal['network_median_rho'].iloc[0]:.2f}; "
-              f"flagged {int(temporal['flag'].sum())} of {len(temporal)} (BH-FDR q < 0.10). Lowest 8 by p:")
+        print(
+            f"Temporal detector: network median rho = {temporal['network_median_rho'].iloc[0]:.2f}; "
+            f"flagged {int(temporal['flag'].sum())} of {len(temporal)} (BH-FDR q < 0.10). Lowest 8 by p:"
+        )
         print(temporal.head(8).to_string(index=False))
     return 0
 

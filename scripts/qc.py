@@ -61,7 +61,7 @@ def flatline_mask(values: np.ndarray, min_hours: int = FLATLINE_MIN_HOURS) -> np
     """Boolean array, True for every hour inside a flatline run (including its first hour)."""
     mask = np.zeros(len(values), dtype=bool)
     for start, n in flatline_runs(values, min_hours):
-        mask[start:start + n] = True
+        mask[start : start + n] = True
     return mask
 
 
@@ -85,7 +85,10 @@ def drop_flatlined_hours(
     for parameter in parameters:
         if not (openaq_long["parameter"] == parameter).any():
             continue
-        flagged = mask_flatlines(pm_matrix(openaq_long, parameter), min_hours).isna() & pm_matrix(openaq_long, parameter).notna()
+        flagged = (
+            mask_flatlines(pm_matrix(openaq_long, parameter), min_hours).isna()
+            & pm_matrix(openaq_long, parameter).notna()
+        )
         for station in flagged.columns[flagged.any()]:
             hours = flagged.index[flagged[station].to_numpy()]
             report.append({"station": station, "parameter": parameter, "hours_removed": len(hours)})

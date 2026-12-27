@@ -8,6 +8,7 @@ ERA5T winds, Delhi PM2.5 from the live OpenAQ pull with the stuck-sensor check, 
 
 Writes data/processed/historical/stubble_2026_daily.csv and stubble_2026_result.json.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -61,7 +62,9 @@ def season_inputs() -> tuple[pd.DataFrame, dict]:
     daily = daily.merge(st.delhi_daily_met(wind_raw), on="date", how="left")
     daily = daily.merge(precip, on="date", how="left")
     e = st.daily_exposure(st.advect_fires(fires, wind, speed_factor=1.0))
-    daily = daily.merge(e.rename(columns={"hit_fires": "hit_fires_925", "hit_frp": "hit_frp_925"}), on="date", how="left")
+    daily = daily.merge(
+        e.rename(columns={"hit_fires": "hit_fires_925", "hit_frp": "hit_frp_925"}), on="date", how="left"
+    )
     for c in ("hit_fires_925", "hit_frp_925"):
         daily[c] = daily[c].fillna(0.0)
     daily["fires_near400_f"] = daily["fires_near400"].astype(float)
@@ -79,8 +82,15 @@ def main() -> int:
     daily, info = season_inputs()
     dry = daily[daily["washout"] == False]  # noqa: E712  (no rain record is not rain-free)
     n_dry = len(dry.dropna(subset=["pm25_delhi", *st.MET_CONTROLS]))
-    info.update({"window_first": FIRST, "window_last": LAST, "days_in_window": len(daily),
-                 "days_with_pm": int(daily["pm25_delhi"].notna().sum()), "dry_days_with_pm": n_dry})
+    info.update(
+        {
+            "window_first": FIRST,
+            "window_last": LAST,
+            "days_in_window": len(daily),
+            "days_with_pm": int(daily["pm25_delhi"].notna().sum()),
+            "dry_days_with_pm": n_dry,
+        }
+    )
     print(json.dumps(info, indent=2))
     if args.structure_only:
         print("structure only: no association computed, nothing written")
@@ -91,10 +101,23 @@ def main() -> int:
     if n_dry < rep.MIN_DRY_DAYS:
         print("Fewer than the minimum rain-free days; not testable.")
         return 1
-    main_stat, base, allday = rep.partial_stat(dry, "hit_frp_925"), rep.partial_stat(dry, "fires_near400_f"), rep.partial_stat(daily, "hit_frp_925")
-    result = {**info, "n": main_stat["n"], "rho": main_stat["rho"], "p_two_sided": main_stat["p_two_sided"],
-              "p_one_sided": rep.one_sided_p(main_stat["p_two_sided"], main_stat["rho"]), "circ_p": main_stat["circ_p"],
-              "baseline400_rho": base["rho"], "baseline400_p": base["p_two_sided"], "all_days_n": allday["n"], "all_days_rho": allday["rho"]}
+    main_stat, base, allday = (
+        rep.partial_stat(dry, "hit_frp_925"),
+        rep.partial_stat(dry, "fires_near400_f"),
+        rep.partial_stat(daily, "hit_frp_925"),
+    )
+    result = {
+        **info,
+        "n": main_stat["n"],
+        "rho": main_stat["rho"],
+        "p_two_sided": main_stat["p_two_sided"],
+        "p_one_sided": rep.one_sided_p(main_stat["p_two_sided"], main_stat["rho"]),
+        "circ_p": main_stat["circ_p"],
+        "baseline400_rho": base["rho"],
+        "baseline400_p": base["p_two_sided"],
+        "all_days_n": allday["n"],
+        "all_days_rho": allday["rho"],
+    }
     result = {k: (round(float(v), 5) if isinstance(v, (float, np.floating)) else v) for k, v in result.items()}
     OUT.mkdir(parents=True, exist_ok=True)
     daily.to_csv(OUT / "stubble_2026_daily.csv", index=False)

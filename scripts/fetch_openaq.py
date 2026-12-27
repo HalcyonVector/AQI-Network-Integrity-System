@@ -51,8 +51,18 @@ DEFAULT_LOOKBACK_DAYS = 10
 IST = "Asia/Kolkata"
 
 KEEP_PARAMETERS = {
-    "pm25", "pm10", "no2", "so2", "co", "o3", "no", "nox",
-    "relativehumidity", "temperature", "wind_speed", "wind_direction",
+    "pm25",
+    "pm10",
+    "no2",
+    "so2",
+    "co",
+    "o3",
+    "no",
+    "nox",
+    "relativehumidity",
+    "temperature",
+    "wind_speed",
+    "wind_direction",
 }
 CIRCULAR_PARAMETERS = {"wind_direction"}
 
@@ -175,9 +185,14 @@ def build_station_map(api_key: str, logger: logging.Logger) -> pd.DataFrame:
     active = select_active_locations(locs, pd.Timestamp.now(tz="UTC"))
     logger.info("%d of those are active government-network locations", len(active))
 
-    frames = [pd.read_csv(p, usecols=["station", "latitude", "longitude"]) for p in sorted(RAW_DATA_DIR.glob("cpcb_ncr_*.csv"))]
+    frames = [
+        pd.read_csv(p, usecols=["station", "latitude", "longitude"])
+        for p in sorted(RAW_DATA_DIR.glob("cpcb_ncr_*.csv"))
+    ]
     if not frames:
-        raise RuntimeError("No data/raw/cpcb_ncr_*.csv yet -- need our station list (names + coordinates) to match against.")
+        raise RuntimeError(
+            "No data/raw/cpcb_ncr_*.csv yet -- need our station list (names + coordinates) to match against."
+        )
     ours = pd.concat(frames).drop_duplicates("station", keep="last")
 
     mapping = match_stations(ours, active)

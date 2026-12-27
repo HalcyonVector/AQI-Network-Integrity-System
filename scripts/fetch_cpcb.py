@@ -100,7 +100,13 @@ def fetch_all_records(api_key: str, resource_id: str, logger: logging.Logger) ->
                 payload = resp.json()
                 break
             except requests.RequestException as exc:
-                logger.warning("Request failed (attempt %d/%d, offset %d): %s", attempt, MAX_RETRIES, offset, redact_secrets(str(exc)))
+                logger.warning(
+                    "Request failed (attempt %d/%d, offset %d): %s",
+                    attempt,
+                    MAX_RETRIES,
+                    offset,
+                    redact_secrets(str(exc)),
+                )
                 if attempt == MAX_RETRIES:
                     logger.error(
                         "Giving up after %d attempts at offset %d. If this is a connection "
@@ -224,7 +230,17 @@ def filter_and_reshape(records: list[dict], logger: logging.Logger) -> pd.DataFr
 
 
 NATIONAL_POLLUTANTS = ("PM2.5", "PM10")  # keeps the national file small enough to track in git
-NATIONAL_COLUMNS = ["fetched_at_utc", "state", "city", "station", "last_update", "latitude", "longitude", "PM10", "PM2.5"]
+NATIONAL_COLUMNS = [
+    "fetched_at_utc",
+    "state",
+    "city",
+    "station",
+    "last_update",
+    "latitude",
+    "longitude",
+    "PM10",
+    "PM2.5",
+]
 
 
 def national_snapshot(records: list[dict], logger: logging.Logger) -> pd.DataFrame:
@@ -235,7 +251,9 @@ def national_snapshot(records: list[dict], logger: logging.Logger) -> pd.DataFra
     need = {"state", "city", "station", "pollutant_id", "avg_value", "last_update"}
     if need - set(df.columns):
         raise ValueError(f"Unexpected API schema, missing columns: {need - set(df.columns)}")
-    df = df[df["pollutant_id"].isin(NATIONAL_POLLUTANTS) & df["station"].notna() & (df["station"].str.strip() != "")].copy()
+    df = df[
+        df["pollutant_id"].isin(NATIONAL_POLLUTANTS) & df["station"].notna() & (df["station"].str.strip() != "")
+    ].copy()
     if df.empty:
         return pd.DataFrame(columns=NATIONAL_COLUMNS)
     for col in ("avg_value", "latitude", "longitude"):

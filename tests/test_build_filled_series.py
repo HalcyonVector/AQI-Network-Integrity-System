@@ -112,8 +112,14 @@ def test_gap_with_too_few_neighbours_reporting_stays_unfilled():
 
 
 def test_expected_error_pct_comes_from_the_backtest_file(tmp_path):
-    bt = pd.DataFrame({"block_hours": [6, 24, 6], "method": ["neighbours", "neighbours", "persistence"],
-                       "mae_ugm3": [12.0, 10.0, 99.0], "mean_truth_ugm3": [50.0, 50.0, 50.0]})
+    bt = pd.DataFrame(
+        {
+            "block_hours": [6, 24, 6],
+            "method": ["neighbours", "neighbours", "persistence"],
+            "mae_ugm3": [12.0, 10.0, 99.0],
+            "mean_truth_ugm3": [50.0, 50.0, 50.0],
+        }
+    )
     path = tmp_path / "bt.csv"
     bt.to_csv(path, index=False)
     assert bf.expected_error_pct(path) == pytest.approx(22.0)  # mean of 24% and 20%; persistence row ignored

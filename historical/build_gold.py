@@ -12,6 +12,7 @@ path to Delhi, which needs the ERA5 winds, so that join is a later step and noth
 
     python historical/build_gold.py
 """
+
 import re
 import sys
 from pathlib import Path
@@ -30,7 +31,9 @@ def fire_daily(firms_dir: Path = FIRMS) -> pd.DataFrame:
     parts = []
     for f in sorted(firms_dir.glob("firms_*.csv")):
         d = pd.read_csv(f, usecols=["source", "acq_date", "frp"])
-        parts.append(d.groupby(["source", "acq_date"]).agg(detections=("frp", "size"), frp_sum=("frp", "sum")).reset_index())
+        parts.append(
+            d.groupby(["source", "acq_date"]).agg(detections=("frp", "size"), frp_sum=("frp", "sum")).reset_index()
+        )
     out = pd.concat(parts, ignore_index=True).rename(columns={"acq_date": "date"})
     out["frp_sum"] = out["frp_sum"].round(1)
     return out[["date", "source", "detections", "frp_sum"]].sort_values(["source", "date"])
@@ -54,7 +57,11 @@ def completeness(silver_year: pd.DataFrame, state_of: dict[str, str]) -> pd.Data
     d["state"] = d["station_id"].map(state_of)
     n = d.groupby(["state", "month", "station_id"]).size().rename("hours").reset_index()
     n["completeness"] = n["hours"] / n["month"].dt.days_in_month.div(1).mul(24)
-    out = n.groupby(["state", "month"]).agg(stations=("station_id", "nunique"), completeness=("completeness", "mean")).reset_index()
+    out = (
+        n.groupby(["state", "month"])
+        .agg(stations=("station_id", "nunique"), completeness=("completeness", "mean"))
+        .reset_index()
+    )
     out["month"] = out["month"].astype(str)
     out["completeness"] = out["completeness"].round(3)
     return out

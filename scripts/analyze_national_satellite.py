@@ -95,7 +95,13 @@ def load_aod(raw_dir: Path = RAW) -> pd.DataFrame:
     return a[["station", "date", "aod_055"]]
 
 
-def run(ground: pd.DataFrame, aod: pd.DataFrame, groups: pd.Series, min_days: int = MIN_DAYS, min_group: int = MIN_GROUP_STATIONS) -> tuple[pd.DataFrame, pd.DataFrame]:
+def run(
+    ground: pd.DataFrame,
+    aod: pd.DataFrame,
+    groups: pd.Series,
+    min_days: int = MIN_DAYS,
+    min_group: int = MIN_GROUP_STATIONS,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
     """(station table, group table). `groups` maps station (str) to a group id."""
     joined = sb.join_satellite(ground, aod.rename(columns={"aod_055": sb.AOD_COLUMN}))
     joined["group"] = joined["station"].map(groups)
@@ -114,10 +120,29 @@ def run(ground: pd.DataFrame, aod: pd.DataFrame, groups: pd.Series, min_days: in
     no_signal = centre < sb.MIN_SIGNAL_RHO
     st["flag"] = (st["q_global"] < FDR) & (st["rho"] < centre) & ~no_signal
     watch = ~st["flag"] & (st["p_low"] < 0.05) & (st["rho"] < centre) & ~no_signal
-    st["reason"] = np.where(no_signal, "no flag: this region's stations do not track the satellite",
-                            np.where(st["flag"], "PM2.5 decoupled from the satellite vs regional peers",
-                                     np.where(watch, "watch: looks decoupled, not significant across the country", "tracks the satellite like its peers")))
-    g = st.groupby("group").agg(tested=("station", "count"), median_days=("n_days", "median"), median_rho=("network_median_rho", "first"), flagged=("flag", "sum")).reset_index()
+    st["reason"] = np.where(
+        no_signal,
+        "no flag: this region's stations do not track the satellite",
+        np.where(
+            st["flag"],
+            "PM2.5 decoupled from the satellite vs regional peers",
+            np.where(
+                watch,
+                "watch: looks decoupled, not significant across the country",
+                "tracks the satellite like its peers",
+            ),
+        ),
+    )
+    g = (
+        st.groupby("group")
+        .agg(
+            tested=("station", "count"),
+            median_days=("n_days", "median"),
+            median_rho=("network_median_rho", "first"),
+            flagged=("flag", "sum"),
+        )
+        .reset_index()
+    )
     g["gated"] = g["median_rho"] < sb.MIN_SIGNAL_RHO
     return st, g
 
@@ -130,7 +155,11 @@ def main() -> int:
         return 0
     pm25, _ = an.clean(mats["pm25"])
     master = pd.read_csv(MASTER).dropna(subset=["openaq_id", "latitude", "longitude"])
-    master = master.assign(station=master["openaq_id"].astype(int).astype(str)).drop_duplicates("station").set_index("station")
+    master = (
+        master.assign(station=master["openaq_id"].astype(int).astype(str))
+        .drop_duplicates("station")
+        .set_index("station")
+    )
     groups = regional_groups(master[["latitude", "longitude"]])
     st, g = run(ground_daily(pm25), aod, groups)
     OUT.mkdir(parents=True, exist_ok=True)
@@ -145,8 +174,10 @@ def main() -> int:
     st["region"] = st["group"].map(label)
     st.drop(columns="station").to_csv(OUT / "satellite_station.csv", index=False)
     g.sort_values("tested", ascending=False).to_csv(OUT / "satellite_groups.csv", index=False)
-    print(f"{len(st)} stations tested in {len(g)} regions ({int(g['gated'].sum())} gated off for weak signal); "
-          f"{int(st['flag'].sum())} flagged, {int(st['reason'].str.startswith('watch').sum())} on watch")
+    print(
+        f"{len(st)} stations tested in {len(g)} regions ({int(g['gated'].sum())} gated off for weak signal); "
+        f"{int(st['flag'].sum())} flagged, {int(st['reason'].str.startswith('watch').sum())} on watch"
+    )
     return 0
 
 

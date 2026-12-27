@@ -23,7 +23,9 @@ def test_stouffer_matches_hand_calculation_and_is_monotone():
 
 
 def test_decision_rule_needs_both_combined_p_and_positive_median_and_ignores_untestable_seasons():
-    rows = pd.DataFrame({"testable": [True, True, True, False], "rho": [0.3, 0.2, 0.25, -0.9], "p_one_sided": [0.03, 0.04, 0.02, 0.99]})
+    rows = pd.DataFrame(
+        {"testable": [True, True, True, False], "rho": [0.3, 0.2, 0.25, -0.9], "p_one_sided": [0.03, 0.04, 0.02, 0.99]}
+    )
     d = sr.decide(rows)
     assert d["holds"] and d["testable_seasons"] == 3 and d["seasons_positive"] == 3
     neg = rows.assign(rho=[-0.3, -0.2, -0.25, 0.9], p_one_sided=[0.97, 0.96, 0.98, 0.01])

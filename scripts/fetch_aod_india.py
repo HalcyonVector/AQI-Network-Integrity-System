@@ -38,7 +38,11 @@ def load_points() -> pd.DataFrame:
 
 
 def needs(day: datetime, explicit: bool) -> bool:
-    return explicit or not (RAW / f"aod_india_{day:%Y-%m-%d}.parquet").exists() or (datetime.now(timezone.utc).replace(tzinfo=None) - day).days <= 14
+    return (
+        explicit
+        or not (RAW / f"aod_india_{day:%Y-%m-%d}.parquet").exists()
+        or (datetime.now(timezone.utc).replace(tzinfo=None) - day).days <= 14
+    )
 
 
 def main() -> int:

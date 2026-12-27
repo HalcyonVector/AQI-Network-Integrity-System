@@ -127,7 +127,9 @@ def daily_exposure(traj: pd.DataFrame) -> pd.DataFrame:
 # ---------------------------------------------------------------- association statistics
 
 
-def permutation_spearman(x: np.ndarray, y: np.ndarray, n_perm: int = N_PERMUTATIONS, seed: int = 0) -> tuple[float, float]:
+def permutation_spearman(
+    x: np.ndarray, y: np.ndarray, n_perm: int = N_PERMUTATIONS, seed: int = 0
+) -> tuple[float, float]:
     """Spearman rho and a two-sided permutation p-value (shuffle x against y)."""
     rho = stats.spearmanr(x, y).statistic
     if not np.isfinite(rho):
@@ -174,7 +176,9 @@ def _partial_residuals(x, y, z):
     return resid(x), resid(y)
 
 
-def partial_spearman(x: np.ndarray, y: np.ndarray, z: np.ndarray, n_perm: int = N_PERMUTATIONS, seed: int = 0) -> tuple[float, float]:
+def partial_spearman(
+    x: np.ndarray, y: np.ndarray, z: np.ndarray, n_perm: int = N_PERMUTATIONS, seed: int = 0
+) -> tuple[float, float]:
     """Spearman correlation of x and y after removing the (rank-linear) effect of one or more
     covariates z from both, with a permutation p-value on the x residuals.
 
@@ -216,7 +220,9 @@ def load_fires() -> pd.DataFrame:
     if f.empty:
         return f
     f["acq_time"] = f["acq_time"].str.zfill(4)
-    f["fire_time"] = pd.to_datetime(f["acq_date"] + " " + f["acq_time"].str[:2] + ":" + f["acq_time"].str[2:], utc=True).dt.tz_localize(None)
+    f["fire_time"] = pd.to_datetime(
+        f["acq_date"] + " " + f["acq_time"].str[:2] + ":" + f["acq_time"].str[2:], utc=True
+    ).dt.tz_localize(None)
     f = f[f["confidence"].astype(str).str.lower() != "l"]  # VIIRS: drop low-confidence detections
     return f.drop_duplicates(["source", "latitude", "longitude", "acq_date", "acq_time"]).reset_index(drop=True)
 
@@ -252,12 +258,19 @@ def delhi_daily_met(era5: pd.DataFrame, min_steps: int = 7) -> pd.DataFrame:
     if not cols <= set(era5.columns):
         return pd.DataFrame(columns=["date", "blh_delhi_max", "t2m_delhi"])
     cells = era5.drop_duplicates(["latitude", "longitude"])[["latitude", "longitude"]]
-    near = cells[haversine_km(cells["latitude"].to_numpy(), cells["longitude"].to_numpy(), DELHI[0], DELHI[1]) <= RECEPTOR_RADIUS_KM]
+    near = cells[
+        haversine_km(cells["latitude"].to_numpy(), cells["longitude"].to_numpy(), DELHI[0], DELHI[1])
+        <= RECEPTOR_RADIUS_KM
+    ]
     e = era5.merge(near, on=["latitude", "longitude"])
     e["time"] = pd.to_datetime(e["time"])
     by_time = e.groupby("time").agg(blh=("blh_m", "mean"), t2m=("t2m_k", "mean")).reset_index()
     by_time["date"] = (by_time["time"] + IST_OFFSET).dt.strftime("%Y-%m-%d")
-    out = by_time.groupby("date").agg(blh_delhi_max=("blh", "max"), t2m_delhi=("t2m", "mean"), steps=("blh", "size")).reset_index()
+    out = (
+        by_time.groupby("date")
+        .agg(blh_delhi_max=("blh", "max"), t2m_delhi=("t2m", "mean"), steps=("blh", "size"))
+        .reset_index()
+    )
     return out[out["steps"] >= min_steps].drop(columns="steps")
 
 
@@ -275,8 +288,14 @@ def delhi_daily_precip(hourly: pd.DataFrame) -> pd.DataFrame:
     h = hourly.copy()
     h["time"] = pd.to_datetime(h["time"])
     ist = h["time"] + IST_OFFSET
-    h["date"] = (ist - pd.Timedelta(minutes=1)).dt.strftime("%Y-%m-%d")  # an hour ending exactly at 00:00 IST belongs to the day it closes
-    d = h.groupby("date").agg(precip_delhi_mm=("precip_mm_delhi_mean", "sum"), hours=("precip_mm_delhi_mean", "size")).reset_index()
+    h["date"] = (ist - pd.Timedelta(minutes=1)).dt.strftime(
+        "%Y-%m-%d"
+    )  # an hour ending exactly at 00:00 IST belongs to the day it closes
+    d = (
+        h.groupby("date")
+        .agg(precip_delhi_mm=("precip_mm_delhi_mean", "sum"), hours=("precip_mm_delhi_mean", "size"))
+        .reset_index()
+    )
     d = d[d["hours"] >= 24].drop(columns="hours").sort_values("date").reset_index(drop=True)
     wet = d["precip_delhi_mm"] >= RAIN_DAY_MM
     # only dates actually present; a gap in the record must not silently extend a washout window
@@ -290,11 +309,17 @@ def delhi_daily_precip(hourly: pd.DataFrame) -> pd.DataFrame:
 
 
 def baseline_fire_counts(fires: pd.DataFrame) -> pd.DataFrame:
-    near = haversine_km(fires["latitude"].to_numpy(), fires["longitude"].to_numpy(), DELHI[0], DELHI[1]) <= NEAR_RADIUS_KM
+    near = (
+        haversine_km(fires["latitude"].to_numpy(), fires["longitude"].to_numpy(), DELHI[0], DELHI[1]) <= NEAR_RADIUS_KM
+    )
     f = fires.copy()
     f["date"] = ist_date(f["fire_time"])
     f["near"] = near
-    return f.groupby("date").agg(fires_region=("frp", "size"), fires_near400=("near", "sum"), frp_region=("frp", "sum")).reset_index()
+    return (
+        f.groupby("date")
+        .agg(fires_region=("frp", "size"), fires_near400=("near", "sum"), frp_region=("frp", "sum"))
+        .reset_index()
+    )
 
 
 def valid_exposure_days(wind: WindField, max_hours: int = MAX_TRAVEL_HOURS) -> tuple[str, str]:
@@ -324,9 +349,21 @@ def dry_days_association(daily: pd.DataFrame, exposure_col: str) -> dict | None:
     d = daily.dropna(subset=[exposure_col, "pm25_delhi", "washout"])
     dry = d[~d["washout"].astype(bool)]
     if len(dry) < MIN_DAYS_FOR_ASSOCIATION:
-        return {"n_dry_days": len(dry), "n_wet_days": int(len(d) - len(dry)), "spearman": None, "perm_p": None, "note": "too few dry days"}
+        return {
+            "n_dry_days": len(dry),
+            "n_wet_days": int(len(d) - len(dry)),
+            "spearman": None,
+            "perm_p": None,
+            "note": "too few dry days",
+        }
     rho, p = permutation_spearman(dry[exposure_col].to_numpy(), dry["pm25_delhi"].to_numpy())
-    return {"n_dry_days": len(dry), "n_wet_days": int(len(d) - len(dry)), "spearman": round(rho, 3), "perm_p": round(p, 4), "note": ""}
+    return {
+        "n_dry_days": len(dry),
+        "n_wet_days": int(len(d) - len(dry)),
+        "spearman": round(rho, 3),
+        "perm_p": round(p, 4),
+        "note": "",
+    }
 
 
 def association_table(daily: pd.DataFrame, exposure_cols: list[str]) -> pd.DataFrame:
@@ -342,7 +379,9 @@ def association_table(daily: pd.DataFrame, exposure_cols: list[str]) -> pd.DataF
             prho = pp = np.nan
             dd = d.dropna(subset=["wind_delhi"]) if "wind_delhi" in d else d.iloc[0:0]
             if len(dd) >= MIN_DAYS_FOR_ASSOCIATION:
-                prho, pp = partial_spearman(dd["x"].to_numpy(), dd["pm25_delhi"].to_numpy(), dd["wind_delhi"].to_numpy())
+                prho, pp = partial_spearman(
+                    dd["x"].to_numpy(), dd["pm25_delhi"].to_numpy(), dd["wind_delhi"].to_numpy()
+                )
             # The control the first pass lacked: boundary-layer height + temperature (season onset).
             mrho = mp = mcp = np.nan
             if all(c in d.columns for c in MET_CONTROLS):
@@ -357,11 +396,23 @@ def association_table(daily: pd.DataFrame, exposure_cols: list[str]) -> pd.DataF
             ex = d[d["x"] > 0]
             erho = stats.spearmanr(ex["x"], ex["pm25_delhi"]).statistic if len(ex) >= 6 else np.nan
             rnd = lambda v, k: None if v is None or np.isnan(v) else round(float(v), k)  # noqa: E731
-            rows.append({"exposure": col, "lag_days": lag, "n_days": len(d), "spearman": round(rho, 3), "perm_p": round(p, 4),
-                         "circ_shift_p": round(cp, 3), "n_exposed_days": len(ex),
-                         "spearman_exposed_days_only": rnd(erho, 3),
-                         "partial_ctrl_blh_temp": rnd(mrho, 3), "partial_blh_perm_p": rnd(mp, 4), "partial_blh_circ_p": rnd(mcp, 3),
-                         "partial_ctrl_station_wind": rnd(prho, 3), "partial_wind_perm_p": rnd(pp, 4)})
+            rows.append(
+                {
+                    "exposure": col,
+                    "lag_days": lag,
+                    "n_days": len(d),
+                    "spearman": round(rho, 3),
+                    "perm_p": round(p, 4),
+                    "circ_shift_p": round(cp, 3),
+                    "n_exposed_days": len(ex),
+                    "spearman_exposed_days_only": rnd(erho, 3),
+                    "partial_ctrl_blh_temp": rnd(mrho, 3),
+                    "partial_blh_perm_p": rnd(mp, 4),
+                    "partial_blh_circ_p": rnd(mcp, 3),
+                    "partial_ctrl_station_wind": rnd(prho, 3),
+                    "partial_wind_perm_p": rnd(pp, 4),
+                }
+            )
     return pd.DataFrame(rows)
 
 
@@ -372,8 +423,10 @@ def main() -> int:
         return 1
     openaq, stuck = drop_flatlined_hours(openaq)
     if len(stuck):
-        print(f"QC: removed {int(stuck['hours_removed'].sum())} stuck-sensor station-hours "
-              f"({stuck['station'].nunique()} stations) before analysis")
+        print(
+            f"QC: removed {int(stuck['hours_removed'].sum())} stuck-sensor station-hours "
+            f"({stuck['station'].nunique()} stations) before analysis"
+        )
     wind10 = build_wind_field(wind_raw)
     has925 = {"u925_ms", "v925_ms"} <= set(wind_raw.columns) and wind_raw["u925_ms"].notna().any()
     wind925 = build_wind_field(wind_raw.dropna(subset=["u925_ms", "v925_ms"]), "u925_ms", "v925_ms") if has925 else None
@@ -383,8 +436,10 @@ def main() -> int:
         station_city.update(dict(zip(d["station"], d["city"])))
 
     wind_end = pd.Timestamp(wind10.times[-1])
-    print(f"Fires: {len(fires)} detections {fires['acq_date'].min()}..{fires['acq_date'].max()} | "
-          f"wind {pd.Timestamp(wind10.times[0]):%Y-%m-%d %H:%M}..{wind_end:%Y-%m-%d %H:%M} UTC | 925 hPa winds: {'yes' if has925 else 'NO (old files)'}")
+    print(
+        f"Fires: {len(fires)} detections {fires['acq_date'].min()}..{fires['acq_date'].max()} | "
+        f"wind {pd.Timestamp(wind10.times[0]):%Y-%m-%d %H:%M}..{wind_end:%Y-%m-%d %H:%M} UTC | 925 hPa winds: {'yes' if has925 else 'NO (old files)'}"
+    )
 
     daily = baseline_fire_counts(fires).merge(delhi_daily_pm_and_wind(openaq, station_city), on="date", how="outer")
     daily = daily.merge(delhi_daily_met(wind_raw), on="date", how="left")
@@ -407,13 +462,17 @@ def main() -> int:
             daily[c] = daily[c].fillna(0.0)
         exposure_cols.append(f"hit_frp_{label}")
         h = traj[traj["hit"] & ~traj["local"]]
-        traj_summary.append((label, int(traj["local"].sum()), len(h), float(h["travel_h"].median()) if len(h) else np.nan))
+        traj_summary.append(
+            (label, int(traj["local"].sum()), len(h), float(h["travel_h"].median()) if len(h) else np.nan)
+        )
     daily = daily.sort_values("date").reset_index(drop=True)
 
     first_day, last_day = valid_exposure_days(wind10)
     analysis = daily[(daily["date"] >= first_day) & (daily["date"] <= last_day)].copy()
     analysis["fires_near400_f"] = analysis["fires_near400"].astype(float)
-    daily["in_analysis_window"] = (daily["date"] >= first_day) & (daily["date"] <= last_day)  # for the dashboard counter
+    daily["in_analysis_window"] = (daily["date"] >= first_day) & (
+        daily["date"] <= last_day
+    )  # for the dashboard counter
     assoc = association_table(analysis, ["fires_near400_f"] + exposure_cols)
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -423,18 +482,29 @@ def main() -> int:
     print("\nTrajectory summary (run, fires already inside the receptor, transport hits, median travel h):")
     for label, n_local, n_hit, med in traj_summary:
         print(f"  {label:>5}: {n_local} local | {n_hit} transport hits | median {med:.0f} h")
-    print(f"\nAnalysis window {first_day}..{last_day} (wind record bounds it: parcels travel up to {MAX_TRAVEL_HOURS} h). "
-          f"Days with Delhi PM2.5: {int(analysis['pm25_delhi'].notna().sum())}")
+    print(
+        f"\nAnalysis window {first_day}..{last_day} (wind record bounds it: parcels travel up to {MAX_TRAVEL_HOURS} h). "
+        f"Days with Delhi PM2.5: {int(analysis['pm25_delhi'].notna().sum())}"
+    )
     primary = "hit_frp_925" if has925 else "hit_frp_k1.0"
     show = ["date", "fires_near400", primary, "pm25_delhi", "blh_delhi_max", "t2m_delhi"]
-    print(analysis[[c for c in show if c in analysis.columns]].dropna(subset=["pm25_delhi"]).round(1).to_string(index=False))
-    print(f"\nAssociation with Delhi daily PM2.5. PRIMARY = {primary}, lag 0, controlling boundary-layer height + temperature:")
+    print(
+        analysis[[c for c in show if c in analysis.columns]]
+        .dropna(subset=["pm25_delhi"])
+        .round(1)
+        .to_string(index=False)
+    )
+    print(
+        f"\nAssociation with Delhi daily PM2.5. PRIMARY = {primary}, lag 0, controlling boundary-layer height + temperature:"
+    )
     print(assoc.to_string(index=False))
     if "precip_delhi_mm" in analysis.columns and analysis["precip_delhi_mm"].notna().any():
         wet = analysis[analysis["washout"].astype(bool)]
-        print(f"\nRain check: {len(wet)} of {int(analysis['precip_delhi_mm'].notna().sum())} analysed days fall in a rain-washout window "
-              f"(>= {RAIN_DAY_MM:.0f} mm area-mean rain that day or in the previous {WASHOUT_DAYS} days): "
-              f"{', '.join(wet['date']) or 'none'}")
+        print(
+            f"\nRain check: {len(wet)} of {int(analysis['precip_delhi_mm'].notna().sum())} analysed days fall in a rain-washout window "
+            f"(>= {RAIN_DAY_MM:.0f} mm area-mean rain that day or in the previous {WASHOUT_DAYS} days): "
+            f"{', '.join(wet['date']) or 'none'}"
+        )
         dry = dry_days_association(analysis, primary)
         print(f"Primary association on rain-free days only: {dry}")
     return 0

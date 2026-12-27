@@ -9,6 +9,7 @@ feed (NCR) is then matched to those stations by coordinates, then by name. Outpu
     python historical/build_station_table.py
     python historical/build_station_table.py --refresh-openaq    # re-download the OpenAQ locations
 """
+
 import argparse
 import glob
 import logging
@@ -50,10 +51,18 @@ def hist_stations(bronze: Path = BRONZE) -> pd.DataFrame:
     allp = pd.concat(parts, ignore_index=True)
     withpm = allp[allp["n"] > 0]
     last = allp.sort_values("year").drop_duplicates("Station ID", keep="last")
-    out = pd.DataFrame({"source_id": last["Station ID"], "name": last["Station Name"], "city": last["City"], "state": last["State"]})
+    out = pd.DataFrame(
+        {"source_id": last["Station ID"], "name": last["Station Name"], "city": last["City"], "state": last["State"]}
+    )
     g = withpm.groupby("Station ID")
-    stats = pd.DataFrame({"first_year": g["year"].min(), "last_year": g["year"].max(), "years_with_pm25": g["year"].nunique(),
-                          "pm25_records": g["n"].sum().astype(int)})
+    stats = pd.DataFrame(
+        {
+            "first_year": g["year"].min(),
+            "last_year": g["year"].max(),
+            "years_with_pm25": g["year"].nunique(),
+            "pm25_records": g["n"].sum().astype(int),
+        }
+    )
     out = out.merge(stats, left_on="source_id", right_index=True, how="left")
     out[["first_year", "last_year"]] = out[["first_year", "last_year"]].astype("Int64")
     out["years_with_pm25"] = out["years_with_pm25"].fillna(0).astype(int)
@@ -66,14 +75,25 @@ def hist_stations(bronze: Path = BRONZE) -> pd.DataFrame:
 def fetch_india_locations(api_key: str) -> pd.DataFrame:
     rows, page = [], 1
     while True:
-        resp = requests.get(f"{live_oq.API_BASE}/locations", params={"bbox": INDIA_BBOX, "limit": 1000, "page": page},
-                            headers={"X-API-Key": api_key}, timeout=60)
+        resp = requests.get(
+            f"{live_oq.API_BASE}/locations",
+            params={"bbox": INDIA_BBOX, "limit": 1000, "page": page},
+            headers={"X-API-Key": api_key},
+            timeout=60,
+        )
         resp.raise_for_status()
         payload = resp.json()
         results = payload.get("results", [])
         for x in results:
-            rows.append({"id": x["id"], "name": x["name"], "provider": (x.get("provider") or {}).get("name"),
-                         "lat": x["coordinates"]["latitude"], "lon": x["coordinates"]["longitude"]})
+            rows.append(
+                {
+                    "id": x["id"],
+                    "name": x["name"],
+                    "provider": (x.get("provider") or {}).get("name"),
+                    "lat": x["coordinates"]["latitude"],
+                    "lon": x["coordinates"]["longitude"],
+                }
+            )
         print(f"  OpenAQ page {page}: {len(rows)} locations so far", flush=True)
         if len(results) < 1000:  # "found" comes back as ">1000" for big areas, so stop on a short page instead
             break
@@ -90,7 +110,10 @@ def attach_coordinates(stations: pd.DataFrame, locs: pd.DataFrame) -> pd.DataFra
     out = stations.copy()
     out["key"] = out["name"].str.strip().str.lower()
     out = out.drop(columns=["latitude", "longitude"]).merge(
-        gov[["key", "lat", "lon", "id"]].rename(columns={"lat": "latitude", "lon": "longitude", "id": "openaq_id"}), on="key", how="left")
+        gov[["key", "lat", "lon", "id"]].rename(columns={"lat": "latitude", "lon": "longitude", "id": "openaq_id"}),
+        on="key",
+        how="left",
+    )
     out["openaq_id"] = out["openaq_id"].astype("Int64")
     return out.drop(columns=["key"])
 
@@ -123,8 +146,10 @@ def main() -> int:
     master.to_csv(sm.OUT_PATH, index=False)
     ncr = master[master["city"].isin(["Delhi", "Gurugram", "Noida", "Ghaziabad", "Faridabad"])]
     print(f"{len(master)} stations -> {sm.OUT_PATH}")
-    print(f"  in the live feed and the history: {int((master['cpcb_id'].notna() & master['feed_id'].notna()).sum())}; feed only: "
-          f"{int((master['cpcb_id'].isna() & master['feed_id'].notna()).sum())}; history only: {int(master['feed_id'].isna().sum())}")
+    print(
+        f"  in the live feed and the history: {int((master['cpcb_id'].notna() & master['feed_id'].notna()).sum())}; feed only: "
+        f"{int((master['cpcb_id'].isna() & master['feed_id'].notna()).sum())}; history only: {int(master['feed_id'].isna().sum())}"
+    )
     print(f"  NCR stations in the master: {len(ncr)}")
     return 0
 

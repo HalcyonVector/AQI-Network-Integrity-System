@@ -51,7 +51,9 @@ def test_precip_parsing_clips_float_noise_negatives_to_zero(logger):
 
 
 def test_precip_parsing_rejects_an_unexpected_response(logger):
-    bad = xr.Dataset({"other": (["valid_time"], [1.0])}, coords={"valid_time": pd.date_range("2026-09-27", periods=1, freq="h")})
+    bad = xr.Dataset(
+        {"other": (["valid_time"], [1.0])}, coords={"valid_time": pd.date_range("2026-09-27", periods=1, freq="h")}
+    )
     with pytest.raises(ValueError, match="unexpected precipitation response"):
         fw.precip_dataset_to_hourly(bad, logger)
 
@@ -110,7 +112,9 @@ def test_a_light_shower_below_the_threshold_is_not_a_rain_day():
 
 def test_a_missing_day_does_not_extend_the_washout_window():
     h = _hourly([3.0, 0.0, 0.0, 0.0, 0.0])
-    keep = ~((h["time"] >= pd.Timestamp("2026-09-28 19:00")) & (h["time"] < pd.Timestamp("2026-09-29 19:00")))  # drop IST day 09-29
+    keep = ~(
+        (h["time"] >= pd.Timestamp("2026-09-28 19:00")) & (h["time"] < pd.Timestamp("2026-09-29 19:00"))
+    )  # drop IST day 09-29
     out = ast_.delhi_daily_precip(h[keep]).set_index("date")
     assert "2026-09-29" not in out.index
     assert out.loc["2026-09-30", "washout"] == False  # noqa: E712 - 3 days after the rain: outside the window
@@ -130,7 +134,9 @@ def _daily_frame(n=14, washout_first=3, seed=0, exposure_drives_pm=True):
     pm = 40 + 4 * exposure + rng.normal(scale=2, size=n) if exposure_drives_pm else rng.normal(60, 10, n)
     washout = np.array([True] * washout_first + [False] * (n - washout_first))
     pm = np.where(washout, pm * 0.4, pm)  # rain scrubbed the air on wet days
-    return pd.DataFrame({"date": [f"2026-10-{i + 1:02d}" for i in range(n)], "pm25_delhi": pm, "e": exposure, "washout": washout})
+    return pd.DataFrame(
+        {"date": [f"2026-10-{i + 1:02d}" for i in range(n)], "pm25_delhi": pm, "e": exposure, "washout": washout}
+    )
 
 
 def test_dry_days_association_drops_washout_days_and_reports_counts():
@@ -143,7 +149,9 @@ def test_dry_days_association_collapses_when_rain_was_the_whole_story():
     # PM is driven ONLY by rain; exposure just happens to be low on the rainy days.
     rng = np.random.default_rng(3)
     n = 20
-    washout = np.array([True] * 7 + [False] * (n - 7))  # enough wet days that the regime split alone gives a strong correlation
+    washout = np.array(
+        [True] * 7 + [False] * (n - 7)
+    )  # enough wet days that the regime split alone gives a strong correlation
     exposure = np.where(washout, rng.uniform(0, 2, n), rng.uniform(4, 10, n))
     pm = np.where(washout, 15.0, 70.0) + rng.normal(scale=3, size=n)
     d = pd.DataFrame({"pm25_delhi": pm, "e": exposure, "washout": washout})
@@ -167,8 +175,13 @@ def test_a_complete_precip_file_is_not_requested_again(tmp_path, monkeypatch, lo
 
     monkeypatch.setattr(fw, "RAW_DATA_DIR", tmp_path)
     day = datetime(2026, 9, 27)
-    pd.DataFrame({"time": pd.date_range("2026-09-27", periods=24, freq="h"), "precip_mm_delhi_mean": 0.0, "precip_mm_delhi_max": 0.0}).to_csv(
-        tmp_path / "era5_precip_2026-09-27.csv", index=False)
+    pd.DataFrame(
+        {
+            "time": pd.date_range("2026-09-27", periods=24, freq="h"),
+            "precip_mm_delhi_mean": 0.0,
+            "precip_mm_delhi_max": 0.0,
+        }
+    ).to_csv(tmp_path / "era5_precip_2026-09-27.csv", index=False)
     assert fw.precip_file_complete(day)
 
     class MustNotBeCalled:
@@ -183,8 +196,13 @@ def test_a_partial_or_missing_precip_file_is_requested(tmp_path, monkeypatch, lo
 
     monkeypatch.setattr(fw, "RAW_DATA_DIR", tmp_path)
     assert not fw.precip_file_complete(datetime(2026, 9, 27))  # nothing there
-    pd.DataFrame({"time": pd.date_range("2026-09-27", periods=10, freq="h"), "precip_mm_delhi_mean": 0.0, "precip_mm_delhi_max": 0.0}).to_csv(
-        tmp_path / "era5_precip_2026-09-27.csv", index=False)
+    pd.DataFrame(
+        {
+            "time": pd.date_range("2026-09-27", periods=10, freq="h"),
+            "precip_mm_delhi_mean": 0.0,
+            "precip_mm_delhi_max": 0.0,
+        }
+    ).to_csv(tmp_path / "era5_precip_2026-09-27.csv", index=False)
     assert not fw.precip_file_complete(datetime(2026, 9, 27))  # only 10 of 24 hours
 
 

@@ -263,7 +263,11 @@ def precip_dataset_to_hourly(ds, logger: logging.Logger) -> pd.DataFrame:
     if "time" not in df.columns or "tp" not in df.columns:
         raise ValueError(f"unexpected precipitation response; columns: {df.columns.tolist()}")
     df["precip_mm"] = (df["tp"] * 1000.0).clip(lower=0.0)  # tiny negative values are float noise in ERA5
-    out = df.groupby("time").agg(precip_mm_delhi_mean=("precip_mm", "mean"), precip_mm_delhi_max=("precip_mm", "max")).reset_index()
+    out = (
+        df.groupby("time")
+        .agg(precip_mm_delhi_mean=("precip_mm", "mean"), precip_mm_delhi_max=("precip_mm", "max"))
+        .reset_index()
+    )
     return out.round({"precip_mm_delhi_mean": 4, "precip_mm_delhi_max": 4})
 
 
@@ -318,8 +322,12 @@ def warn_if_partial_day(df: pd.DataFrame, date: datetime, logger: logging.Logger
     anything reading it before then should know it is incomplete."""
     got, expected = df["time"].nunique(), len(HOURS)
     if got < expected:
-        logger.warning("PARTIAL DAY %s: %d of %d timestamps published so far; will be completed on a later run",
-                       date.strftime("%Y-%m-%d"), got, expected)
+        logger.warning(
+            "PARTIAL DAY %s: %d of %d timestamps published so far; will be completed on a later run",
+            date.strftime("%Y-%m-%d"),
+            got,
+            expected,
+        )
         return True
     return False
 
@@ -336,11 +344,14 @@ def write_date_file(df: pd.DataFrame, date: datetime, logger: logging.Logger) ->
     logger.info("Wrote %d rows to %s", len(df), out_path.name)
     return out_path
 
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--date", help="YYYY-MM-DD; default: re-process the trailing window of recent dates")
     parser.add_argument("--force", action="store_true", help="re-request dates whose wind file is already complete")
-    parser.add_argument("--max-hours", type=float, default=TIME_LIMIT_HOURS, help="give up waiting for CDS after this long")
+    parser.add_argument(
+        "--max-hours", type=float, default=TIME_LIMIT_HOURS, help="give up waiting for CDS after this long"
+    )
     args = parser.parse_args()
 
     load_dotenv(PROJECT_ROOT / ".env")

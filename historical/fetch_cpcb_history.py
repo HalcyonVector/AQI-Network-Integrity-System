@@ -9,6 +9,7 @@ Existing files are skipped, so the script can be re-run after an interruption. N
     python historical/fetch_cpcb_history.py
     python historical/fetch_cpcb_history.py --years 2019 2020
 """
+
 import argparse
 import subprocess
 import sys
@@ -46,7 +47,18 @@ def main() -> int:
         # download to a temporary name so an interrupted transfer never looks like a finished file
         part = OUT_DIR / (asset_name(year) + ".part")
         part.unlink(missing_ok=True)
-        cmd = ["gh", "release", "download", str(year), "--repo", REPO, "--pattern", asset_name(year), "--output", str(part)]
+        cmd = [
+            "gh",
+            "release",
+            "download",
+            str(year),
+            "--repo",
+            REPO,
+            "--pattern",
+            asset_name(year),
+            "--output",
+            str(part),
+        ]
         ok = False
         for attempt in range(1, RETRIES + 1):  # a dropped connection should cost a pause, not the whole run
             print(f"downloading {asset_name(year)} (attempt {attempt}/{RETRIES})", flush=True)

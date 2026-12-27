@@ -14,7 +14,14 @@ def test_haze_thickens_with_pm_and_distance():
 
 
 def test_category_follows_the_cpcb_breaks():
-    assert [th.category(v)[1] for v in (30, 31, 90, 91, 250, 251)] == ["Good", "Satisfactory", "Moderate", "Poor", "Very poor", "Severe"]
+    assert [th.category(v)[1] for v in (30, 31, 90, 91, 250, 251)] == [
+        "Good",
+        "Satisfactory",
+        "Moderate",
+        "Poor",
+        "Very poor",
+        "Severe",
+    ]
 
 
 def test_panorama_covers_india_and_marks_a_missing_city():
@@ -35,7 +42,13 @@ def test_season_strip_leaves_missing_days_empty():
 
 
 def _snap(n, at="13-12-2026 11:00:00"):
-    return pd.DataFrame({"city": ["Delhi"] * 2 + ["Mumbai"] + ["X"] * (n - 3), "last_update": at, "pm25_ugm3": [100.0, 140.0, 80.0] + [50.0] * (n - 3)})
+    return pd.DataFrame(
+        {
+            "city": ["Delhi"] * 2 + ["Mumbai"] + ["X"] * (n - 3),
+            "last_update": at,
+            "pm25_ugm3": [100.0, 140.0, 80.0] + [50.0] * (n - 3),
+        }
+    )
 
 
 def test_header_prefers_a_fresh_snapshot_and_says_when_it_was_taken():

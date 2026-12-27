@@ -152,7 +152,13 @@ def test_select_active_locations_keeps_cpcb_and_na_drops_lowcost_and_stale():
             "id": [1, 2, 3, 4, 5],
             "name": ["cpcb", "na-provider", "low-cost", "stale", "never"],
             "provider": ["CPCB", "N/A", "AirGradient", "CPCB", "CPCB"],
-            "last": ["2026-10-07T14:30:00Z", "2026-10-07T14:30:00Z", "2026-10-07T14:30:00Z", "2018-02-22T04:00:00Z", None],
+            "last": [
+                "2026-10-07T14:30:00Z",
+                "2026-10-07T14:30:00Z",
+                "2026-10-07T14:30:00Z",
+                "2018-02-22T04:00:00Z",
+                None,
+            ],
         }
     )
     out = fetch_openaq.select_active_locations(locs, now)

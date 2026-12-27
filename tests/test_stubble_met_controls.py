@@ -131,7 +131,14 @@ def _daily(n=16, seed=0, with_met=True):
     temp = np.linspace(305, 295, n) + rng.normal(scale=0.5, size=n)
     exposure = np.r_[np.zeros(4), rng.uniform(1, 10, n - 4)]
     pm = 100 - 0.03 * blh + rng.normal(scale=4, size=n) + 3 * exposure
-    d = pd.DataFrame({"date": [f"2026-10-{i + 1:02d}" for i in range(n)], "pm25_delhi": pm, "wind_delhi": rng.uniform(0.5, 1.5, n), "e": exposure})
+    d = pd.DataFrame(
+        {
+            "date": [f"2026-10-{i + 1:02d}" for i in range(n)],
+            "pm25_delhi": pm,
+            "wind_delhi": rng.uniform(0.5, 1.5, n),
+            "e": exposure,
+        }
+    )
     if with_met:
         d["blh_delhi_max"], d["t2m_delhi"] = blh, temp
     return d
@@ -157,8 +164,15 @@ def test_controlling_for_boundary_layer_changes_the_picture_when_it_is_the_real_
     blh = rng.uniform(300, 2000, n)
     exposure = (2000 - blh) / 100 + rng.normal(scale=1.0, size=n)
     pm = 150 - 0.05 * blh + rng.normal(scale=3, size=n)
-    d = pd.DataFrame({"date": [f"2026-10-{i + 1:02d}" for i in range(n)], "pm25_delhi": pm, "e": exposure,
-                      "blh_delhi_max": blh, "t2m_delhi": rng.normal(300, 3, n)})
+    d = pd.DataFrame(
+        {
+            "date": [f"2026-10-{i + 1:02d}" for i in range(n)],
+            "pm25_delhi": pm,
+            "e": exposure,
+            "blh_delhi_max": blh,
+            "t2m_delhi": rng.normal(300, 3, n),
+        }
+    )
     row = ast_.association_table(d, ["e"]).query("lag_days == 0").iloc[0]
     assert row["spearman"] > 0.6
     assert abs(row["partial_ctrl_blh_temp"]) < 0.35

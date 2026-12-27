@@ -34,7 +34,10 @@ import numpy as np
 import pandas as pd
 
 from analyze_neighbor_consistency import (
-    build_neighbors, offset_corrected, predict_all, station_wind,
+    build_neighbors,
+    offset_corrected,
+    predict_all,
+    station_wind,
 )
 from qc import mask_flatlines, pm_matrix, run_lengths
 from windfield import build_wind_field
@@ -67,8 +70,13 @@ def interior_gap_runs(values: np.ndarray) -> list[tuple[int, int]]:
     return out
 
 
-def fill_gaps(raw: pd.DataFrame, clean: pd.DataFrame, pred_log: np.ndarray, max_fill_hours: int = MAX_FILL_HOURS,
-              error_pct: float = DEFAULT_ERROR_PCT) -> pd.DataFrame:
+def fill_gaps(
+    raw: pd.DataFrame,
+    clean: pd.DataFrame,
+    pred_log: np.ndarray,
+    max_fill_hours: int = MAX_FILL_HOURS,
+    error_pct: float = DEFAULT_ERROR_PCT,
+) -> pd.DataFrame:
     """Return the long-format filled series.
 
     raw:      (hours x stations) as measured, stuck sensors included
@@ -86,7 +94,7 @@ def fill_gaps(raw: pd.DataFrame, clean: pd.DataFrame, pred_log: np.ndarray, max_
         fillable = np.zeros(len(obs), dtype=bool)
         for start, length in interior_gap_runs(obs):
             if length <= max_fill_hours:
-                fillable[start:start + length] = True
+                fillable[start : start + length] = True
         use = fillable & np.isfinite(estimate[:, j])
 
         final = np.where(np.isfinite(obs), obs, np.where(use, estimate[:, j], np.nan))
@@ -99,11 +107,21 @@ def fill_gaps(raw: pd.DataFrame, clean: pd.DataFrame, pred_log: np.ndarray, max_
         if len(measured) == 0:
             continue
         keep = np.zeros(len(obs), dtype=bool)
-        keep[measured[0]:measured[-1] + 1] = True  # the station's record span: first to last measured hour
+        keep[measured[0] : measured[-1] + 1] = True  # the station's record span: first to last measured hour
         for i in np.flatnonzero(keep):
-            rows.append((clean.index[i], station, raw.iloc[i, j], final[i], source[i],
-                         error_pct if source[i] in ("neighbour_fill", "stuck_replaced") else np.nan))
-    out = pd.DataFrame(rows, columns=["hour_start_ist", "station", "pm25_measured", "pm25_final", "source", "expected_abs_error_pct"])
+            rows.append(
+                (
+                    clean.index[i],
+                    station,
+                    raw.iloc[i, j],
+                    final[i],
+                    source[i],
+                    error_pct if source[i] in ("neighbour_fill", "stuck_replaced") else np.nan,
+                )
+            )
+    out = pd.DataFrame(
+        rows, columns=["hour_start_ist", "station", "pm25_measured", "pm25_final", "source", "expected_abs_error_pct"]
+    )
     out["pm25_final"] = out["pm25_final"].round(2)
     return out
 
@@ -137,10 +155,15 @@ def main() -> int:
     total_possible = int(raw.notna().sum().sum())
     print(f"{len(stations)} stations x {len(clean)} hours. Fill error assumed {err:.0f}% (from the backtest).")
     print(counts.to_string())
-    n_obs, n_filled = int(counts.get("observed", 0)), int(counts.get("neighbour_fill", 0) + counts.get("stuck_replaced", 0))
-    print(f"\nUsable hours: {n_obs} measured -> {n_obs + n_filled} after filling "
-          f"(+{n_filled / max(n_obs, 1) * 100:.1f}%); {int(counts.get('stuck_replaced', 0) + counts.get('stuck_removed', 0))} stuck-sensor "
-          f"hours handled; measured hours before QC: {total_possible}.")
+    n_obs, n_filled = (
+        int(counts.get("observed", 0)),
+        int(counts.get("neighbour_fill", 0) + counts.get("stuck_replaced", 0)),
+    )
+    print(
+        f"\nUsable hours: {n_obs} measured -> {n_obs + n_filled} after filling "
+        f"(+{n_filled / max(n_obs, 1) * 100:.1f}%); {int(counts.get('stuck_replaced', 0) + counts.get('stuck_removed', 0))} stuck-sensor "
+        f"hours handled; measured hours before QC: {total_possible}."
+    )
     return 0
 
 

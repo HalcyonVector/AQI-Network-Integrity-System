@@ -44,7 +44,10 @@ def setup_logging() -> logging.Logger:
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s %(levelname)s %(message)s",
-        handlers=[logging.FileHandler(LOG_DIR / f"fetch_openaq_india_{datetime.now():%Y-%m-%d}.log", encoding="utf-8"), logging.StreamHandler(sys.stdout)],
+        handlers=[
+            logging.FileHandler(LOG_DIR / f"fetch_openaq_india_{datetime.now():%Y-%m-%d}.log", encoding="utf-8"),
+            logging.StreamHandler(sys.stdout),
+        ],
     )
     return logging.getLogger("fetch_openaq_india")
 
@@ -138,10 +141,18 @@ def main() -> int:
             continue
         df = fetch_date(ids, day, logger)
         if df.empty:
-            logger.warning("No OpenAQ India data for %s (archive may not have published it yet).", day.strftime("%Y-%m-%d"))
+            logger.warning(
+                "No OpenAQ India data for %s (archive may not have published it yet).", day.strftime("%Y-%m-%d")
+            )
         else:
             path = write_date_file(df, day)
-            logger.info("%s: %d stations, %d rows, %.0f KB", path.name, df["openaq_id"].nunique(), len(df), path.stat().st_size / 1024)
+            logger.info(
+                "%s: %d stations, %d rows, %.0f KB",
+                path.name,
+                df["openaq_id"].nunique(),
+                len(df),
+                path.stat().st_size / 1024,
+            )
         day += timedelta(days=1)
     return 0
 

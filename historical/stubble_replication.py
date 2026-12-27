@@ -10,6 +10,7 @@ protocol and is not tunable here.
 
 Writes data/processed/historical/stubble_replication.csv and stubble_replication_summary.json.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -59,8 +60,15 @@ def decide(rows: pd.DataFrame) -> dict:
         return {"testable_seasons": 0, "holds": False, "reason": "no testable season"}
     z, p = stouffer(t["p_one_sided"])
     med = float(t["rho"].median())
-    return {"testable_seasons": int(len(t)), "seasons_positive": int((t["rho"] > 0).sum()), "seasons_p_below_0.05": int((t["p_one_sided"] < ALPHA).sum()),
-            "stouffer_z": round(z, 3), "combined_p": round(p, 5), "median_rho": round(med, 3), "holds": bool(p < ALPHA and med > 0)}
+    return {
+        "testable_seasons": int(len(t)),
+        "seasons_positive": int((t["rho"] > 0).sum()),
+        "seasons_p_below_0.05": int((t["p_one_sided"] < ALPHA).sum()),
+        "stouffer_z": round(z, 3),
+        "combined_p": round(p, 5),
+        "median_rho": round(med, 3),
+        "holds": bool(p < ALPHA and med > 0),
+    }
 
 
 # ---------------------------------------------------------------- loading
@@ -84,7 +92,9 @@ def _era5_frame(kind: str, rename: dict) -> pd.DataFrame:
 
 
 def load_winds_and_met() -> tuple[pd.DataFrame, pd.DataFrame]:
-    wind = _era5_frame("pressure", {"u": "u925_ms", "v": "v925_ms"})[["time", "latitude", "longitude", "u925_ms", "v925_ms"]]
+    wind = _era5_frame("pressure", {"u": "u925_ms", "v": "v925_ms"})[
+        ["time", "latitude", "longitude", "u925_ms", "v925_ms"]
+    ]
     met = _era5_frame("single", {"blh": "blh_m", "t2m": "t2m_k"})[["time", "latitude", "longitude", "blh_m", "t2m_k"]]
     return wind, met
 
@@ -93,7 +103,11 @@ def load_hourly_rain() -> pd.DataFrame:
     """Hourly area-mean rain in mm, in the same shape the live pipeline stores (time, precip_mm_delhi_mean)."""
     df = _era5_frame("precip", {})
     df["precip_mm"] = (df["tp"] * 1000.0).clip(lower=0.0)
-    out = df.groupby("time").agg(precip_mm_delhi_mean=("precip_mm", "mean"), precip_mm_delhi_max=("precip_mm", "max")).reset_index()
+    out = (
+        df.groupby("time")
+        .agg(precip_mm_delhi_mean=("precip_mm", "mean"), precip_mm_delhi_max=("precip_mm", "max"))
+        .reset_index()
+    )
     return out
 
 
@@ -107,7 +121,9 @@ def load_fires(year: int, sources: tuple[str, ...]) -> pd.DataFrame:
         return pd.DataFrame()
     f = pd.concat(frames, ignore_index=True)
     f["acq_time"] = f["acq_time"].str.zfill(4)
-    f["fire_time"] = pd.to_datetime(f["acq_date"] + " " + f["acq_time"].str[:2] + ":" + f["acq_time"].str[2:], utc=True).dt.tz_localize(None)
+    f["fire_time"] = pd.to_datetime(
+        f["acq_date"] + " " + f["acq_time"].str[:2] + ":" + f["acq_time"].str[2:], utc=True
+    ).dt.tz_localize(None)
     f = f[f["confidence"].astype(str).str.lower() != "l"]  # same low-confidence drop as live
     return f.drop_duplicates(["source", "latitude", "longitude", "acq_date", "acq_time"]).reset_index(drop=True)
 
@@ -121,7 +137,9 @@ def delhi_pm(year: int) -> pd.DataFrame:
 # ---------------------------------------------------------------- one season
 
 
-def season_frame(year: int, wind_all: pd.DataFrame, met_all: pd.DataFrame, rain_all: pd.DataFrame, sources: tuple[str, ...]) -> tuple[pd.DataFrame, tuple[str, str], dict] | None:
+def season_frame(
+    year: int, wind_all: pd.DataFrame, met_all: pd.DataFrame, rain_all: pd.DataFrame, sources: tuple[str, ...]
+) -> tuple[pd.DataFrame, tuple[str, str], dict] | None:
     fires = load_fires(year, sources)
     if fires.empty:
         return None
@@ -162,10 +180,17 @@ def season_row(year: int, wind_all, met_all, rain_all, structure_only: bool) -> 
     daily, (first, last), info = res
     dry = daily[(daily["washout"] == False)]  # noqa: E712  (NaN rain record is not rain-free)
     dry_pm = dry.dropna(subset=["pm25_delhi", *st.MET_CONTROLS])
-    row = {"year": year, "window_first": first, "window_last": last, **info,
-           "days_in_window": len(daily), "days_with_pm": int(daily["pm25_delhi"].notna().sum()),
-           "median_delhi_stations": float(delhi_pm(year)["stations"].median()) if len(delhi_pm(year)) else np.nan,
-           "dry_days_with_pm": len(dry_pm), "testable": len(dry_pm) >= MIN_DRY_DAYS}
+    row = {
+        "year": year,
+        "window_first": first,
+        "window_last": last,
+        **info,
+        "days_in_window": len(daily),
+        "days_with_pm": int(daily["pm25_delhi"].notna().sum()),
+        "median_delhi_stations": float(delhi_pm(year)["stations"].median()) if len(delhi_pm(year)) else np.nan,
+        "dry_days_with_pm": len(dry_pm),
+        "testable": len(dry_pm) >= MIN_DRY_DAYS,
+    }
     if structure_only:
         return row
     main = partial_stat(dry, "hit_frp_925")
@@ -173,8 +198,15 @@ def season_row(year: int, wind_all, met_all, rain_all, structure_only: bool) -> 
     row["p_one_sided"] = one_sided_p(main["p_two_sided"], main["rho"]) if np.isfinite(main["rho"]) else np.nan
     allday = partial_stat(daily, "hit_frp_925")
     base = partial_stat(dry, "fires_near400_f")
-    row.update({"all_days_n": allday["n"], "all_days_rho": allday["rho"], "all_days_p": allday["p_two_sided"],
-                "baseline400_rho": base["rho"], "baseline400_p": base["p_two_sided"]})
+    row.update(
+        {
+            "all_days_n": allday["n"],
+            "all_days_rho": allday["rho"],
+            "all_days_p": allday["p_two_sided"],
+            "baseline400_rho": base["rho"],
+            "baseline400_p": base["p_two_sided"],
+        }
+    )
     if year >= 2018:  # secondary 4: Suomi NPP and NOAA-20 together
         two = season_frame(year, wind_all, met_all, rain_all, ("VIIRS_SNPP_SP", "VIIRS_NOAA20_SP"))
         if two is not None:

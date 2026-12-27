@@ -53,7 +53,11 @@ def test_complete_with_all_stations_adds_nan_rows_for_dropped_points():
         {"station": ["A", "B", "C"], "city": ["Delhi", "Delhi", "Noida"], "latitude": [1, 2, 3], "longitude": [4, 5, 6]}
     )
     parsed = fetch_aod.parse_sampled_result(
-        {"features": [{"properties": {"station": "B", "city": "Delhi", "Optical_Depth_047": 0.4, "Optical_Depth_055": 0.35}}]},
+        {
+            "features": [
+                {"properties": {"station": "B", "city": "Delhi", "Optical_Depth_047": 0.4, "Optical_Depth_055": 0.35}}
+            ]
+        },
         "2026-09-24",
     )
     out = fetch_aod.complete_with_all_stations(parsed, stations, "2026-09-24")
@@ -73,14 +77,10 @@ def test_parse_sampled_result_empty_features_returns_empty_df():
 def test_load_station_points_uses_most_recent_cpcb_file(tmp_path, logger, monkeypatch):
     monkeypatch.setattr(fetch_aod, "RAW_DATA_DIR", tmp_path)
 
-    older = pd.DataFrame(
-        {"station": ["Old Station"], "city": ["Delhi"], "latitude": [28.6], "longitude": [77.2]}
-    )
+    older = pd.DataFrame({"station": ["Old Station"], "city": ["Delhi"], "latitude": [28.6], "longitude": [77.2]})
     older.to_csv(tmp_path / "cpcb_ncr_2026-09-15.csv", index=False)
 
-    newer = pd.DataFrame(
-        {"station": ["New Station"], "city": ["Delhi"], "latitude": [28.7], "longitude": [77.3]}
-    )
+    newer = pd.DataFrame({"station": ["New Station"], "city": ["Delhi"], "latitude": [28.7], "longitude": [77.3]})
     newer.to_csv(tmp_path / "cpcb_ncr_2026-09-16.csv", index=False)
 
     out = fetch_aod.load_station_points(logger)

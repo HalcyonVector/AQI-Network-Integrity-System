@@ -11,9 +11,24 @@ import fetch_openaq_india as fi  # noqa: E402
 
 def _rec():
     # 2026-11-20 18:30 UTC = 2026-11-21 00:00 IST
-    t = pd.to_datetime(["2026-11-20T18:30:00Z", "2026-11-20T18:45:00Z", "2026-11-20T19:30:00Z", "2026-11-20T18:30:00Z", "2026-11-20T18:30:00Z", "2026-11-20T18:00:00Z"])
-    return pd.DataFrame({"datetime": t.astype(str), "parameter": ["pm25", "pm25", "pm25", "pm10", "pm25", "pm25"],
-                         "units": ["µg/m³"] * 4 + ["ppb", "µg/m³"], "value": [100.0, 120.0, 50.0, 200.0, 9.0, 7.0]})
+    t = pd.to_datetime(
+        [
+            "2026-11-20T18:30:00Z",
+            "2026-11-20T18:45:00Z",
+            "2026-11-20T19:30:00Z",
+            "2026-11-20T18:30:00Z",
+            "2026-11-20T18:30:00Z",
+            "2026-11-20T18:00:00Z",
+        ]
+    )
+    return pd.DataFrame(
+        {
+            "datetime": t.astype(str),
+            "parameter": ["pm25", "pm25", "pm25", "pm10", "pm25", "pm25"],
+            "units": ["µg/m³"] * 4 + ["ppb", "µg/m³"],
+            "value": [100.0, 120.0, 50.0, 200.0, 9.0, 7.0],
+        }
+    )
 
 
 def test_hourly_pm_means_by_ist_hour_keeps_only_ugm3_and_the_requested_day():

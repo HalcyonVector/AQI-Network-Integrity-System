@@ -14,6 +14,7 @@ skipped, so the script can be re-run. Uses FIRMS_MAP_KEY from .env; the API allo
     python historical/fetch_firms_history.py
     python historical/fetch_firms_history.py --years 2019 2020 --months 9 10 11 12
 """
+
 import argparse
 import calendar
 import logging
@@ -49,7 +50,12 @@ def month_chunks(year: int, months: list[int]) -> list[tuple[str, int]]:
 
 
 def missing_jobs(years: list[int], out_dir: Path = OUT_DIR) -> list[tuple[str, int]]:
-    return [(s, y) for y in sorted(years) for s, first in SOURCE_FIRST_YEAR.items() if y >= first and not out_path(s, y, out_dir).exists()]
+    return [
+        (s, y)
+        for y in sorted(years)
+        for s, first in SOURCE_FIRST_YEAR.items()
+        if y >= first and not out_path(s, y, out_dir).exists()
+    ]
 
 
 def main() -> int:
@@ -73,12 +79,19 @@ def main() -> int:
         return 1
     logger = logging.getLogger("firms_history")
     session = requests.Session()
-    session.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"})
+    session.headers.update(
+        {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+        }
+    )
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     failed = 0
     for source, year in todo:
         try:
-            frames = [live.fetch_one_source(key, source, session, logger, days, start) for start, days in month_chunks(year, args.months)]
+            frames = [
+                live.fetch_one_source(key, source, session, logger, days, start)
+                for start, days in month_chunks(year, args.months)
+            ]
             frames = [f for f in frames if not f.empty]
             df = pd.concat(frames, ignore_index=True).drop_duplicates() if frames else pd.DataFrame()
             if df.empty:  # an empty season is suspicious: do not write a file that would hide the hole

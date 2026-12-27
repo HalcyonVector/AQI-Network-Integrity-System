@@ -40,34 +40,61 @@ GITHUB_URL = "https://github.com/HalcyonVector"
 # Logo: a monitoring ring, a drifting air-quality wave, and three linked station nodes. Inline so the
 # page stays a single file; the favicon is the same mark (xmlns is percent-encoded to keep the page
 # free of any http:// address).
-LOGO_SVG = ('<svg class="logo" viewBox="0 0 48 48" role="img" aria-label="AQI NIS logo">'
-            '<defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a3d2b8"/><stop offset="1" stop-color="#5fb3d6"/></linearGradient></defs>'
-            '<rect x="2" y="2" width="44" height="44" rx="13" fill="rgba(111,191,178,.10)" stroke="url(#lg)" stroke-width="1.6"/>'
-            '<path d="M8 29 C13 21 17 21 22 28 S31 35 40 22" fill="none" stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round"/>'
-            '<path d="M14 15 L24 11 L34 16" fill="none" stroke="#a3d2b8" stroke-opacity=".55" stroke-width="1.3"/>'
-            '<circle cx="14" cy="15" r="2.6" fill="#a3d2b8"/><circle cx="24" cy="11" r="2.6" fill="#dfb277"/><circle cx="34" cy="16" r="2.6" fill="#a3d2b8"/></svg>')
-FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 48 48'%3E"
-           "%3Crect x='2' y='2' width='44' height='44' rx='13' fill='%230c171b' stroke='%236fbfb2' stroke-width='2'/%3E"
-           "%3Cpath d='M8 29 C13 21 17 21 22 28 S31 35 40 22' fill='none' stroke='%23a3d2b8' stroke-width='3' stroke-linecap='round'/%3E"
-           "%3Ccircle cx='14' cy='15' r='3' fill='%23a3d2b8'/%3E%3Ccircle cx='24' cy='11' r='3' fill='%23dfb277'/%3E%3Ccircle cx='34' cy='16' r='3' fill='%23a3d2b8'/%3E%3C/svg%3E")
+LOGO_SVG = (
+    '<svg class="logo" viewBox="0 0 48 48" role="img" aria-label="AQI NIS logo">'
+    '<defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a3d2b8"/><stop offset="1" stop-color="#5fb3d6"/></linearGradient></defs>'
+    '<rect x="2" y="2" width="44" height="44" rx="13" fill="rgba(111,191,178,.10)" stroke="url(#lg)" stroke-width="1.6"/>'
+    '<path d="M8 29 C13 21 17 21 22 28 S31 35 40 22" fill="none" stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round"/>'
+    '<path d="M14 15 L24 11 L34 16" fill="none" stroke="#a3d2b8" stroke-opacity=".55" stroke-width="1.3"/>'
+    '<circle cx="14" cy="15" r="2.6" fill="#a3d2b8"/><circle cx="24" cy="11" r="2.6" fill="#dfb277"/><circle cx="34" cy="16" r="2.6" fill="#a3d2b8"/></svg>'
+)
+FAVICON = (
+    "data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 48 48'%3E"
+    "%3Crect x='2' y='2' width='44' height='44' rx='13' fill='%230c171b' stroke='%236fbfb2' stroke-width='2'/%3E"
+    "%3Cpath d='M8 29 C13 21 17 21 22 28 S31 35 40 22' fill='none' stroke='%23a3d2b8' stroke-width='3' stroke-linecap='round'/%3E"
+    "%3Ccircle cx='14' cy='15' r='3' fill='%23a3d2b8'/%3E%3Ccircle cx='24' cy='11' r='3' fill='%23dfb277'/%3E%3Ccircle cx='34' cy='16' r='3' fill='%23a3d2b8'/%3E%3C/svg%3E"
+)
 LICENSE_URL = REPO_URL + "/blob/master/LICENSE"
 # Footer content. Every URL was checked to resolve; with the project links they are the only external
 # addresses the page carries.
 # (name, url, what it provides)
 FOOTER_DATA = [
-    ("CPCB real-time AQI via data.gov.in", "https://www.data.gov.in/catalog/real-time-air-quality-index-various-locations", "Hourly AQI sub-indices for every station in India (the live feed), plus the NCR-only file."),
-    ("CPCB yearly station files (Vonter/india-cpcb-aqi, ODbL)", "https://github.com/Vonter/india-cpcb-aqi", "15-minute station records for 2015 to 2025, republished from CPCB&rsquo;s data repository."),
+    (
+        "CPCB real-time AQI via data.gov.in",
+        "https://www.data.gov.in/catalog/real-time-air-quality-index-various-locations",
+        "Hourly AQI sub-indices for every station in India (the live feed), plus the NCR-only file.",
+    ),
+    (
+        "CPCB yearly station files (Vonter/india-cpcb-aqi, ODbL)",
+        "https://github.com/Vonter/india-cpcb-aqi",
+        "15-minute station records for 2015 to 2025, republished from CPCB&rsquo;s data repository.",
+    ),
     ("OpenAQ", "https://docs.openaq.org", "Hourly PM2.5 concentrations from the same stations, in &micro;g/m&sup3;."),
-    ("NASA FIRMS", "https://firms.modaps.eosdis.nasa.gov", "Satellite active-fire detections and their radiative power, live and the 2015 to 2025 archive."),
-    ("MODIS MAIAC AOD, Earth Engine", "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD19A2_GRANULES", "Aerosol optical depth, sampled at each station."),
-    ("ERA5, Copernicus CDS", "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels", "Wind, boundary-layer height, temperature and rain."),
+    (
+        "NASA FIRMS",
+        "https://firms.modaps.eosdis.nasa.gov",
+        "Satellite active-fire detections and their radiative power, live and the 2015 to 2025 archive.",
+    ),
+    (
+        "MODIS MAIAC AOD, Earth Engine",
+        "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD19A2_GRANULES",
+        "Aerosol optical depth, sampled at each station.",
+    ),
+    (
+        "ERA5, Copernicus CDS",
+        "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels",
+        "Wind, boundary-layer height, temperature and rain.",
+    ),
 ]
 # (citation, url)
 FOOTER_REFS = [
     ("Benjamini and Hochberg (1995), controlling the false discovery rate", "https://www.jstor.org/stable/2346101"),
     ("Lyapustin et al. (2018), MAIAC aerosol retrieval for MODIS", "https://doi.org/10.5194/amt-11-5741-2018"),
     ("Giglio et al. (2016), MODIS Collection 6 active fire detection", "https://doi.org/10.1016/j.rse.2016.02.054"),
-    ("Hersbach et al. (2020), the ERA5 reanalysis (dataset page)", "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels"),
+    (
+        "Hersbach et al. (2020), the ERA5 reanalysis (dataset page)",
+        "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels",
+    ),
     ("Air quality index categories (India section)", "https://en.wikipedia.org/wiki/Air_quality_index#India"),
 ]
 FOOTER_URLS = [GITHUB_URL, REPO_URL, LICENSE_URL] + [u for _, u, _ in FOOTER_DATA] + [u for _, u in FOOTER_REFS]
@@ -82,13 +109,15 @@ def footer_html() -> str:
     refs = "".join(f"<li>{_a(u, html.escape(n))}</li>" for n, u in FOOTER_REFS)
     return (
         '<footer class="foot"><div class="foot-grid">'
-        '<div><h3>About</h3><p>Checks whether India&rsquo;s air-quality monitoring network can be trusted: data health, station drift and neighbour checks nationally, '
-        'with Delhi NCR as a deeper case that adds gap filling, weather, satellite and fire evidence. It is exploratory analysis,  not an official AQI or a health advisory. '
-        f'{_a(REPO_URL, "Source code")}.</p></div>'
+        "<div><h3>About</h3><p>Checks whether India&rsquo;s air-quality monitoring network can be trusted: data health, station drift and neighbour checks nationally, "
+        "with Delhi NCR as a deeper case that adds gap filling, weather, satellite and fire evidence. It is exploratory analysis,  not an official AQI or a health advisory. "
+        f"{_a(REPO_URL, 'Source code')}.</p></div>"
         f"<div><h3>Data</h3><ul>{data}</ul></div>"
         f"<div><h3>References</h3><ul>{refs}</ul></div></div>"
         '<div class="foot-bar"><span>Built by <b>Sagnik</b></span>'
-        f'{_a(GITHUB_URL, "GitHub @HalcyonVector")}{_a(REPO_URL, "Repository")}{_a(LICENSE_URL, "License")}</div></footer>')
+        f"{_a(GITHUB_URL, 'GitHub @HalcyonVector')}{_a(REPO_URL, 'Repository')}{_a(LICENSE_URL, 'License')}</div></footer>"
+    )
+
 
 # name, file pattern, what the date in the filename means, normal publication lag in days
 SOURCES = [
@@ -174,10 +203,18 @@ def _scale(v, lo, hi, a, b):
     return a if hi == lo else a + (v - lo) / (hi - lo) * (b - a)
 
 
-def line_bar_svg(dates: list[str], line: list[float | None], bars: list[float | None] | None,
-                 line_label: str, bar_label: str, width: int = 760, height: int = 280,
-                 rain: list[float | None] | None = None, threshold: float | None = None,
-                 tick_fmt=lambda s: s[5:]) -> str:
+def line_bar_svg(
+    dates: list[str],
+    line: list[float | None],
+    bars: list[float | None] | None,
+    line_label: str,
+    bar_label: str,
+    width: int = 760,
+    height: int = 280,
+    rain: list[float | None] | None = None,
+    threshold: float | None = None,
+    tick_fmt=lambda s: s[5:],
+) -> str:
     """Line (left axis) over bars (right axis), as an SVG string. None values leave gaps.
 
     Optional: `rain` draws cyan bars hanging from the top (own scale, at most a third of the height);
@@ -196,13 +233,15 @@ def line_bar_svg(dates: list[str], line: list[float | None], bars: list[float | 
     step = pw / n
     x = lambda i: ml + step * (i + 0.5)  # noqa: E731
     base = mt + ph
-    parts = [f'<svg viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(line_label)} and {html.escape(bar_label)}" class="chart">',
-             '<defs>'
-             '<linearGradient id="gLine" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="0.55" stop-color="#f43f5e"/><stop offset="1" stop-color="#d946ef"/></linearGradient>'
-             '<linearGradient id="gArea" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f43f5e" stop-opacity="0.34"/><stop offset="1" stop-color="#f43f5e" stop-opacity="0"/></linearGradient>'
-             '<linearGradient id="gBar" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.95"/><stop offset="1" stop-color="#6366f1" stop-opacity="0.55"/></linearGradient>'
-             '<linearGradient id="gRain" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.95"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0.35"/></linearGradient>'
-             '</defs>']
+    parts = [
+        f'<svg viewBox="0 0 {width} {height}" role="img" aria-label="{html.escape(line_label)} and {html.escape(bar_label)}" class="chart">',
+        "<defs>"
+        '<linearGradient id="gLine" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="0.55" stop-color="#f43f5e"/><stop offset="1" stop-color="#d946ef"/></linearGradient>'
+        '<linearGradient id="gArea" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f43f5e" stop-opacity="0.34"/><stop offset="1" stop-color="#f43f5e" stop-opacity="0"/></linearGradient>'
+        '<linearGradient id="gBar" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.95"/><stop offset="1" stop-color="#6366f1" stop-opacity="0.55"/></linearGradient>'
+        '<linearGradient id="gRain" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.95"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0.35"/></linearGradient>'
+        "</defs>",
+    ]
     for frac in (0, 0.25, 0.5, 0.75, 1):  # grid + both axes' labels
         y = mt + ph * (1 - frac)
         parts.append(f'<line x1="{ml}" x2="{ml + pw}" y1="{y:.1f}" y2="{y:.1f}" class="grid"/>')
@@ -217,7 +256,9 @@ def line_bar_svg(dates: list[str], line: list[float | None], bars: list[float | 
         if v is None:
             continue
         h = _scale(v, 0, bmax, 0, ph)
-        parts.append(f'<rect x="{x(i) - step * 0.35:.1f}" y="{base - h:.1f}" width="{step * 0.7:.1f}" height="{h:.1f}" rx="3" class="bar"><title>{html.escape(dates[i])}: {v:.0f}</title></rect>')
+        parts.append(
+            f'<rect x="{x(i) - step * 0.35:.1f}" y="{base - h:.1f}" width="{step * 0.7:.1f}" height="{h:.1f}" rx="3" class="bar"><title>{html.escape(dates[i])}: {v:.0f}</title></rect>'
+        )
     if rain:
         rvals = [v for v in rain if v is not None and v > 0]
         rmax = max(rvals) if rvals else 1
@@ -226,7 +267,9 @@ def line_bar_svg(dates: list[str], line: list[float | None], bars: list[float | 
                 continue
             h = max(5.0, _scale(v, 0, rmax, 0, ph * 0.33))
             w = step * 0.44
-            parts.append(f'<path d="M{x(i) - w / 2:.1f},{mt:.1f} h{w:.1f} v{h - 3:.1f} q0,3 -3,3 h-{max(w - 6, 0):.1f} q-3,0 -3,-3 z" class="rain"><title>{html.escape(dates[i])}: {v:.1f} mm rain</title></path>')
+            parts.append(
+                f'<path d="M{x(i) - w / 2:.1f},{mt:.1f} h{w:.1f} v{h - 3:.1f} q0,3 -3,3 h-{max(w - 6, 0):.1f} q-3,0 -3,-3 z" class="rain"><title>{html.escape(dates[i])}: {v:.1f} mm rain</title></path>'
+            )
     seg, path = [], []
     for i, v in enumerate(line):
         if v is None:
@@ -240,13 +283,19 @@ def line_bar_svg(dates: list[str], line: list[float | None], bars: list[float | 
     for s in path:
         if len(s) > 1:
             pts = " ".join(f"{px:.1f},{py:.1f}" for px, py, _, _ in s)
-            parts.append(f'<path class="area" d="M{s[0][0]:.1f},{base:.1f} L{pts.replace(" ", " L")} L{s[-1][0]:.1f},{base:.1f} Z"/>')
+            parts.append(
+                f'<path class="area" d="M{s[0][0]:.1f},{base:.1f} L{pts.replace(" ", " L")} L{s[-1][0]:.1f},{base:.1f} Z"/>'
+            )
             parts.append(f'<polyline class="line" points="{pts}"/>')
         for px, py, d, v in s:
-            parts.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="3.4" class="dot"><title>{html.escape(d)}: {v:.1f}</title></circle>')
+            parts.append(
+                f'<circle cx="{px:.1f}" cy="{py:.1f}" r="3.4" class="dot"><title>{html.escape(d)}: {v:.1f}</title></circle>'
+            )
     every = max(1, n // 8)
     for i in range(0, n, every):
-        parts.append(f'<text x="{x(i):.1f}" y="{base + 18}" class="tick" text-anchor="middle">{html.escape(tick_fmt(dates[i]))}</text>')
+        parts.append(
+            f'<text x="{x(i):.1f}" y="{base + 18}" class="tick" text-anchor="middle">{html.escape(tick_fmt(dates[i]))}</text>'
+        )
     parts.append("</svg>")
     return "".join(parts)
 
@@ -267,19 +316,26 @@ def health_html(rows: list[dict], today: date | None = None) -> str:
     out = ['<div class="sources">']
     for r in rows:
         latest = r["latest"].strftime("%d %b %Y") if r["latest"] else "-"
-        age = "no files" if r["age_days"] is None else f'{r["age_days"]} d old &middot; normal lag {r["lag"]} d'
+        age = "no files" if r["age_days"] is None else f"{r['age_days']} d old &middot; normal lag {r['lag']} d"
         miss = len(r["holes"])
-        miss_txt = f'<span class="miss-n">{miss} missing day{"s" if miss != 1 else ""}</span>' if miss else '<span class="ok-n">no missing days</span>'
+        miss_txt = (
+            f'<span class="miss-n">{miss} missing day{"s" if miss != 1 else ""}</span>'
+            if miss
+            else '<span class="ok-n">no missing days</span>'
+        )
         out.append(
             f'<div class="src"><div class="src-top"><div><div class="src-name">{html.escape(r["name"])}</div>'
             f'<div class="muted">{html.escape(r["meaning"])}</div></div>'
             f'<span class="chip {r["status"]}">{LABEL[r["status"]]}</span></div>'
             f'<div class="src-meta"><span><b>{latest}</b> newest</span><span>{age}</span>{miss_txt}</div>'
-            f'{day_strip(r.get("dates", []), today)}</div>')
+            f"{day_strip(r.get('dates', []), today)}</div>"
+        )
     out.append("</div>")
-    out.append('<div class="legend"><span><i class="cell ok"></i>file present</span><span><i class="cell miss"></i>missing</span>'
-               '<span><i class="cell pend"></i>not yet expected</span><span><i class="cell pre"></i>before first file</span>'
-               '<span class="muted">last 30 days, oldest on the left</span></div>')
+    out.append(
+        '<div class="legend"><span><i class="cell ok"></i>file present</span><span><i class="cell miss"></i>missing</span>'
+        '<span><i class="cell pend"></i>not yet expected</span><span><i class="cell pre"></i>before first file</span>'
+        '<span class="muted">last 30 days, oldest on the left</span></div>'
+    )
     return "".join(out)
 
 
@@ -292,8 +348,10 @@ def stations_html(health: pd.DataFrame | None) -> str:
     out = ['<div class="cards">']
     for _, r in shown.iterrows():
         level = html.escape(str(r["level"]))
-        out.append(f'<div class="scard {level}"><div class="scard-top"><span class="sname">{html.escape(str(r["station"]))}</span>'
-                   f'<span class="chip {level}">{level.upper()}</span></div><p>{html.escape(str(r["reason"]))}</p></div>')
+        out.append(
+            f'<div class="scard {level}"><div class="scard-top"><span class="sname">{html.escape(str(r["station"]))}</span>'
+            f'<span class="chip {level}">{level.upper()}</span></div><p>{html.escape(str(r["reason"]))}</p></div>'
+        )
     out.append("</div>")
     return "".join(out)
 
@@ -309,14 +367,18 @@ def decoupling_html(df: pd.DataFrame | None) -> str:
         return head
     median = float(df["network_median_rho"].iloc[0])
     pct = lambda r: max(0.0, min(100.0, (float(r) + 1) / 2 * 100))  # noqa: E731
-    out = [head, '<div class="gauges">',
-           '<div class="g-head"><span>-1 moves opposite the satellite</span><span>0</span><span>+1 moves with it</span></div>']
+    out = [
+        head,
+        '<div class="gauges">',
+        '<div class="g-head"><span>-1 moves opposite the satellite</span><span>0</span><span>+1 moves with it</span></div>',
+    ]
     for _, r in pd.concat([flagged, watch]).drop_duplicates("station").iterrows():
         out.append(
             f'<div class="g-row"><div class="g-name">{html.escape(str(r["station"]))}<div class="muted">{int(r["n_days"])} days &middot; q {r["q_value"]:.2f}</div></div>'
             f'<div class="g-track"><span class="g-med" style="left:{pct(median):.1f}%" title="network median {median:.2f}"></span>'
             f'<span class="g-dot" style="left:{pct(r["rho"]):.1f}%"></span></div>'
-            f'<div class="g-val">{r["rho"]:+.2f}<div class="muted">median {median:.2f}</div></div></div>')
+            f'<div class="g-val">{r["rho"]:+.2f}<div class="muted">median {median:.2f}</div></div></div>'
+        )
     out.append("</div>")
     return "".join(out)
 
@@ -331,16 +393,34 @@ def stubble_html(daily: pd.DataFrame | None) -> str:
     rain = None
     if "precip_delhi_mm" in d.columns and d["precip_delhi_mm"].notna().any():
         rain = [None if pd.isna(v) else float(v) for v in d["precip_delhi_mm"]]
-    svg = line_bar_svg(list(d["date"]), [float(v) for v in d["pm25_delhi"]], [None if pd.isna(v) else float(v) for v in d[col]],
-                       "Delhi PM2.5 (ug/m3)", "Fire exposure index", rain=rain, threshold=PM25_STANDARD)
-    legend = ('<div class="legend chart-legend"><span><i class="sw line-sw"></i>Delhi PM2.5, daily mean (left axis, &micro;g/m&sup3;)</span>'
-              '<span><i class="sw bar-sw"></i>Fire exposure index (right axis)</span>'
-              + ('<span><i class="sw rain-sw"></i>Rain, hanging from the top (mm)</span>' if rain else "") + "</div>")
-    return legend + svg + ('<p class="muted">Delhi PM2.5 here is averaged hour by hour across stations, as the stubble test was fixed in advance. '
-                           'The daily strip at the top averages each station&rsquo;s day first, so the two can differ by a few &micro;g/m&sup3;.</p>')
+    svg = line_bar_svg(
+        list(d["date"]),
+        [float(v) for v in d["pm25_delhi"]],
+        [None if pd.isna(v) else float(v) for v in d[col]],
+        "Delhi PM2.5 (ug/m3)",
+        "Fire exposure index",
+        rain=rain,
+        threshold=PM25_STANDARD,
+    )
+    legend = (
+        '<div class="legend chart-legend"><span><i class="sw line-sw"></i>Delhi PM2.5, daily mean (left axis, &micro;g/m&sup3;)</span>'
+        '<span><i class="sw bar-sw"></i>Fire exposure index (right axis)</span>'
+        + ('<span><i class="sw rain-sw"></i>Rain, hanging from the top (mm)</span>' if rain else "")
+        + "</div>"
+    )
+    return (
+        legend
+        + svg
+        + (
+            '<p class="muted">Delhi PM2.5 here is averaged hour by hour across stations, as the stubble test was fixed in advance. '
+            "The daily strip at the top averages each station&rsquo;s day first, so the two can differ by a few &micro;g/m&sup3;.</p>"
+        )
+    )
 
 
-def hero_stats(today: date, raw_dir: Path = RAW_DIR, proc_dir: Path = PROC_DIR, health: list[dict] | None = None) -> list[tuple[str, str, str]]:
+def hero_stats(
+    today: date, raw_dir: Path = RAW_DIR, proc_dir: Path = PROC_DIR, health: list[dict] | None = None
+) -> list[tuple[str, str, str]]:
     """Four headline numbers: (value, label, sub). Every one degrades to a dash if its data is missing."""
     health = health if health is not None else all_source_health(today, raw_dir)
     ok = sum(1 for r in health if r["status"] == "ok")
@@ -359,7 +439,10 @@ def hero_stats(today: date, raw_dir: Path = RAW_DIR, proc_dir: Path = PROC_DIR, 
     daily = _read("stubble_transport_daily.csv", proc_dir)
     if daily is not None and "pm25_delhi" in daily and daily["pm25_delhi"].notna().any():
         last = daily.dropna(subset=["pm25_delhi"]).sort_values("date").iloc[-1]
-        pm, pm_sub = f'{last["pm25_delhi"]:.0f}', f'&micro;g/m&sup3; &middot; Delhi mean, {pd.Timestamp(last["date"]):%d %b}'
+        pm, pm_sub = (
+            f"{last['pm25_delhi']:.0f}",
+            f"&micro;g/m&sup3; &middot; Delhi mean, {pd.Timestamp(last['date']):%d %b}",
+        )
     stats.append((pm, "Delhi PM2.5", pm_sub))
 
     flagged, sub = "-", "station health not available"
@@ -368,7 +451,7 @@ def hero_stats(today: date, raw_dir: Path = RAW_DIR, proc_dir: Path = PROC_DIR, 
         h = _read("neighbor_station_health.csv", proc_dir)
     if h is not None and "level" in h:
         flagged = str(int((h["level"] == "flag").sum()))
-        sub = f'{int((h["level"] == "watch").sum())} on watch &middot; of {int(h["level"].isin(["ok", "watch", "flag"]).sum())} checkable'
+        sub = f"{int((h['level'] == 'watch').sum())} on watch &middot; of {int(h['level'].isin(['ok', 'watch', 'flag']).sum())} checkable"
     stats.append((flagged, "stations flagged", sub))
     return stats
 
@@ -587,12 +670,32 @@ def history_html(proc_dir: Path = PROC_DIR) -> tuple[str, str]:
     delhi = _read("historical/delhi_pm25_daily.csv", proc_dir)
     fires = _read("historical/fire_daily.csv", proc_dir)
     if all(x is None for x in (master, audit, league, qc, comp, delhi, fires)):
-        return "", ""  # the backfill has not been run on this machine: show nothing rather than a page of "not available"
+        return (
+            "",
+            "",
+        )  # the backfill has not been run on this machine: show nothing rather than a page of "not available"
     local = proc_dir.parent / "historical"
     count = lambda sub, pat: len(list((local / sub).glob(pat))) if (local / sub).exists() else 0  # noqa: E731
-    sources = [("CPCB station files, 15-minute", count("bronze/cpcb", "cpcb-air-quality-*.parquet"), 11, "One file per year, 2015 to 2025, from the CPCB data repository."),
-               ("NASA FIRMS archive", count("firms", "firms_*.csv"), 19, "October and November, Suomi NPP from 2015 and NOAA-20 from 2018."),
-               ("ERA5 history (winds, rain)", count("era5", "era5_*.nc"), 6, "925 hPa winds, boundary-layer height, temperature and hourly rain for October and November, 2015 to 2025.")]
+    sources = [
+        (
+            "CPCB station files, 15-minute",
+            count("bronze/cpcb", "cpcb-air-quality-*.parquet"),
+            11,
+            "One file per year, 2015 to 2025, from the CPCB data repository.",
+        ),
+        (
+            "NASA FIRMS archive",
+            count("firms", "firms_*.csv"),
+            19,
+            "October and November, Suomi NPP from 2015 and NOAA-20 from 2018.",
+        ),
+        (
+            "ERA5 history (winds, rain)",
+            count("era5", "era5_*.nc"),
+            6,
+            "925 hPa winds, boundary-layer height, temperature and hourly rain for October and November, 2015 to 2025.",
+        ),
+    ]
     years = sorted(int(y) for y in audit["year"].unique()) if audit is not None and not audit.empty else []
     hy = years[-1] if years else 0
     season_years = sorted({int(str(d)[:4]) for d in delhi["date"]}) if delhi is not None and not delhi.empty else []
@@ -622,7 +725,11 @@ is still drifting in the latest year or has no later data. A station can drift b
 apart from a failing sensor.</div>
 </section>"""
     rep_path = proc_dir / "historical" / "stubble_replication_summary.json"
-    replication = dh.replication_html(_read("historical/stubble_replication.csv", proc_dir), json.loads(rep_path.read_text(encoding="utf-8")) if rep_path.exists() else None, _result_2026(proc_dir))
+    replication = dh.replication_html(
+        _read("historical/stubble_replication.csv", proc_dir),
+        json.loads(rep_path.read_text(encoding="utf-8")) if rep_path.exists() else None,
+        _result_2026(proc_dir),
+    )
     seasons = f"""<section class="card" id="seasons"><h2>Delhi, ten burning seasons</h2>
 <div class="sub-h">Delhi in each burning season</div><div class="scroll">{dh.season_multiples_svg(delhi, fires, season_years)}</div>
 <div class="note">Descriptive only. These panels do not control for rain or wind, so a season with more fires and higher PM2.5 shows nothing about cause.
@@ -639,12 +746,47 @@ def _result_2026(proc_dir) -> dict | None:
 
 
 TAB_DEFS = [  # (id, label, hint, accent, icon path, section keys)
-    ("indialive", "India live", "National network", "#7fb2d6", "M12 3a7 7 0 0 1 7 7c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 7-7zM12 8v4", ["indialive"]),
-    ("india", "India history", "2015 to 2025, seasons", "#a3d2b8", "M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14", ["india", "seasons"]),
+    (
+        "indialive",
+        "India live",
+        "National network",
+        "#7fb2d6",
+        "M12 3a7 7 0 0 1 7 7c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 7-7zM12 8v4",
+        ["indialive"],
+    ),
+    (
+        "india",
+        "India history",
+        "2015 to 2025, seasons",
+        "#a3d2b8",
+        "M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14",
+        ["india", "seasons"],
+    ),
     ("overview", "NCR now", "Delhi region", "#6fbfb2", "M3 12h4l3-8 4 16 3-8h4", ["now"]),
-    ("fires", "NCR fires", "and weather", "#dfb277", "M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z", ["fires"]),
-    ("stations", "Stations", "Health, all India", "#d9897c", "M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3zM9 12l2 2 4-4", ["natstations", "natsat", "health", "sat"]),
-    ("data", "Data and pipeline", "Flow, gaps, runs", "#7fb2d6", "M4 19V5M4 19h16M8 15l3-4 3 2 5-6", ["flow", "quality", "heat", "ops"]),
+    (
+        "fires",
+        "NCR fires",
+        "and weather",
+        "#dfb277",
+        "M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z",
+        ["fires"],
+    ),
+    (
+        "stations",
+        "Stations",
+        "Health, all India",
+        "#d9897c",
+        "M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3zM9 12l2 2 4-4",
+        ["natstations", "natsat", "health", "sat"],
+    ),
+    (
+        "data",
+        "Data and pipeline",
+        "Flow, gaps, runs",
+        "#7fb2d6",
+        "M4 19V5M4 19h16M8 15l3-4 3 2 5-6",
+        ["flow", "quality", "heat", "ops"],
+    ),
 ]
 
 
@@ -653,9 +795,13 @@ def tabs_css() -> str:
     out = []
     for tid, *_ in TAB_DEFS:
         out.append(f"#t-{tid}:checked ~ #p-{tid}{{display:block}}")
-        out.append(f"#t-{tid}:checked ~ .tabbar label[for=t-{tid}]{{background:color-mix(in srgb,var(--c) 15%,transparent);border-color:color-mix(in srgb,var(--c) 42%,transparent);color:var(--fg)}}")
+        out.append(
+            f"#t-{tid}:checked ~ .tabbar label[for=t-{tid}]{{background:color-mix(in srgb,var(--c) 15%,transparent);border-color:color-mix(in srgb,var(--c) 42%,transparent);color:var(--fg)}}"
+        )
         out.append(f"#t-{tid}:checked ~ .tabbar label[for=t-{tid}] svg{{opacity:1}}")
-        out.append(f"#t-{tid}:focus-visible ~ .tabbar label[for=t-{tid}]{{outline:2px solid var(--c);outline-offset:2px}}")
+        out.append(
+            f"#t-{tid}:focus-visible ~ .tabbar label[for=t-{tid}]{{outline:2px solid var(--c);outline-offset:2px}}"
+        )
     return "\n".join(out)
 
 
@@ -663,10 +809,15 @@ def tabs_html(sections: dict[str, str]) -> str:
     """The tab bar and its panels. A tab whose sections are all empty (for example the history before the backfill has run) is left out."""
     tabs = [(t, "".join(sections.get(k, "") for k in t[5])) for t in TAB_DEFS]
     tabs = [(t, body) for t, body in tabs if body.strip()]
-    inputs = "".join(f'<input class="tabin" type="radio" name="tab" id="t-{t[0]}" aria-label="{html.escape(t[1])}"{" checked" if i == 0 else ""}>' for i, (t, _) in enumerate(tabs))
+    inputs = "".join(
+        f'<input class="tabin" type="radio" name="tab" id="t-{t[0]}" aria-label="{html.escape(t[1])}"{" checked" if i == 0 else ""}>'
+        for i, (t, _) in enumerate(tabs)
+    )
     labels = "".join(
         f'<label for="t-{t[0]}" style="--c:{t[3]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{t[4]}"/></svg>'
-        f'<span><b>{html.escape(t[1])}</b><small>{html.escape(t[2])}</small></span></label>' for t, _ in tabs)
+        f"<span><b>{html.escape(t[1])}</b><small>{html.escape(t[2])}</small></span></label>"
+        for t, _ in tabs
+    )
     panels = "".join(f'<div class="panel" id="p-{t[0]}">{body}</div>' for t, body in tabs)
     return f'<div class="tabs">{inputs}<nav class="tabbar" aria-label="Dashboard sections">{labels}</nav>{panels}</div>'
 
@@ -674,7 +825,13 @@ def tabs_html(sections: dict[str, str]) -> str:
 def render(today: date, raw_dir: Path = RAW_DIR, proc_dir: Path = PROC_DIR) -> str:
     health = all_source_health(today, raw_dir)
     bad = [r for r in health if r["status"] in ("gaps", "stale", "down", "none")]
-    banner = ("" if not bad else '<div class="banner"><b>Attention:</b> ' + html.escape(", ".join(f'{r["name"]} is {r["status"].upper()}' for r in bad)) + ".</div>")
+    banner = (
+        ""
+        if not bad
+        else '<div class="banner"><b>Attention:</b> '
+        + html.escape(", ".join(f"{r['name']} is {r['status'].upper()}" for r in bad))
+        + ".</div>"
+    )
     stubble_daily = _read("stubble_transport_daily.csv", proc_dir)
     feed = ex.latest_feed(raw_dir)
     filled = _read("pm25_hourly_filled.csv", proc_dir)
@@ -684,18 +841,40 @@ def render(today: date, raw_dir: Path = RAW_DIR, proc_dir: Path = PROC_DIR) -> s
     if fires.empty:
         fire_chart = '<p class="muted">Fire data not available.</p>'
     else:
-        fire_chart = ('<div class="legend chart-legend"><span><i class="sw line-sw"></i>Total fire radiative power, all regional detections (left axis, MW)</span>'
-                      '<span><i class="sw bar-sw"></i>Detections per day (right axis)</span></div>'
-                      + line_bar_svg(list(fires["acq_date"]), [float(v) for v in fires["frp"]], [float(v) for v in fires["fires"]], "Fire radiative power", "Detections"))
+        fire_chart = (
+            '<div class="legend chart-legend"><span><i class="sw line-sw"></i>Total fire radiative power, all regional detections (left axis, MW)</span>'
+            '<span><i class="sw bar-sw"></i>Detections per day (right axis)</span></div>'
+            + line_bar_svg(
+                list(fires["acq_date"]),
+                [float(v) for v in fires["frp"]],
+                [float(v) for v in fires["fires"]],
+                "Fire radiative power",
+                "Detections",
+            )
+        )
 
     diurnal = ex.diurnal_values(filled)
-    diurnal_chart = ("" if diurnal is None else line_bar_svg([f"-----{h:02d}:00" for h in range(24)], diurnal, None, "PM2.5 by hour", "", tick_fmt=lambda t: t[5:7]))
+    diurnal_chart = (
+        ""
+        if diurnal is None
+        else line_bar_svg(
+            [f"-----{h:02d}:00" for h in range(24)], diurnal, None, "PM2.5 by hour", "", tick_fmt=lambda t: t[5:7]
+        )
+    )
 
     sat_scatter = '<p class="muted">Satellite or PM data not available.</p>'
     aod = ex.aod_daily(raw_dir)
     if stubble_daily is not None and not aod.empty and "pm25_delhi" in stubble_daily:
         j2 = aod[aod["n"] >= 10].merge(stubble_daily[["date", "pm25_delhi"]].dropna(), on="date")
-        sat_scatter = ex.scatter_svg(list(j2["aod"]), list(j2["pm25_delhi"]), list(j2["date"]), "Network-mean satellite AOD (550 nm)", "Delhi PM2.5 (ug/m3)", width=860, height=360)
+        sat_scatter = ex.scatter_svg(
+            list(j2["aod"]),
+            list(j2["pm25_delhi"]),
+            list(j2["date"]),
+            "Network-mean satellite AOD (550 nm)",
+            "Delhi PM2.5 (ug/m3)",
+            width=860,
+            height=360,
+        )
 
     history_india, history_seasons = history_html(proc_dir)
     nat_dir = proc_dir / "national"
@@ -718,10 +897,16 @@ for longer than usual. A gap in the CPCB feed cannot be recovered from that feed
 <div class="note">Colours are the CPCB AQI category of each station&rsquo;s PM2.5 <i>sub-index</i> in the newest feed snapshot (not a concentration). Rings mark stations the health check flagged or put on watch.</div>
 </section>"""
     result_2026 = _result_2026(proc_dir)
-    test_status = ("The pre-registered test on rain-free days has now been run (below)." if result_2026
-                   else "The pre-registered test on rain-free days has not been run yet (see the counter below).")
-    test_block = (f'<div class="sub-h">The 2026 test</div>{ex.stubble_result_html(result_2026)}' if result_2026
-                  else f'<div class="sub-h">How close is the real test?</div>{ex.dry_day_counter(stubble_daily)}')
+    test_status = (
+        "The pre-registered test on rain-free days has now been run (below)."
+        if result_2026
+        else "The pre-registered test on rain-free days has not been run yet (see the counter below)."
+    )
+    test_block = (
+        f'<div class="sub-h">The 2026 test</div>{ex.stubble_result_html(result_2026)}'
+        if result_2026
+        else f'<div class="sub-h">How close is the real test?</div>{ex.dry_day_counter(stubble_daily)}'
+    )
     sec_fires = f"""<section class="card" id="fires"><h2>Delhi PM2.5, fires and weather</h2>
 <div class="sub-h">Delhi PM2.5 and regional fire exposure</div>
 <div class="scroll">{stubble_html(stubble_daily)}</div>
@@ -768,9 +953,11 @@ station <i>follows the same day-to-day pattern as its peers</i>. Treat every row
 
 {footer_html()}
 """
-    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<link rel="icon" href="{FAVICON}">'
-            f"<title>India AQI network integrity</title><style>{CSS}{tabs_css()}{theme.THEME_CSS}</style></head><body>{header}<main>{body}</main></body></html>")
+    return (
+        f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+        f'<link rel="icon" href="{FAVICON}">'
+        f"<title>India AQI network integrity</title><style>{CSS}{tabs_css()}{theme.THEME_CSS}</style></head><body>{header}<main>{body}</main></body></html>"
+    )
 
 
 def main() -> int:

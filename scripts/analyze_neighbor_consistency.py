@@ -80,7 +80,9 @@ def bearing_deg(lat1, lon1, lat2, lon2):
     return (np.degrees(np.arctan2(y, x)) + 360) % 360
 
 
-def build_neighbors(coords: pd.DataFrame, stations: list[str], radius_km=NEIGHBOR_RADIUS_KM, k=K_NEIGHBORS) -> dict[int, dict]:
+def build_neighbors(
+    coords: pd.DataFrame, stations: list[str], radius_km=NEIGHBOR_RADIUS_KM, k=K_NEIGHBORS
+) -> dict[int, dict]:
     """For each station index: its up-to-k nearest neighbours within radius_km, with distance
     and bearing (station -> neighbour). Stations without coordinates get no neighbours."""
     c = coords.drop_duplicates("station").set_index("station").reindex(stations)
@@ -99,7 +101,9 @@ def build_neighbors(coords: pd.DataFrame, stations: list[str], radius_km=NEIGHBO
     return out
 
 
-def station_wind(pm_index: pd.DatetimeIndex, coords: pd.DataFrame, stations: list[str], wind) -> tuple[np.ndarray, np.ndarray]:
+def station_wind(
+    pm_index: pd.DatetimeIndex, coords: pd.DataFrame, stations: list[str], wind
+) -> tuple[np.ndarray, np.ndarray]:
     """ERA5 wind speed (m/s) and wind-FROM direction (deg) at every station-hour; NaN where
     the wind record has no coverage."""
     t_utc = (pm_index - IST_OFFSET).to_numpy().astype("datetime64[ns]")
@@ -164,7 +168,9 @@ def predict_all(logp: np.ndarray, neighbors: dict, speed: np.ndarray, wfrom: np.
     return {"knn_median": knn, "idw_mean": idw, "upwind_median": up, "used_upwind": used}
 
 
-def offset_corrected(logp: np.ndarray, pred: np.ndarray, exclude: np.ndarray | None = None) -> tuple[np.ndarray, np.ndarray]:
+def offset_corrected(
+    logp: np.ndarray, pred: np.ndarray, exclude: np.ndarray | None = None
+) -> tuple[np.ndarray, np.ndarray]:
     """Return (prediction + per-station median offset, offsets). `exclude` (bool T x S) marks
     hours not allowed to inform the offset (used by the gap-fill backtest)."""
     resid = logp - pred
@@ -177,7 +183,9 @@ def offset_corrected(logp: np.ndarray, pred: np.ndarray, exclude: np.ndarray | N
     return pred + off[None, :], off
 
 
-def compare_predictors(logp: np.ndarray, preds: dict, speed: np.ndarray, stations: list[str]) -> tuple[pd.DataFrame, dict]:
+def compare_predictors(
+    logp: np.ndarray, preds: dict, speed: np.ndarray, stations: list[str]
+) -> tuple[pd.DataFrame, dict]:
     """MAE (log units) of each predictor overall, in calm vs windy hours, and head-to-head on
     exactly the hours where the upwind rule applied."""
     used = preds["used_upwind"]
@@ -185,14 +193,26 @@ def compare_predictors(logp: np.ndarray, preds: dict, speed: np.ndarray, station
     err = {k: np.abs(logp - v) for k, v in corrected.items()}
     common = np.isfinite(err["knn_median"]) & np.isfinite(err["idw_mean"]) & np.isfinite(err["upwind_median"])
     windy = np.nan_to_num(speed, nan=0.0) >= UPWIND_MIN_SPEED_MS
-    regimes = {"all hours": common, "calm (<1.5 m/s)": common & ~windy, "windy (>=1.5 m/s)": common & windy,
-               "hours the upwind rule applied": common & used}
+    regimes = {
+        "all hours": common,
+        "calm (<1.5 m/s)": common & ~windy,
+        "windy (>=1.5 m/s)": common & windy,
+        "hours the upwind rule applied": common & used,
+    }
     rows = []
     for name, mask in regimes.items():
         for k in err:
-            rows.append({"regime": name, "predictor": k, "n_station_hours": int(mask.sum()),
-                         "mae_log": round(float(np.nanmean(err[k][mask])), 4) if mask.any() else np.nan,
-                         "typical_pct_error": round(float(np.expm1(np.nanmean(err[k][mask])) * 100), 1) if mask.any() else np.nan})
+            rows.append(
+                {
+                    "regime": name,
+                    "predictor": k,
+                    "n_station_hours": int(mask.sum()),
+                    "mae_log": round(float(np.nanmean(err[k][mask])), 4) if mask.any() else np.nan,
+                    "typical_pct_error": round(float(np.expm1(np.nanmean(err[k][mask])) * 100), 1)
+                    if mask.any()
+                    else np.nan,
+                }
+            )
     table = pd.DataFrame(rows)
 
     # Paired head-to-head, per station, on hours the upwind rule applied.
@@ -202,9 +222,14 @@ def compare_predictors(logp: np.ndarray, preds: dict, speed: np.ndarray, station
         mj = m[:, j]
         if mj.sum() >= 12:
             diffs.append(float(np.mean(err["knn_median"][mj, j] - err["upwind_median"][mj, j])))
-    paired = {"n_stations": len(diffs), "median_improvement_log": float(np.median(diffs)) if diffs else np.nan,
-              "stations_improved": int(np.sum(np.array(diffs) > 0)) if diffs else 0,
-              "wilcoxon_p": float(stats.wilcoxon(diffs).pvalue) if len(diffs) >= 8 and np.any(np.array(diffs) != 0) else np.nan}
+    paired = {
+        "n_stations": len(diffs),
+        "median_improvement_log": float(np.median(diffs)) if diffs else np.nan,
+        "stations_improved": int(np.sum(np.array(diffs) > 0)) if diffs else 0,
+        "wilcoxon_p": float(stats.wilcoxon(diffs).pvalue)
+        if len(diffs) >= 8 and np.any(np.array(diffs) != 0)
+        else np.nan,
+    }
     return table, paired
 
 
@@ -241,8 +266,13 @@ def trend_test(y: np.ndarray) -> dict:
     n_eff = n * (1 - r1) / (1 + r1)
     z = tau / np.sqrt(2 * (2 * n + 5) / (9 * n * (n - 1)))
     z_adj = z * np.sqrt(n_eff / n)
-    return {"slope": float(slope), "p_raw": float(stats.kendalltau(x, y).pvalue), "p_norm": float(2 * stats.norm.sf(abs(z))),
-            "p_adj": float(2 * stats.norm.sf(abs(z_adj))), "r1": r1}
+    return {
+        "slope": float(slope),
+        "p_raw": float(stats.kendalltau(x, y).pvalue),
+        "p_norm": float(2 * stats.norm.sf(abs(z))),
+        "p_adj": float(2 * stats.norm.sf(abs(z_adj))),
+        "r1": r1,
+    }
 
 
 def isolation_adjusted_noise_ratio(sigma: pd.Series, mean_neighbor_km: pd.Series) -> pd.Series:
@@ -301,15 +331,28 @@ def classify_station(r: pd.Series, noisy_cut: float) -> tuple[str, str]:
         hard.append(f"sustained departure from neighbours x{int(r['anomaly_episodes'])} ({int(r['anomaly_hours'])} h)")
     if pd.notna(r["trend_log_per_day"]) and pd.notna(r["trend_q"]):
         total = r["trend_log_per_day"] * (r["trend_days"] - 1)
-        label = f"{r['trend_log_per_day']:+.3f} log/day = {np.expm1(total) * 100:+.0f}% over {int(r['trend_days'])} days"
+        label = (
+            f"{r['trend_log_per_day']:+.3f} log/day = {np.expm1(total) * 100:+.0f}% over {int(r['trend_days'])} days"
+        )
         if r["trend_q"] < FDR and abs(r["trend_log_per_day"]) >= MIN_TREND_LOG_PER_DAY:
-            (hard if abs(total) >= MIN_TOTAL_DRIFT_LOG else soft).append(f"drifting vs neighbours ({label}, q={r['trend_q']:.2f})")
+            (hard if abs(total) >= MIN_TOTAL_DRIFT_LOG else soft).append(
+                f"drifting vs neighbours ({label}, q={r['trend_q']:.2f})"
+            )
         elif r["trend_p"] < 0.05 and abs(total) >= MIN_WATCH_DRIFT_LOG:
-            soft.append(f"large apparent drift vs neighbours ({label}; p={r['trend_p']:.3f}, q={r['trend_q']:.2f}: "
-                        "not confirmed after multiple-testing correction)")
+            soft.append(
+                f"large apparent drift vs neighbours ({label}; p={r['trend_p']:.3f}, q={r['trend_q']:.2f}: "
+                "not confirmed after multiple-testing correction)"
+            )
     noisy = bool(r["noisy"]) if "noisy" in r.index else r["resid_sigma_log"] > noisy_cut
     if noisy:
-        hard.append("unusually noisy vs neighbours" + (f" (x{r['noise_ratio']:.1f} what is expected for its isolation)" if "noise_ratio" in r.index and pd.notna(r["noise_ratio"]) else ""))
+        hard.append(
+            "unusually noisy vs neighbours"
+            + (
+                f" (x{r['noise_ratio']:.1f} what is expected for its isolation)"
+                if "noise_ratio" in r.index and pd.notna(r["noise_ratio"])
+                else ""
+            )
+        )
     if hard:
         return "; ".join(hard + [f"watch: {x}" for x in soft]), "flag"
     if soft:
@@ -329,7 +372,9 @@ def station_health(pm: pd.DataFrame, pred_knn: np.ndarray, neighbors: dict | Non
         r = resid[:, j]
         n = int(np.isfinite(r).sum())
         if n < MIN_HOURS_PER_STATION:
-            rows.append({"station": station, "n_hours": n, "reason": f"insufficient hours ({n} < {MIN_HOURS_PER_STATION})"})
+            rows.append(
+                {"station": station, "n_hours": n, "reason": f"insufficient hours ({n} < {MIN_HOURS_PER_STATION})"}
+            )
             continue
         # Noise and episodes are measured around the station's OWN slow trend (robust Theil-Sen), so a
         # smooth drift is not double-counted as "noisy" or as a sustained departure -- drift has its
@@ -341,10 +386,14 @@ def station_health(pm: pd.DataFrame, pred_knn: np.ndarray, neighbors: dict | Non
         sigma = 1.4826 * np.nanmedian(np.abs(r_dt - np.nanmedian(r_dt)))
         z = r_dt / sigma if sigma > 0 else np.full_like(r, np.nan)
         rolled = pd.Series(z).rolling(ANOMALY_ROLL_HOURS, min_periods=ANOMALY_ROLL_HOURS - 2).median().to_numpy()
-        episodes = [(s, ln) for s, ln in run_lengths(np.nan_to_num(np.abs(rolled), nan=0.0) >= ANOMALY_Z) if ln >= ANOMALY_MIN_HOURS]
+        episodes = [
+            (s, ln)
+            for s, ln in run_lengths(np.nan_to_num(np.abs(rolled), nan=0.0) >= ANOMALY_Z)
+            if ln >= ANOMALY_MIN_HOURS
+        ]
         flats = flatline_runs(pm.iloc[:, j].to_numpy(float))
         for start, length in episodes + list(flats):
-            masks[start:start + length, j] = True
+            masks[start : start + length, j] = True
         daily = pd.Series(r, index=pm.index).groupby(pm.index.date).agg(["median", "count"])
         daily = daily[daily["count"] >= 12]["median"]
         slope = p = p_raw = np.nan
@@ -352,10 +401,22 @@ def station_health(pm: pd.DataFrame, pred_knn: np.ndarray, neighbors: dict | Non
         if len(daily) >= MIN_DAYS_FOR_TREND:
             tt = trend_test(daily.to_numpy())
             slope, p, p_raw = tt["slope"], tt["p_adj"], tt["p_raw"]
-        rows.append({"station": station, "n_hours": n, "site_offset_log": round(float(offsets[j]), 3), "resid_sigma_log": round(float(sigma), 3),
-                     "flatline_episodes": len(flats), "flatline_hours": int(sum(ln for _, ln in flats)),
-                     "anomaly_episodes": len(episodes), "anomaly_hours": int(sum(ln for _, ln in episodes)),
-                     "trend_log_per_day": None if np.isnan(slope) else round(slope, 4), "trend_days": n_trend_days, "trend_p_raw": p_raw, "trend_p": p})
+        rows.append(
+            {
+                "station": station,
+                "n_hours": n,
+                "site_offset_log": round(float(offsets[j]), 3),
+                "resid_sigma_log": round(float(sigma), 3),
+                "flatline_episodes": len(flats),
+                "flatline_hours": int(sum(ln for _, ln in flats)),
+                "anomaly_episodes": len(episodes),
+                "anomaly_hours": int(sum(ln for _, ln in episodes)),
+                "trend_log_per_day": None if np.isnan(slope) else round(slope, 4),
+                "trend_days": n_trend_days,
+                "trend_p_raw": p_raw,
+                "trend_p": p,
+            }
+        )
     df = pd.DataFrame(rows)
 
     have = df["trend_p"].notna()
@@ -363,27 +424,39 @@ def station_health(pm: pd.DataFrame, pred_knn: np.ndarray, neighbors: dict | Non
     if have.any():
         df.loc[have, "trend_q"] = benjamini_hochberg(df.loc[have, "trend_p"].to_numpy())
     sig = df["resid_sigma_log"].dropna()
-    noisy_cut = float(max(sig.median() + 3 * 1.4826 * np.median(np.abs(sig - sig.median())), NOISY_MIN_RATIO * sig.median())) if len(sig) >= 8 else np.inf
+    noisy_cut = (
+        float(max(sig.median() + 3 * 1.4826 * np.median(np.abs(sig - sig.median())), NOISY_MIN_RATIO * sig.median()))
+        if len(sig) >= 8
+        else np.inf
+    )
 
     if neighbors is not None:
-        by_name = {station: float(np.mean(neighbors[j]["dist"])) if len(neighbors[j]["dist"]) else np.nan
-                   for j, station in enumerate(pm.columns)}
+        by_name = {
+            station: float(np.mean(neighbors[j]["dist"])) if len(neighbors[j]["dist"]) else np.nan
+            for j, station in enumerate(pm.columns)
+        }
         df["mean_neighbor_km"] = df["station"].map(by_name)
-        df["noise_ratio"] = isolation_adjusted_noise_ratio(df.set_index("station")["resid_sigma_log"], df.set_index("station")["mean_neighbor_km"]).to_numpy()
+        df["noise_ratio"] = isolation_adjusted_noise_ratio(
+            df.set_index("station")["resid_sigma_log"], df.set_index("station")["mean_neighbor_km"]
+        ).to_numpy()
         df["noisy"] = flag_noisy(df["noise_ratio"]).to_numpy()
     evaluated = df.apply(classify_station, axis=1, noisy_cut=noisy_cut, result_type="expand")
     df["reason"], df["level"] = evaluated[0], evaluated[1]
     df["flag"] = df["level"] == "flag"
     df["watch"] = df["level"] == "watch"
     order = {"flag": 0, "watch": 1, "ok": 2, "none": 3}
-    out = df.sort_values(["level", "anomaly_hours"], key=lambda c: c.map(order) if c.name == "level" else -c.fillna(0)).reset_index(drop=True)
+    out = df.sort_values(
+        ["level", "anomaly_hours"], key=lambda c: c.map(order) if c.name == "level" else -c.fillna(0)
+    ).reset_index(drop=True)
     return (out, pd.DataFrame(masks, index=pm.index, columns=pm.columns)) if return_masks else out
 
 
 # ---------------------------------------------------------------- gap-fill backtest
 
 
-def backtest_gapfill(pm: pd.DataFrame, preds: dict, block_lengths=(3, 6, 12, 24), trials_per_length=300, seed=0) -> pd.DataFrame:
+def backtest_gapfill(
+    pm: pd.DataFrame, preds: dict, block_lengths=(3, 6, 12, 24), trials_per_length=300, seed=0
+) -> pd.DataFrame:
     """Mask a block of hours at one station, fill it three ways, and compare to the truth.
 
     neighbours:  neighbour prediction + site offset (estimated WITHOUT the masked block)
@@ -405,8 +478,12 @@ def backtest_gapfill(pm: pd.DataFrame, preds: dict, block_lengths=(3, 6, 12, 24)
             attempts += 1
             j, t0 = int(rng.integers(0, S)), int(rng.integers(24, T - L))
             blk = slice(t0, t0 + L)
-            if not (np.isfinite(values[blk, j]).all() and np.isfinite(pred[blk, j]).all() and np.isfinite(values[t0 - 1, j])
-                    and np.isfinite(values[t0 - 24:t0 + L - 24, j]).all()):
+            if not (
+                np.isfinite(values[blk, j]).all()
+                and np.isfinite(pred[blk, j]).all()
+                and np.isfinite(values[t0 - 1, j])
+                and np.isfinite(values[t0 - 24 : t0 + L - 24, j]).all()
+            ):
                 continue
             mask = np.zeros((T, S), dtype=bool)
             mask[blk, j] = True
@@ -417,12 +494,20 @@ def backtest_gapfill(pm: pd.DataFrame, preds: dict, block_lengths=(3, 6, 12, 24)
             actual = values[blk, j]
             err["neighbours"].append(np.mean(np.abs(fill - actual)))
             err["persistence"].append(np.mean(np.abs(values[t0 - 1, j] - actual)))
-            err["yesterday"].append(np.mean(np.abs(values[t0 - 24:t0 + L - 24, j] - actual)))
+            err["yesterday"].append(np.mean(np.abs(values[t0 - 24 : t0 + L - 24, j] - actual)))
             truth.append(np.mean(actual))
         for method, e in err.items():
             if e:
-                rows.append({"block_hours": L, "method": method, "n_trials": len(e), "mae_ugm3": round(float(np.mean(e)), 2),
-                             "median_abs_err_ugm3": round(float(np.median(e)), 2), "mean_truth_ugm3": round(float(np.mean(truth)), 1)})
+                rows.append(
+                    {
+                        "block_hours": L,
+                        "method": method,
+                        "n_trials": len(e),
+                        "mae_ugm3": round(float(np.mean(e)), 2),
+                        "median_abs_err_ugm3": round(float(np.median(e)), 2),
+                        "mean_truth_ugm3": round(float(np.mean(truth)), 1),
+                    }
+                )
     return pd.DataFrame(rows)
 
 
@@ -435,7 +520,11 @@ def _read_many(pattern: str) -> pd.DataFrame:
 
 
 def main() -> int:
-    openaq, wind_raw, cpcb = _read_many("openaq_hourly_*.csv"), _read_many("era5_wind_*.csv"), _read_many("cpcb_ncr_*.csv")
+    openaq, wind_raw, cpcb = (
+        _read_many("openaq_hourly_*.csv"),
+        _read_many("era5_wind_*.csv"),
+        _read_many("cpcb_ncr_*.csv"),
+    )
     if openaq.empty or wind_raw.empty or cpcb.empty:
         print("Need data/raw openaq_hourly_*, era5_wind_* and cpcb_ncr_* files.")
         return 1
@@ -445,7 +534,9 @@ def main() -> int:
     # raw values so the flatlines themselves are detected.
     pm = mask_flatlines(pm_raw)
     stations = list(pm.columns)
-    coords = cpcb.dropna(subset=["latitude", "longitude"]).drop_duplicates("station", keep="last")[["station", "latitude", "longitude"]]
+    coords = cpcb.dropna(subset=["latitude", "longitude"]).drop_duplicates("station", keep="last")[
+        ["station", "latitude", "longitude"]
+    ]
     wind = build_wind_field(wind_raw)
 
     neighbors = build_neighbors(coords, stations)
@@ -454,19 +545,25 @@ def main() -> int:
     logp = np.log(pm.to_numpy(float))
     preds = predict_all(logp, neighbors, speed, wfrom)
 
-    print(f"{len(stations)} stations, {len(pm)} hours ({pm.index.min():%Y-%m-%d}..{pm.index.max():%Y-%m-%d}); "
-          f"{n_with} have >= {MIN_NEIGHBORS} neighbours within {NEIGHBOR_RADIUS_KM:.0f} km; "
-          f"upwind rule applied in {preds['used_upwind'].mean() * 100:.1f}% of station-hours")
+    print(
+        f"{len(stations)} stations, {len(pm)} hours ({pm.index.min():%Y-%m-%d}..{pm.index.max():%Y-%m-%d}); "
+        f"{n_with} have >= {MIN_NEIGHBORS} neighbours within {NEIGHBOR_RADIUS_KM:.0f} km; "
+        f"upwind rule applied in {preds['used_upwind'].mean() * 100:.1f}% of station-hours"
+    )
 
     table, paired = compare_predictors(logp, preds, speed, stations)
     print("\n== 1. Does wind-conditioning help? (MAE in log units; lower is better) ==")
     print(table.pivot(index="regime", columns="predictor", values="mae_log").round(3).to_string())
-    print(f"Head-to-head on hours the upwind rule applied, per station (n={paired['n_stations']}): "
-          f"median improvement over all-neighbours = {paired['median_improvement_log']:+.4f} log; "
-          f"{paired['stations_improved']}/{paired['n_stations']} stations improved; Wilcoxon p = {paired['wilcoxon_p']:.3f}")
+    print(
+        f"Head-to-head on hours the upwind rule applied, per station (n={paired['n_stations']}): "
+        f"median improvement over all-neighbours = {paired['median_improvement_log']:+.4f} log; "
+        f"{paired['stations_improved']}/{paired['n_stations']} stations improved; Wilcoxon p = {paired['wilcoxon_p']:.3f}"
+    )
 
     health = station_health(pm_raw, preds["knn_median"], neighbors)
-    print(f"\n== 2. Station health (flagged {int(health['flag'].sum())}, watch {int(health['watch'].sum())}, of {len(health)}) ==")
+    print(
+        f"\n== 2. Station health (flagged {int(health['flag'].sum())}, watch {int(health['watch'].sum())}, of {len(health)}) =="
+    )
     cols = ["station", "n_hours", "flatline_hours", "anomaly_hours", "trend_log_per_day", "trend_q", "reason"]
     print(health[health["flag"]][cols].head(15).to_string(index=False))
     print(f"\n   ... plus {int(health['watch'].sum())} on watch (drift only, below the magnitude bar):")

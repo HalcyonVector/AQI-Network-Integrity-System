@@ -69,7 +69,15 @@ def test_fetch_fires_returns_empty_df_when_no_detections(logger, monkeypatch):
 
 
 def _det(source="VIIRS_NOAA20_NRT", lat=30.1, lon=75.2, date="2026-10-05", time="0835", frp=5.0):
-    return {"source": source, "latitude": lat, "longitude": lon, "acq_date": date, "acq_time": time, "confidence": "n", "frp": frp}
+    return {
+        "source": source,
+        "latitude": lat,
+        "longitude": lon,
+        "acq_date": date,
+        "acq_time": time,
+        "confidence": "n",
+        "frp": frp,
+    }
 
 
 def test_build_url_with_and_without_start_date():

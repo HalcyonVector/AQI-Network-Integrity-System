@@ -59,7 +59,9 @@ def convert(feed: pd.DataFrame) -> pd.DataFrame:
         g["censored"] = is_censored(g["subindex"].to_numpy())
         frames.append(g)
     if not frames:
-        return pd.DataFrame(columns=["station", "hour_ist", "pollutant", "subindex", "concentration", "unit", "statistic", "censored"])
+        return pd.DataFrame(
+            columns=["station", "hour_ist", "pollutant", "subindex", "concentration", "unit", "statistic", "censored"]
+        )
     out = pd.concat(frames, ignore_index=True)
     out = out.drop_duplicates(["station", "hour_ist", "pollutant"], keep="last")
     return out.sort_values(["station", "hour_ist", "pollutant"]).reset_index(drop=True)
@@ -74,8 +76,10 @@ def main() -> int:
     out = convert(feed)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     out.to_csv(OUT_DIR / "feed_concentrations.csv", index=False)
-    print(f"{len(out)} converted readings | {out['station'].nunique()} stations | "
-          f"{out['hour_ist'].min():%Y-%m-%d} .. {out['hour_ist'].max():%Y-%m-%d} | censored: {int(out['censored'].sum())}")
+    print(
+        f"{len(out)} converted readings | {out['station'].nunique()} stations | "
+        f"{out['hour_ist'].min():%Y-%m-%d} .. {out['hour_ist'].max():%Y-%m-%d} | censored: {int(out['censored'].sum())}"
+    )
     print(out.groupby("pollutant")["concentration"].describe()[["count", "50%", "max"]].round(1).to_string())
     return 0
 

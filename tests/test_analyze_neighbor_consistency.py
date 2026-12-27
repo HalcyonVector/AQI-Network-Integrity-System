@@ -55,7 +55,9 @@ def test_bearing_cardinal_directions():
 
 
 def test_build_neighbors_limits_k_excludes_self_and_respects_radius():
-    coords = pd.DataFrame({"station": ["A", "B", "C", "D"], "latitude": [28.5, 28.51, 28.52, 31.0], "longitude": [77.1, 77.1, 77.1, 77.1]})
+    coords = pd.DataFrame(
+        {"station": ["A", "B", "C", "D"], "latitude": [28.5, 28.51, 28.52, 31.0], "longitude": [77.1, 77.1, 77.1, 77.1]}
+    )
     nb = nc.build_neighbors(coords, ["A", "B", "C", "D"], radius_km=25, k=1)
     assert list(nb[0]["idx"]) == [1]  # A's single nearest neighbour is B, not itself
     nb = nc.build_neighbors(coords, ["A", "B", "C", "D"], radius_km=25, k=6)
@@ -104,11 +106,13 @@ def test_too_few_neighbours_gives_nan_not_a_guess():
 def _line_up(values_west, values_east):
     """A centre station with 2 neighbours due west and 2 due east, ~2 km out."""
     names = ["C", "W1", "W2", "E1", "E2"]
-    coords = pd.DataFrame({
-        "station": names,
-        "latitude": [28.6] * 5,
-        "longitude": [77.2, 77.18, 77.17, 77.22, 77.23],
-    })
+    coords = pd.DataFrame(
+        {
+            "station": names,
+            "latitude": [28.6] * 5,
+            "longitude": [77.2, 77.18, 77.17, 77.22, 77.23],
+        }
+    )
     T = 3
     logp = np.zeros((T, 5))
     logp[:, 1:3] = values_west
@@ -176,10 +180,20 @@ def test_offset_correction_removes_persistent_site_offset_and_honours_exclusions
 def test_pm_matrix_fills_hour_gaps_and_drops_implausible_values():
     rows = [
         {"hour_start_ist": "2026-10-05T00:00:00+05:30", "station": "A", "parameter": "pm25", "value": 50.0},
-        {"hour_start_ist": "2026-10-05T03:00:00+05:30", "station": "A", "parameter": "pm25", "value": 99999.0},  # glitch
+        {
+            "hour_start_ist": "2026-10-05T03:00:00+05:30",
+            "station": "A",
+            "parameter": "pm25",
+            "value": 99999.0,
+        },  # glitch
         {"hour_start_ist": "2026-10-05T04:00:00+05:30", "station": "A", "parameter": "pm25", "value": -3.0},  # negative
         {"hour_start_ist": "2026-10-05T05:00:00+05:30", "station": "A", "parameter": "pm25", "value": 60.0},
-        {"hour_start_ist": "2026-10-05T05:00:00+05:30", "station": "A", "parameter": "pm10", "value": 500.0},  # other parameter
+        {
+            "hour_start_ist": "2026-10-05T05:00:00+05:30",
+            "station": "A",
+            "parameter": "pm10",
+            "value": 500.0,
+        },  # other parameter
     ]
     m = nc.pm_matrix(pd.DataFrame(rows))
     assert len(m) == 6  # complete hourly grid 00:00..05:00
@@ -329,6 +343,8 @@ def test_large_drift_is_a_flag_but_moderate_significant_drift_is_only_a_watch():
     h = _health(moderate, coords)
     assert h.loc["S13", "watch"] and not h.loc["S13", "flag"]
     assert h.loc["S13", "reason"].startswith("watch:")
+
+
 def test_statistically_significant_but_tiny_drift_is_not_flagged():
     # Regression: a -0.003 log/day trend (q = 0.05) was flagged on a clean network.
     pm, coords = make_network(n_side=4, seed=0)
@@ -354,14 +370,22 @@ def test_trend_test_finds_a_real_trend_and_adjusts_for_autocorrelation():
     assert r["slope"] > 0.05 and r["p_adj"] < 0.01
 
 
-
-
 # ---------------------------------------------------------------- classification tiers
 
 
 def _row(**kw):
-    base = {"resid_sigma_log": 0.1, "flatline_episodes": 0, "flatline_hours": 0, "anomaly_episodes": 0, "anomaly_hours": 0,
-            "trend_log_per_day": 0.0, "trend_days": 17, "trend_p": 0.5, "trend_q": 0.9, "reason": ""}
+    base = {
+        "resid_sigma_log": 0.1,
+        "flatline_episodes": 0,
+        "flatline_hours": 0,
+        "anomaly_episodes": 0,
+        "anomaly_hours": 0,
+        "trend_log_per_day": 0.0,
+        "trend_days": 17,
+        "trend_p": 0.5,
+        "trend_q": 0.9,
+        "reason": "",
+    }
     base.update(kw)
     return pd.Series(base)
 
@@ -406,7 +430,8 @@ def test_classify_does_not_watch_a_small_drift_even_if_individually_significant(
 
 def test_classify_flag_text_carries_any_watch_notes_too():
     reason, level = nc.classify_station(
-        _row(flatline_episodes=1, flatline_hours=8, trend_log_per_day=-0.064, trend_p=0.009, trend_q=0.5), noisy_cut=0.3)
+        _row(flatline_episodes=1, flatline_hours=8, trend_log_per_day=-0.064, trend_p=0.009, trend_q=0.5), noisy_cut=0.3
+    )
     assert level == "flag" and "flatline" in reason and "watch: large apparent drift" in reason
 
 

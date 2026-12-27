@@ -47,7 +47,9 @@ def test_inverse_is_monotone_and_censors_the_ceiling():
     conc = au.concentration_from_subindex("PM2.5", idx)
     assert np.all(np.diff(conc) > 0)
     assert list(au.is_censored([499.0, 500.0, 520.0])) == [False, True, True]
-    assert au.concentration_from_subindex("PM2.5", 800) == au.concentration_from_subindex("PM2.5", 500)  # clamped: a lower bound
+    assert au.concentration_from_subindex("PM2.5", 800) == au.concentration_from_subindex(
+        "PM2.5", 500
+    )  # clamped: a lower bound
 
 
 def test_every_feed_pollutant_has_a_statistic_and_unit():
@@ -59,7 +61,9 @@ def test_every_feed_pollutant_has_a_statistic_and_unit():
 
 
 def test_trailing_stat_requires_enough_valid_hours():
-    h = pd.DataFrame({"A": np.r_[np.full(10, np.nan), np.full(20, 10.0)]}, index=pd.date_range("2026-10-01", periods=30, freq="h"))
+    h = pd.DataFrame(
+        {"A": np.r_[np.full(10, np.nan), np.full(20, 10.0)]}, index=pd.date_range("2026-10-01", periods=30, freq="h")
+    )
     m24 = vf.trailing_stat(h, "mean24")["A"]
     assert m24.iloc[:25].isna().all()  # fewer than 16 valid hours in the window
     assert m24.iloc[26] == pytest.approx(10.0)  # 16+ valid hours: defined
@@ -78,7 +82,14 @@ def test_max8_takes_the_peak_of_the_rolling_eight_hour_mean():
 
 def _openaq(station, parameter, value, hours=40):
     ts = pd.date_range("2026-10-01", periods=hours, freq="h")
-    return pd.DataFrame({"hour_start_ist": [t.strftime("%Y-%m-%dT%H:%M:%S+05:30") for t in ts], "station": station, "parameter": parameter, "value": value})
+    return pd.DataFrame(
+        {
+            "hour_start_ist": [t.strftime("%Y-%m-%dT%H:%M:%S+05:30") for t in ts],
+            "station": station,
+            "parameter": parameter,
+            "value": value,
+        }
+    )
 
 
 def _feed(station, hour, **cols):
@@ -102,12 +113,16 @@ def test_compare_recognises_a_feed_that_carries_raw_concentrations():
 def test_compare_skips_readings_openaq_cannot_reproduce():
     oq = _openaq("A", "pm25", 45.0, hours=10)  # too short for a 24 h mean
     assert vf.compare(_feed("A", "2026-10-01 09:00", **{"PM2.5": 75.0}), oq).empty
-    assert vf.compare(_feed("Z", "2026-10-02 12:00", **{"PM2.5": 75.0}), _openaq("A", "pm25", 45.0)).empty  # unknown station
+    assert vf.compare(
+        _feed("Z", "2026-10-02 12:00", **{"PM2.5": 75.0}), _openaq("A", "pm25", 45.0)
+    ).empty  # unknown station
 
 
 def test_inversion_error_is_tiny_when_the_feed_really_is_a_sub_index():
     oq = _openaq("A", "pm25", 45.0, hours=72)  # long enough that every feed hour below has a full 24 h behind it
-    feed = pd.concat([_feed("A", f"2026-10-02 {h:02d}:00", **{"PM2.5": au.sub_index("PM2.5", 45.0)}) for h in (6, 12, 18)] * 4)
+    feed = pd.concat(
+        [_feed("A", f"2026-10-02 {h:02d}:00", **{"PM2.5": au.sub_index("PM2.5", 45.0)}) for h in (6, 12, 18)] * 4
+    )
     inv = vf.inversion_error(vf.compare(feed.reset_index(drop=True), oq))
     assert len(inv) == 1 and inv.iloc[0]["median_rel_err_pct"] < 0.1
 
@@ -116,8 +131,16 @@ def test_inversion_error_is_tiny_when_the_feed_really_is_a_sub_index():
 
 
 def _wide(**cols):
-    base = {"station": " ITO, Delhi - CPCB ", "last_update": "05-10-2026 12:00:00", "PM2.5": 75.0, "PM10": 121.0, "NO2": 50.0,
-            "SO2": 10.0, "OZONE": 40.0, "CO": 50.0}
+    base = {
+        "station": " ITO, Delhi - CPCB ",
+        "last_update": "05-10-2026 12:00:00",
+        "PM2.5": 75.0,
+        "PM10": 121.0,
+        "NO2": 50.0,
+        "SO2": 10.0,
+        "OZONE": 40.0,
+        "CO": 50.0,
+    }
     base.update(cols)
     return pd.DataFrame([base])
 

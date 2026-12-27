@@ -10,11 +10,16 @@ import dashboard_extras as ex  # noqa: E402
 
 
 def _feed():
-    return pd.DataFrame({
-        "station": ["A <b>", "B", "C"], "city": ["Delhi", "Delhi", "Noida"],
-        "latitude": [28.6, 28.7, 28.5], "longitude": [77.1, 77.2, 77.4],
-        "PM2.5": [40.0, 180.0, None], "PM10": [60.0, 200.0, 90.0],
-    })
+    return pd.DataFrame(
+        {
+            "station": ["A <b>", "B", "C"],
+            "city": ["Delhi", "Delhi", "Noida"],
+            "latitude": [28.6, 28.7, 28.5],
+            "longitude": [77.1, 77.2, 77.4],
+            "PM2.5": [40.0, 180.0, None],
+            "PM10": [60.0, 200.0, 90.0],
+        }
+    )
 
 
 def test_band_boundaries():
@@ -45,7 +50,14 @@ def _filled():
     for st, off in (("S1", 0.0), ("S2", 30.0)):
         for i, h in enumerate(hours):
             src = "observed" if i < 40 else "unfilled"
-            rows.append({"hour_start_ist": str(h), "station": st, "pm25_final": (50 + off) if src == "observed" else None, "source": src})
+            rows.append(
+                {
+                    "hour_start_ist": str(h),
+                    "station": st,
+                    "pm25_final": (50 + off) if src == "observed" else None,
+                    "source": src,
+                }
+            )
     return pd.DataFrame(rows)
 
 
@@ -73,11 +85,14 @@ def test_scatter_needs_enough_points():
 
 
 def test_dry_day_counter_uses_analysis_window_when_present():
-    d = pd.DataFrame({
-        "pm25_delhi": [10.0] * 6, "hit_frp_925": [1.0] * 6,
-        "washout": [False, False, True, False, False, False],
-        "in_analysis_window": [False, True, True, True, True, True],
-    })
+    d = pd.DataFrame(
+        {
+            "pm25_delhi": [10.0] * 6,
+            "hit_frp_925": [1.0] * 6,
+            "washout": [False, False, True, False, False, False],
+            "in_analysis_window": [False, True, True, True, True, True],
+        }
+    )
     out = ex.dry_day_counter(d)
     assert "4 / 20" in out  # excludes the out-of-window day and the wet day
     assert "16 more" in out
@@ -92,9 +107,11 @@ def test_countdown_states():
 
 
 def test_parse_run_log_and_html(tmp_path):
-    log = ("2026-10-16 12:00:01 Starting CPCB fetch\n2026-10-16 12:01:00 fetch_aod.py exited with code 1\n"
-           "2026-10-16 12:20:00 Committed and pushed\n2026-10-16 19:00:00 Starting CPCB fetch\n2026-10-16 19:10:00 Committed and pushed\n"
-           "2026-10-17 12:00:00 Starting CPCB fetch\n")
+    log = (
+        "2026-10-16 12:00:01 Starting CPCB fetch\n2026-10-16 12:01:00 fetch_aod.py exited with code 1\n"
+        "2026-10-16 12:20:00 Committed and pushed\n2026-10-16 19:00:00 Starting CPCB fetch\n2026-10-16 19:10:00 Committed and pushed\n"
+        "2026-10-17 12:00:00 Starting CPCB fetch\n"
+    )
     runs = ex.parse_run_log(log)
     assert [r["failed"] for r in runs] == [["fetch_aod"], [], []]
     assert runs[1]["committed"] and not runs[2]["committed"]
@@ -105,8 +122,10 @@ def test_parse_run_log_and_html(tmp_path):
 
 
 def test_parse_run_log_new_wording_and_push_failure():
-    log = ("2026-11-04 12:46:14 Starting fetch_cpcb\n2026-11-04 12:52:07 Committed and pushed (fetches and analyses)\n"
-           "2026-11-04 22:57:08 Starting fetch_cpcb\n2026-11-04 23:02:01 PUSH FAILED (fetches and analyses): commit left local\n")
+    log = (
+        "2026-11-04 12:46:14 Starting fetch_cpcb\n2026-11-04 12:52:07 Committed and pushed (fetches and analyses)\n"
+        "2026-11-04 22:57:08 Starting fetch_cpcb\n2026-11-04 23:02:01 PUSH FAILED (fetches and analyses): commit left local\n"
+    )
     runs = ex.parse_run_log(log)
     assert len(runs) == 2 and runs[0]["committed"] and runs[1]["failed"] == ["push"]
 

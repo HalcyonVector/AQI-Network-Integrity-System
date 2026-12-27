@@ -177,7 +177,14 @@ def test_delhi_daily_requires_enough_hours_and_only_delhi_stations():
         rows.append({"hour_start_ist": ts, "station": "N1", "parameter": "pm25", "value": 900.0})  # Noida: excluded
         rows.append({"hour_start_ist": ts, "station": "D1", "parameter": "wind_speed", "value": 2.0})
     for hour in range(6):  # a second day with only 6 hours -> dropped
-        rows.append({"hour_start_ist": f"2026-10-06T{hour:02d}:00:00+05:30", "station": "D1", "parameter": "pm25", "value": 50.0})
+        rows.append(
+            {
+                "hour_start_ist": f"2026-10-06T{hour:02d}:00:00+05:30",
+                "station": "D1",
+                "parameter": "pm25",
+                "value": 50.0,
+            }
+        )
     out = ast_.delhi_daily_pm_and_wind(pd.DataFrame(rows), {"D1": "Delhi", "N1": "Noida"})
     assert list(out["date"]) == ["2026-10-05"]
     assert out.iloc[0]["pm25_delhi"] == 100.0 and out.iloc[0]["wind_delhi"] == 2.0

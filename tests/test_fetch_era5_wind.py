@@ -155,7 +155,12 @@ def _single_level_ds():
             "blh": (["valid_time", "latitude", "longitude"], np.full(shape, 850.0)),
             "t2m": (["valid_time", "latitude", "longitude"], np.full(shape, 300.0)),
         },
-        coords={"valid_time": times, "expver": ("valid_time", ["0005", "0005"]), "latitude": [28.5, 28.75], "longitude": [77.0, 77.25]},
+        coords={
+            "valid_time": times,
+            "expver": ("valid_time", ["0005", "0005"]),
+            "latitude": [28.5, 28.75],
+            "longitude": [77.0, 77.25],
+        },
     )
 
 

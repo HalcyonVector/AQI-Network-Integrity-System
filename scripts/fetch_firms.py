@@ -102,7 +102,13 @@ def fetch_one_source(
             resp.raise_for_status()
             break
         except requests.RequestException as exc:
-            logger.warning("Request failed for %s (attempt %d/%d): %s", source, attempt, MAX_RETRIES, str(exc).replace(map_key, "REDACTED"))
+            logger.warning(
+                "Request failed for %s (attempt %d/%d): %s",
+                source,
+                attempt,
+                MAX_RETRIES,
+                str(exc).replace(map_key, "REDACTED"),
+            )
             if attempt == MAX_RETRIES:
                 logger.error("Giving up on %s after %d attempts.", source, MAX_RETRIES)
                 raise
@@ -120,7 +126,9 @@ def fetch_one_source(
 
     missing = EXPECTED_COLUMNS - set(df.columns)
     if missing:
-        logger.error("FIRMS response for %s is missing expected columns: %s (got: %s)", source, missing, df.columns.tolist())
+        logger.error(
+            "FIRMS response for %s is missing expected columns: %s (got: %s)", source, missing, df.columns.tolist()
+        )
         raise ValueError(f"Unexpected FIRMS schema for {source}, missing columns: {missing}")
 
     logger.info("Fetched %d fire detections from %s", len(df), source)
@@ -207,7 +215,9 @@ def main() -> int:
 
     map_key = os.environ.get("FIRMS_MAP_KEY")
     if not map_key:
-        logger.error("FIRMS_MAP_KEY not set. Get a free key at https://firms.modaps.eosdis.nasa.gov/api/map_key/ and add it to .env.")
+        logger.error(
+            "FIRMS_MAP_KEY not set. Get a free key at https://firms.modaps.eosdis.nasa.gov/api/map_key/ and add it to .env."
+        )
         return 1
 
     if bool(args.start) != bool(args.end):

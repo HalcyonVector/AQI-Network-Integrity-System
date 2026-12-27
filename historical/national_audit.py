@@ -15,6 +15,7 @@ Outputs (small, tracked), in data/processed/historical/:
     python historical/national_audit.py
     python historical/national_audit.py --years 2024 2025
 """
+
 import argparse
 import re
 import sys
@@ -102,45 +103,84 @@ def city_league(station_year: pd.DataFrame, master: pd.DataFrame) -> pd.DataFram
     rows = []
     for (city, state, year), g in df.groupby(["city", "state", "year"]):
         audited = g[g["level"].isin(["ok", "watch", "flag"])]
-        rows.append({
-            "city": city, "state": state, "year": year, "stations": len(g), "stations_audited": len(audited),
-            "failing_share": float(audited["failing_share"].mean()) if len(audited) else np.nan,
-            "failing_day_share": (float(audited["failing_days"].sum() / audited["reporting_days"].sum())
-                                  if "failing_days" in audited and audited["reporting_days"].fillna(0).sum() > 0 else np.nan),
-            "flagged": int((g["level"] == "flag").sum()),
-            "drifting": int(g["drifting"].sum()),
-            "outage_share": float(1 - g["n_hours"].sum() / g["hours_in_year"].sum()) if g["hours_in_year"].sum() else np.nan,
-        })
+        rows.append(
+            {
+                "city": city,
+                "state": state,
+                "year": year,
+                "stations": len(g),
+                "stations_audited": len(audited),
+                "failing_share": float(audited["failing_share"].mean()) if len(audited) else np.nan,
+                "failing_day_share": (
+                    float(audited["failing_days"].sum() / audited["reporting_days"].sum())
+                    if "failing_days" in audited and audited["reporting_days"].fillna(0).sum() > 0
+                    else np.nan
+                ),
+                "flagged": int((g["level"] == "flag").sum()),
+                "drifting": int(g["drifting"].sum()),
+                "outage_share": float(1 - g["n_hours"].sum() / g["hours_in_year"].sum())
+                if g["hours_in_year"].sum()
+                else np.nan,
+            }
+        )
     return pd.DataFrame(rows).sort_values(["year", "failing_share"], ascending=[True, False])
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--years", type=int, nargs="+")
-    ap.add_argument("--league-only", action="store_true", help="rebuild city_league.csv from the existing station_year_audit.csv")
+    ap.add_argument(
+        "--league-only", action="store_true", help="rebuild city_league.csv from the existing station_year_audit.csv"
+    )
     args = ap.parse_args()
     master = pd.read_csv(MASTER)
     if args.league_only:
         city_league(pd.read_csv(OUT / "station_year_audit.csv"), master).to_csv(OUT / "city_league.csv", index=False)
         print("-> city_league.csv")
         return 0
-    coords = master.dropna(subset=["cpcb_id", "latitude"]).rename(columns={"cpcb_id": "station"})[["station", "latitude", "longitude"]]
-    years = args.years or sorted(int(re.search(r"(\d{4})\.parquet$", f.name).group(1)) for f in SILVER.glob("pm_hourly_*.parquet"))
+    coords = master.dropna(subset=["cpcb_id", "latitude"]).rename(columns={"cpcb_id": "station"})[
+        ["station", "latitude", "longitude"]
+    ]
+    years = args.years or sorted(
+        int(re.search(r"(\d{4})\.parquet$", f.name).group(1)) for f in SILVER.glob("pm_hourly_*.parquet")
+    )
     out_path = OUT / "station_year_audit.csv"
     parts = []
     for y in years:
-        silver = pd.read_parquet(SILVER / f"pm_hourly_{y}.parquet", columns=["station_id", "hour_start_ist", "pm25"]).dropna(subset=["pm25"])
+        silver = pd.read_parquet(
+            SILVER / f"pm_hourly_{y}.parquet", columns=["station_id", "hour_start_ist", "pm25"]
+        ).dropna(subset=["pm25"])
         h = audit_year(pm_matrix(silver, y), coords, with_days=True)
         h = h.rename(columns={"station": "station_id"})
         h["year"] = y
         h["failing_share"] = failing_share(h)
         h["drifting"] = h["reason"].fillna("").str.contains("drifting vs neighbours")
         parts.append(h)
-        print(f"{y}: {len(h)} stations audited; flag {int((h['level'] == 'flag').sum())}, watch {int((h['level'] == 'watch').sum())}, "
-              f"ok {int((h['level'] == 'ok').sum())}, no neighbours/too few hours {int((h['level'] == 'none').sum())}", flush=True)
+        print(
+            f"{y}: {len(h)} stations audited; flag {int((h['level'] == 'flag').sum())}, watch {int((h['level'] == 'watch').sum())}, "
+            f"ok {int((h['level'] == 'ok').sum())}, no neighbours/too few hours {int((h['level'] == 'none').sum())}",
+            flush=True,
+        )
     new = pd.concat(parts, ignore_index=True)
-    cols = ["station_id", "year", "n_hours", "hours_in_year", "reporting_days", "failing_days", "level", "failing_share", "flatline_hours", "anomaly_hours", "trend_log_per_day",
-            "trend_q", "trend_days", "drifting", "resid_sigma_log", "mean_neighbor_km", "reason"]
+    cols = [
+        "station_id",
+        "year",
+        "n_hours",
+        "hours_in_year",
+        "reporting_days",
+        "failing_days",
+        "level",
+        "failing_share",
+        "flatline_hours",
+        "anomaly_hours",
+        "trend_log_per_day",
+        "trend_q",
+        "trend_days",
+        "drifting",
+        "resid_sigma_log",
+        "mean_neighbor_km",
+        "reason",
+    ]
     new = new[[c for c in cols if c in new.columns]]
     if out_path.exists():  # keep years from earlier runs
         old = pd.read_csv(out_path)

@@ -14,6 +14,7 @@ conversion in scripts/aqi_units.py only applies to the data.gov.in feed).
     python historical/build_silver.py
     python historical/build_silver.py --years 2019 2020
 """
+
 import argparse
 import re
 import sys
@@ -83,13 +84,18 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--years", type=int, nargs="+")
     args = ap.parse_args()
-    years = args.years or sorted(int(re.search(r"(\d{4})\.parquet$", f.name).group(1)) for f in BRONZE.glob("cpcb-air-quality-*.parquet"))
+    years = args.years or sorted(
+        int(re.search(r"(\d{4})\.parquet$", f.name).group(1)) for f in BRONZE.glob("cpcb-air-quality-*.parquet")
+    )
     rows = []
     for y in years:
         row = build_year(y)
         rows.append(row)
-        print(f"{y}: {row['hours_clean']:,} clean PM2.5 station-hours at {row['stations']} stations "
-              f"(removed {row['removed_range']:,} out of range, {row['removed_flatline']:,} flatlined)", flush=True)
+        print(
+            f"{y}: {row['hours_clean']:,} clean PM2.5 station-hours at {row['stations']} stations "
+            f"(removed {row['removed_range']:,} out of range, {row['removed_flatline']:,} flatlined)",
+            flush=True,
+        )
     new = pd.DataFrame(rows)
     if SUMMARY.exists():  # keep other years from earlier runs
         old = pd.read_csv(SUMMARY)

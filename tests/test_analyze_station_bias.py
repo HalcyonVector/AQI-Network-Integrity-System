@@ -99,7 +99,9 @@ def test_trend_is_withheld_without_enough_history():
 def test_ground_window_daily_averages_the_satellite_window_only():
     rows = []
     for hour, val in [(8, 999.0), (10, 10.0), (11, 20.0), (12, 30.0), (14, 40.0), (16, 999.0)]:
-        rows.append({"hour_start_ist": f"2026-10-05T{hour:02d}:00:00+05:30", "station": "A", "parameter": "pm25", "value": val})
+        rows.append(
+            {"hour_start_ist": f"2026-10-05T{hour:02d}:00:00+05:30", "station": "A", "parameter": "pm25", "value": val}
+        )
     rows.append({"hour_start_ist": "2026-10-05T11:00:00+05:30", "station": "A", "parameter": "pm10", "value": 5000.0})
     out = asb.ground_window_daily(pd.DataFrame(rows))
     assert len(out) == 1
@@ -108,12 +110,17 @@ def test_ground_window_daily_averages_the_satellite_window_only():
 
 
 def test_ground_window_daily_drops_days_with_too_few_hours():
-    rows = [{"hour_start_ist": f"2026-10-05T{h:02d}:00:00+05:30", "station": "A", "parameter": "pm25", "value": 50.0} for h in (10, 11)]
+    rows = [
+        {"hour_start_ist": f"2026-10-05T{h:02d}:00:00+05:30", "station": "A", "parameter": "pm25", "value": 50.0}
+        for h in (10, 11)
+    ]
     assert asb.ground_window_daily(pd.DataFrame(rows)).empty
 
 
 def test_join_satellite_drops_masked_and_nonpositive_rows():
-    ground = pd.DataFrame({"station": ["A", "B", "C", "D"], "date": ["d"] * 4, "pm25": [50.0, 60.0, 70.0, 0.0], "n_hours": [5] * 4})
+    ground = pd.DataFrame(
+        {"station": ["A", "B", "C", "D"], "date": ["d"] * 4, "pm25": [50.0, 60.0, 70.0, 0.0], "n_hours": [5] * 4}
+    )
     aod = pd.DataFrame({"station": ["A", "B", "C", "D"], "date": ["d"] * 4, "aod_055": [0.5, np.nan, -0.1, 0.4]})
     out = asb.join_satellite(ground, aod)
     assert list(out["station"]) == ["A"]  # B masked (NaN), C negative AOD, D zero PM

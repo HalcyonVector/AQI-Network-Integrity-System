@@ -195,6 +195,7 @@ def write_date_file(df: pd.DataFrame, logger: logging.Logger) -> Path:
     logger.info("Wrote %d rows to %s", len(df), out_path.name)
     return out_path
 
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--date", help="YYYY-MM-DD; default: re-process the trailing window of recent dates")

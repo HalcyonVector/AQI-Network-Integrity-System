@@ -70,7 +70,9 @@ def test_stations_without_a_distance_are_judged_against_the_median():
 
 def test_flag_noisy_requires_a_practically_large_ratio_not_just_a_statistical_outlier():
     # A perfectly uniform network has MAD ~ 0, so any tiny deviation is a "statistical outlier".
-    ratio = pd.Series(np.r_[np.full(30, 1.0), 1.12], index=[f"S{i}" for i in range(31)])  # 12% above: not worth flagging
+    ratio = pd.Series(
+        np.r_[np.full(30, 1.0), 1.12], index=[f"S{i}" for i in range(31)]
+    )  # 12% above: not worth flagging
     assert not nc.flag_noisy(ratio).any()
     ratio.iloc[-1] = 2.0
     assert nc.flag_noisy(ratio).iloc[-1]

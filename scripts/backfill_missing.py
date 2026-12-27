@@ -11,6 +11,7 @@ those days the OpenAQ archive of the same stations is the fallback.
     python scripts/backfill_missing.py            # fill what is missing
     python scripts/backfill_missing.py --dry-run  # just list the holes
 """
+
 import argparse
 import re
 import subprocess
@@ -21,9 +22,21 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
 # Slow or quota-bound sources are capped per run so one long outage cannot hold up the daily run.
-MAX_DAYS_PER_RUN = {"openaq_hourly": 60, "firms_acq": 60, "aod_ncr": 6, "era5_wind": 3, "openaq_india_pm": 7, "aod_india": 6}
+MAX_DAYS_PER_RUN = {
+    "openaq_hourly": 60,
+    "firms_acq": 60,
+    "aod_ncr": 6,
+    "era5_wind": 3,
+    "openaq_india_pm": 7,
+    "aod_india": 6,
+}
 # National files are parquet; their fetchers take a date range, like the OpenAQ and FIRMS ones.
-RANGE_SCRIPTS = {"openaq_hourly": "fetch_openaq.py", "firms_acq": "fetch_firms.py", "openaq_india_pm": "fetch_openaq_india.py", "aod_india": "fetch_aod_india.py"}
+RANGE_SCRIPTS = {
+    "openaq_hourly": "fetch_openaq.py",
+    "firms_acq": "fetch_firms.py",
+    "openaq_india_pm": "fetch_openaq_india.py",
+    "aod_india": "fetch_aod_india.py",
+}
 
 
 def have_dates(prefix: str, raw_dir: Path = RAW_DIR) -> set[date]:
@@ -79,7 +92,9 @@ def main() -> int:
         if not missing:
             print(f"{prefix}: no holes")
             continue
-        print(f"{prefix}: {len(missing)} missing day(s): {', '.join(str(d) for d in missing[:12])}{' ...' if len(missing) > 12 else ''}")
+        print(
+            f"{prefix}: {len(missing)} missing day(s): {', '.join(str(d) for d in missing[:12])}{' ...' if len(missing) > 12 else ''}"
+        )
         for cmd in commands(prefix, missing):
             print("  ->", " ".join(Path(c).name if i == 0 or i == 1 else c for i, c in enumerate(cmd)))
             if not args.dry_run and subprocess.run(cmd, cwd=ROOT).returncode != 0:

@@ -41,7 +41,9 @@ def build_wind_field(df: pd.DataFrame, u_col: str = "u10_ms", v_col: str = "v10_
     return WindField(times, lats, lons, u, v)
 
 
-def wind_at(wind: WindField, t: np.ndarray, lat: np.ndarray, lon: np.ndarray) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+def wind_at(
+    wind: WindField, t: np.ndarray, lat: np.ndarray, lon: np.ndarray
+) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
     """Trilinear (time, lat, lon) interpolation. Returns (u, v, valid); valid is False
     outside the time/space coverage, across a time gap bigger than MAX_WIND_GAP, or
     where any of the 8 surrounding values is missing."""
@@ -81,9 +83,10 @@ def wind_at(wind: WindField, t: np.ndarray, lat: np.ndarray, lon: np.ndarray) ->
     return np.where(valid, u, 0.0), np.where(valid, v, 0.0), valid
 
 
-
-
 def haversine_km(lat1, lon1, lat2, lon2):
     rad = np.pi / 180
-    a = np.sin((lat2 - lat1) * rad / 2) ** 2 + np.cos(lat1 * rad) * np.cos(lat2 * rad) * np.sin((lon2 - lon1) * rad / 2) ** 2
+    a = (
+        np.sin((lat2 - lat1) * rad / 2) ** 2
+        + np.cos(lat1 * rad) * np.cos(lat2 * rad) * np.sin((lon2 - lon1) * rad / 2) ** 2
+    )
     return 2 * 6371.0 * np.arcsin(np.sqrt(a))

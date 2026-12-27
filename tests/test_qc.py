@@ -38,8 +38,14 @@ def test_mask_flatlines_blanks_only_the_stuck_hours_in_the_stuck_column():
 
 def _long(station, parameter, values, start="2026-10-05T00:00:00+05:30"):
     ts = pd.date_range(pd.Timestamp(start[:19]), periods=len(values), freq="h")
-    return pd.DataFrame({"hour_start_ist": [t.strftime("%Y-%m-%dT%H:%M:%S+05:30") for t in ts],
-                         "station": station, "parameter": parameter, "value": values})
+    return pd.DataFrame(
+        {
+            "hour_start_ist": [t.strftime("%Y-%m-%dT%H:%M:%S+05:30") for t in ts],
+            "station": station,
+            "parameter": parameter,
+            "value": values,
+        }
+    )
 
 
 def test_drop_flatlined_hours_removes_stuck_pm_hours_and_reports_them():
@@ -60,7 +66,10 @@ def test_drop_flatlined_hours_leaves_other_parameters_alone():
 
 
 def test_drop_flatlined_hours_is_a_noop_on_clean_data():
-    clean = pd.concat([_long("A", "pm25", list(np.arange(1.0, 13.0))), _long("B", "pm10", list(np.arange(2.0, 14.0)))], ignore_index=True)
+    clean = pd.concat(
+        [_long("A", "pm25", list(np.arange(1.0, 13.0))), _long("B", "pm10", list(np.arange(2.0, 14.0)))],
+        ignore_index=True,
+    )
     cleaned, report = qc.drop_flatlined_hours(clean)
     assert len(cleaned) == len(clean) and report.empty
 

@@ -12,6 +12,7 @@ silently corrupts every downstream comparison, a missing match only shows as `n_
 The Princeton file must have the columns: source_id, name, city, state, latitude, longitude.
 Output: data/processed/historical/station_master.csv (small, tracked).
 """
+
 import argparse
 import math
 import re
@@ -75,15 +76,25 @@ def build_master(sources: dict[str, pd.DataFrame]) -> pd.DataFrame:
         for i, r in enumerate(df.itertuples(index=False)):
             if i not in match:  # name fallback: same city, same core name, row not yet claimed
                 for j, m in enumerate(rows):
-                    if j not in claimed and slug(m["city"]) == slug(r.city) and core_name(m["name"]) == core_name(r.name):
+                    if (
+                        j not in claimed
+                        and slug(m["city"]) == slug(r.city)
+                        and core_name(m["name"]) == core_name(r.name)
+                    ):
                         match[i] = j
                         claimed.add(j)
                         break
             if i in match:
                 rows[match[i]][f"{src}_id"] = r.source_id
             else:
-                row = {"station_id": station_id(r.state, r.city, r.name), "name": r.name, "city": r.city,
-                       "state": r.state, "latitude": r.latitude, "longitude": r.longitude}
+                row = {
+                    "station_id": station_id(r.state, r.city, r.name),
+                    "name": r.name,
+                    "city": r.city,
+                    "state": r.state,
+                    "latitude": r.latitude,
+                    "longitude": r.longitude,
+                }
                 row.update({f"{s}_id": None for s in names})
                 row[f"{src}_id"] = r.source_id
                 rows.append(row)
@@ -92,7 +103,9 @@ def build_master(sources: dict[str, pd.DataFrame]) -> pd.DataFrame:
     master["n_sources"] = master[id_cols].notna().sum(axis=1)
     if master["station_id"].duplicated().any():  # two sites with an identical full name: keep both, tell them apart
         dup = master["station_id"].duplicated(keep=False)
-        master.loc[dup, "station_id"] = master.loc[dup, "station_id"] + "_" + master.loc[dup].groupby("station_id").cumcount().astype(str)
+        master.loc[dup, "station_id"] = (
+            master.loc[dup, "station_id"] + "_" + master.loc[dup].groupby("station_id").cumcount().astype(str)
+        )
     return master[["station_id", "name", "city", "state", "latitude", "longitude", *id_cols, "n_sources"]]
 
 
@@ -102,13 +115,23 @@ def feed_stations(raw_dir: Path = RAW_DIR) -> pd.DataFrame:
     if not files:
         raise FileNotFoundError("no cpcb_ncr_*.csv in data/raw")
     df = pd.read_csv(files[-1]).drop_duplicates("station", keep="last")
-    return pd.DataFrame({"source_id": df["station"], "name": df["station"], "city": df["city"], "state": df["state"],
-                         "latitude": df["latitude"], "longitude": df["longitude"]})
+    return pd.DataFrame(
+        {
+            "source_id": df["station"],
+            "name": df["station"],
+            "city": df["city"],
+            "state": df["state"],
+            "latitude": df["latitude"],
+            "longitude": df["longitude"],
+        }
+    )
 
 
 def attach_openaq(master: pd.DataFrame, map_path: Path = REFERENCE_DIR / "openaq_station_map.csv") -> pd.DataFrame:
     """The OpenAQ mapping is keyed by feed station name, so it joins straight onto the feed ID."""
-    m = pd.read_csv(map_path)[["station", "openaq_location_id"]].rename(columns={"station": "feed_id", "openaq_location_id": "openaq_id"})
+    m = pd.read_csv(map_path)[["station", "openaq_location_id"]].rename(
+        columns={"station": "feed_id", "openaq_location_id": "openaq_id"}
+    )
     out = master.merge(m, on="feed_id", how="left")
     out["openaq_id"] = out["openaq_id"].astype("Int64")  # IDs, not measurements: no ".0"
     out["n_sources"] = out[[c for c in out.columns if c.endswith("_id") and c != "station_id"]].notna().sum(axis=1)

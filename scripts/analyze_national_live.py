@@ -50,7 +50,10 @@ def load_matrices(raw_dir: Path = RAW) -> dict[str, pd.DataFrame]:
         return {}
     d = pd.concat(frames, ignore_index=True)
     grid = pd.date_range(d["ts"].min(), d["ts"].max().normalize() + pd.Timedelta(hours=23), freq="h")
-    return {p: d.pivot_table(index="ts", columns="openaq_id", values=p, aggfunc="mean").reindex(grid) for p in ("pm25", "pm10")}
+    return {
+        p: d.pivot_table(index="ts", columns="openaq_id", values=p, aggfunc="mean").reindex(grid)
+        for p in ("pm25", "pm10")
+    }
 
 
 def clean(pm: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
@@ -59,8 +62,12 @@ def clean(pm: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
     in_range = pm.where((pm > 0) & (pm <= qc.PM_MAX))
     flat = qc.mask_flatlines(in_range)
     n_range = int(in_range.notna().sum().sum())
-    return flat, {"hours_raw": raw_n, "removed_range": raw_n - n_range, "removed_flatline": n_range - int(flat.notna().sum().sum()),
-                  "hours_clean": int(flat.notna().sum().sum())}
+    return flat, {
+        "hours_raw": raw_n,
+        "removed_range": raw_n - n_range,
+        "removed_flatline": n_range - int(flat.notna().sum().sum()),
+        "hours_clean": int(flat.notna().sum().sum()),
+    }
 
 
 def daily_summary(pm: pd.DataFrame) -> pd.DataFrame:
@@ -68,8 +75,14 @@ def daily_summary(pm: pd.DataFrame) -> pd.DataFrame:
     day = pm.index.normalize()
     counts = pm.groupby(day).count()
     means = pm.groupby(day).mean().where(counts >= MIN_HOURS_PER_DAY)
-    out = pd.DataFrame({"stations": means.notna().sum(axis=1), "median_pm25": means.median(axis=1), "mean_pm25": means.mean(axis=1),
-                        "p90_pm25": means.quantile(0.9, axis=1)})
+    out = pd.DataFrame(
+        {
+            "stations": means.notna().sum(axis=1),
+            "median_pm25": means.median(axis=1),
+            "mean_pm25": means.mean(axis=1),
+            "p90_pm25": means.quantile(0.9, axis=1),
+        }
+    )
     out.index.name = "date"
     return out.dropna(subset=["median_pm25"]).reset_index()
 
@@ -81,18 +94,22 @@ def station_status(pm25: pd.DataFrame, health: pd.DataFrame, master: pd.DataFram
     means = pm25.groupby(day).mean().where(counts >= MIN_HOURS_PER_DAY)
     latest_day = means.dropna(how="all").index.max()
     last_seen = pm25.apply(lambda s: s.last_valid_index())
-    window = pm25.iloc[-AUDIT_DAYS * 24:]
-    rows = pd.DataFrame({
-        "openaq_id": pm25.columns,
-        "last_hour": [last_seen[c] for c in pm25.columns],
-        "hours_audit_window": window.notna().sum().to_numpy(),
-        "completeness": (window.notna().sum() / max(len(window), 1)).to_numpy(),
-        "latest_day": latest_day,
-        "pm25_latest_day": means.loc[latest_day].to_numpy() if pd.notna(latest_day) else np.nan,
-    })
+    window = pm25.iloc[-AUDIT_DAYS * 24 :]
+    rows = pd.DataFrame(
+        {
+            "openaq_id": pm25.columns,
+            "last_hour": [last_seen[c] for c in pm25.columns],
+            "hours_audit_window": window.notna().sum().to_numpy(),
+            "completeness": (window.notna().sum() / max(len(window), 1)).to_numpy(),
+            "latest_day": latest_day,
+            "pm25_latest_day": means.loc[latest_day].to_numpy() if pd.notna(latest_day) else np.nan,
+        }
+    )
     if not health.empty:
         h = health.rename(columns={"station": "openaq_id"})
-        h["failing_share"] = ((h["flatline_hours"].fillna(0) + h["anomaly_hours"].fillna(0)) / h["n_hours"].where(h["n_hours"] > 0)).clip(upper=1)
+        h["failing_share"] = (
+            (h["flatline_hours"].fillna(0) + h["anomaly_hours"].fillna(0)) / h["n_hours"].where(h["n_hours"] > 0)
+        ).clip(upper=1)
         h["drifting"] = h["reason"].fillna("").str.contains("drifting vs neighbours")
         rows = rows.merge(h[["openaq_id", "level", "failing_share", "drifting", "reason"]], on="openaq_id", how="left")
     else:
@@ -105,7 +122,11 @@ def station_status(pm25: pd.DataFrame, health: pd.DataFrame, master: pd.DataFram
 
 def city_latest(status: pd.DataFrame, min_stations: int = 2) -> pd.DataFrame:
     d = status.dropna(subset=["pm25_latest_day", "city"])
-    g = d.groupby(["city", "state"]).agg(stations=("openaq_id", "count"), pm25=("pm25_latest_day", "mean"), worst=("pm25_latest_day", "max")).reset_index()
+    g = (
+        d.groupby(["city", "state"])
+        .agg(stations=("openaq_id", "count"), pm25=("pm25_latest_day", "mean"), worst=("pm25_latest_day", "max"))
+        .reset_index()
+    )
     return g[g["stations"] >= min_stations].sort_values("pm25", ascending=False, ignore_index=True)
 
 
@@ -114,7 +135,11 @@ def city_daily(pm: pd.DataFrame, master: pd.DataFrame, city: str, min_stations: 
     m = master.dropna(subset=["openaq_id"]).drop_duplicates("openaq_id")
     ids = set(m.loc[m["city"] == city, "openaq_id"].astype(int))
     d = daily_summary(pm[[c for c in pm.columns if int(c) in ids]])
-    return d.loc[d["stations"] >= min_stations, ["date", "stations", "mean_pm25"]].rename(columns={"mean_pm25": "pm25"}).reset_index(drop=True)
+    return (
+        d.loc[d["stations"] >= min_stations, ["date", "stations", "mean_pm25"]]
+        .rename(columns={"mean_pm25": "pm25"})
+        .reset_index(drop=True)
+    )
 
 
 def main() -> int:
@@ -130,9 +155,13 @@ def main() -> int:
     pm25 = cleaned["pm25"].dropna(how="all", axis=1)
 
     import national_audit as na  # noqa: E402  (the 2015 to 2025 audit routine)
-    window = pm25.iloc[-AUDIT_DAYS * 24:]
-    coords = (master.dropna(subset=["openaq_id", "latitude"]).assign(station=lambda d: d["openaq_id"].astype(int))
-              .drop_duplicates("station")[["station", "latitude", "longitude"]])
+
+    window = pm25.iloc[-AUDIT_DAYS * 24 :]
+    coords = (
+        master.dropna(subset=["openaq_id", "latitude"])
+        .assign(station=lambda d: d["openaq_id"].astype(int))
+        .drop_duplicates("station")[["station", "latitude", "longitude"]]
+    )
     coords = coords[coords["station"].isin(window.columns)]
     health = na.audit_year(window, coords) if len(coords) >= 2 else pd.DataFrame()
 
@@ -145,8 +174,10 @@ def main() -> int:
     city_daily(pm25, master, "Delhi").to_csv(OUT / "delhi_daily.csv", index=False)
     city_latest(status).to_csv(OUT / "city_latest.csv", index=False)
     lv = status["level"].value_counts().to_dict()
-    print(f"{len(pm25.columns)} stations, {len(daily)} days; audit levels {lv}; QC removed "
-          f"{qc_rows[0]['removed_range']:,} out of range and {qc_rows[0]['removed_flatline']:,} flatlined PM2.5 hours")
+    print(
+        f"{len(pm25.columns)} stations, {len(daily)} days; audit levels {lv}; QC removed "
+        f"{qc_rows[0]['removed_range']:,} out of range and {qc_rows[0]['removed_flatline']:,} flatlined PM2.5 hours"
+    )
     return 0
 
 
