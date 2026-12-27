@@ -10,7 +10,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import analyze_neighbor_consistency as nc  # noqa: E402
 from windfield import build_wind_field  # noqa: E402
 
-
 # ---------------------------------------------------------------- synthetic network
 
 

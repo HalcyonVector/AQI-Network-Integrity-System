@@ -27,7 +27,6 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-
 from aqi_units import STATISTIC, UNITS, concentration_from_subindex, is_censored
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent

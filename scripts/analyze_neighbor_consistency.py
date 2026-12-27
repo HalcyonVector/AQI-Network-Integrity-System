@@ -32,8 +32,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy import stats
 from qc import FLATLINE_MIN_HOURS, PM_MAX, flatline_runs, mask_flatlines, pm_matrix, run_lengths  # noqa: F401
+from scipy import stats
 from windfield import build_wind_field, haversine_km, wind_at
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent

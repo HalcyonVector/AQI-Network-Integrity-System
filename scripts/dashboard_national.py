@@ -10,11 +10,10 @@ import html
 import math
 from pathlib import Path
 
-import numpy as np
-import pandas as pd
-
 import aqi_units
 import dashboard_historical as dh
+import numpy as np
+import pandas as pd
 
 NA = '<p class="muted">{}</p>'
 # CPCB PM2.5 AQI categories on concentration (ug/m3): upper bound, colour, label

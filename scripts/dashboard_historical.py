@@ -174,7 +174,6 @@ def india_map_svg(master: pd.DataFrame | None, audit: pd.DataFrame | None, year:
         f'<span><i class="dotc" style="background:{LEVEL_COLOUR[l]}"></i>{LEVEL_LABEL[l]}</span>'
         for l in ("ok", "watch", "flag", "none")
     )
-    n = a["level"].value_counts()
     return (
         "".join(parts)
         + f'<div class="legend">{leg}</div><p class="muted">{year}: {len(a)} stations with coordinates; larger dot = longer PM2.5 record.</p>'

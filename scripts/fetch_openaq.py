@@ -29,7 +29,7 @@ import math
 import os
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 import numpy as np
@@ -310,7 +310,7 @@ def main() -> int:
     load_dotenv(PROJECT_ROOT / ".env")
     logger = setup_logging()
 
-    today = datetime.now(timezone.utc).replace(tzinfo=None, hour=0, minute=0, second=0, microsecond=0)
+    today = datetime.now(UTC).replace(tzinfo=None, hour=0, minute=0, second=0, microsecond=0)
     end = datetime.strptime(args.end, "%Y-%m-%d") if args.end else today - timedelta(days=1)
     start = datetime.strptime(args.start, "%Y-%m-%d") if args.start else today - timedelta(days=DEFAULT_LOOKBACK_DAYS)
 

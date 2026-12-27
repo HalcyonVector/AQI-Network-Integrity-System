@@ -47,7 +47,6 @@ def wind_at(
     """Trilinear (time, lat, lon) interpolation. Returns (u, v, valid); valid is False
     outside the time/space coverage, across a time gap bigger than MAX_WIND_GAP, or
     where any of the 8 surrounding values is missing."""
-    n = len(lat)
     times = wind.times.astype("datetime64[ns]").astype(np.int64)
     ti = t.astype("datetime64[ns]").astype(np.int64)
     nt = len(times)

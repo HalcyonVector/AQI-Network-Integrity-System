@@ -435,7 +435,7 @@ def completeness_html(filled: pd.DataFrame | None) -> str:
         f'<div class="stat"><span class="stat-v" style="color:{c}">{tot.get(k, 0) / all_n * 100:.1f}%</span><span class="muted">{label} &middot; {int(tot.get(k, 0)):,} h</span></div>'
     )  # noqa: E731
     extra = (
-        f'<div class="muted">Station-hours by source: '
+        '<div class="muted">Station-hours by source: '
         + ", ".join(f"{_esc(k)} {int(v):,}" for k, v in src.items())
         + ". Neighbour-filled values carry an expected error of about 24%.</div>"
     )

@@ -23,12 +23,11 @@ import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
-import pandas as pd
-
 import dashboard_extras as ex
 import dashboard_historical as dh
 import dashboard_national as dn
 import dashboard_theme as theme
+import pandas as pd
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = PROJECT_ROOT / "data" / "raw"

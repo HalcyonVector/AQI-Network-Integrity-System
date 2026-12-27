@@ -38,8 +38,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy import stats
 from qc import drop_flatlined_hours
+from scipy import stats
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = PROJECT_ROOT / "data" / "raw"

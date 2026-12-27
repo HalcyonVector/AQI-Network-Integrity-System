@@ -21,7 +21,7 @@ import os
 import re
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import pandas as pd
@@ -224,7 +224,7 @@ def filter_and_reshape(records: list[dict], logger: logging.Logger) -> pd.DataFr
     ordered_cols = index_cols + sorted(TARGET_POLLUTANTS)
     wide = wide[ordered_cols]
 
-    wide.insert(0, "fetched_at_utc", datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    wide.insert(0, "fetched_at_utc", datetime.now(UTC).isoformat(timespec="seconds"))
 
     return wide
 
@@ -270,7 +270,7 @@ def national_snapshot(records: list[dict], logger: logging.Logger) -> pd.DataFra
     for pollutant in NATIONAL_POLLUTANTS:
         if pollutant not in wide.columns:
             wide[pollutant] = pd.NA
-    wide.insert(0, "fetched_at_utc", datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    wide.insert(0, "fetched_at_utc", datetime.now(UTC).isoformat(timespec="seconds"))
     logger.info("National snapshot: %d stations in %d states", wide["station"].nunique(), wide["state"].nunique())
     return wide[NATIONAL_COLUMNS]
 

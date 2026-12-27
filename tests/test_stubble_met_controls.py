@@ -10,7 +10,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import analyze_stubble_transport as ast_  # noqa: E402
 from windfield import build_wind_field  # noqa: E402
 
-
 # ---------------------------------------------------------------- multi-covariate partial correlation
 
 

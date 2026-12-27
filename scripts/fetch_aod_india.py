@@ -15,7 +15,7 @@ from __future__ import annotations
 
 import argparse
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 import pandas as pd
@@ -41,7 +41,7 @@ def needs(day: datetime, explicit: bool) -> bool:
     return (
         explicit
         or not (RAW / f"aod_india_{day:%Y-%m-%d}.parquet").exists()
-        or (datetime.now(timezone.utc).replace(tzinfo=None) - day).days <= 14
+        or (datetime.now(UTC).replace(tzinfo=None) - day).days <= 14
     )
 
 
@@ -57,7 +57,7 @@ def main() -> int:
         e = datetime.strptime(args.end or args.start, "%Y-%m-%d")
         dates = [s + timedelta(days=i) for i in range((e - s).days + 1)]
     else:
-        dates = trailing_window(datetime.now(timezone.utc), fa.WINDOW_NEWEST_DAYS_BACK, fa.WINDOW_SPAN_DAYS)
+        dates = trailing_window(datetime.now(UTC), fa.WINDOW_NEWEST_DAYS_BACK, fa.WINDOW_SPAN_DAYS)
     explicit = bool(args.start or args.end)
     try:
         ee = fa.init_earth_engine(logger)

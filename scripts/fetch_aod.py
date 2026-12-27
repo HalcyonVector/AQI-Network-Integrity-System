@@ -27,12 +27,12 @@ import argparse
 import logging
 import os
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 import pandas as pd
-from dotenv import load_dotenv
 from datewin import trailing_window
+from dotenv import load_dotenv
 
 # Verified against https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD19A2_GRANULES
 # on 2026-09-17 -- re-check that page if this starts erroring (NASA/Google have
@@ -190,7 +190,7 @@ def write_date_file(df: pd.DataFrame, logger: logging.Logger) -> Path:
     out_path = RAW_DATA_DIR / f"aod_ncr_{obs_dates[0]}.csv"
 
     df = df.copy()
-    df.insert(0, "fetched_at_utc", datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    df.insert(0, "fetched_at_utc", datetime.now(UTC).isoformat(timespec="seconds"))
     df.to_csv(out_path, index=False)
     logger.info("Wrote %d rows to %s", len(df), out_path.name)
     return out_path
@@ -207,7 +207,7 @@ def main() -> int:
     if args.date:
         dates = [datetime.strptime(args.date, "%Y-%m-%d")]
     else:
-        dates = trailing_window(datetime.now(timezone.utc), WINDOW_NEWEST_DAYS_BACK, WINDOW_SPAN_DAYS)
+        dates = trailing_window(datetime.now(UTC), WINDOW_NEWEST_DAYS_BACK, WINDOW_SPAN_DAYS)
 
     try:
         ee = init_earth_engine(logger)

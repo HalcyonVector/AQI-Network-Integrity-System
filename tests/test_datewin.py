@@ -1,5 +1,5 @@
 import sys
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import pytest
@@ -15,7 +15,7 @@ def test_window_is_oldest_first_and_ends_at_newest_days_back():
 
 
 def test_window_normalises_time_of_day_and_timezone():
-    now = datetime(2026, 10, 16, 23, 59, 59, tzinfo=timezone.utc)
+    now = datetime(2026, 10, 16, 23, 59, 59, tzinfo=UTC)
     out = trailing_window(now, 0, 1)
     assert out == [datetime(2026, 10, 16)]
     assert out[0].tzinfo is None

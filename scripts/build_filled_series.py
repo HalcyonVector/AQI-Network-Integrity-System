@@ -32,7 +32,6 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-
 from analyze_neighbor_consistency import (
     build_neighbors,
     offset_corrected,

@@ -11,7 +11,6 @@ import aqi_units as au  # noqa: E402
 import convert_feed as cf  # noqa: E402
 import validate_feed_units as vf  # noqa: E402
 
-
 # ---------------------------------------------------------------- the tables
 
 

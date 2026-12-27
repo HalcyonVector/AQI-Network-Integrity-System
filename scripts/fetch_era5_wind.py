@@ -30,12 +30,12 @@ import sys
 import tempfile
 import threading
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import pandas as pd
-from dotenv import load_dotenv
 from datewin import trailing_window
+from dotenv import load_dotenv
 
 # Verified against https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels
 # on 2026-09-17 -- re-check that page if requests start failing; CDS has renamed/
@@ -339,7 +339,7 @@ def write_date_file(df: pd.DataFrame, date: datetime, logger: logging.Logger) ->
     out_path = RAW_DATA_DIR / f"era5_wind_{date:%Y-%m-%d}.csv"
 
     df = df.copy()
-    df.insert(0, "fetched_at_utc", datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    df.insert(0, "fetched_at_utc", datetime.now(UTC).isoformat(timespec="seconds"))
     df.to_csv(out_path, index=False)
     logger.info("Wrote %d rows to %s", len(df), out_path.name)
     return out_path
@@ -361,7 +361,7 @@ def main() -> int:
     if args.date:
         dates = [datetime.strptime(args.date, "%Y-%m-%d")]
     else:
-        dates = trailing_window(datetime.now(timezone.utc), WINDOW_NEWEST_DAYS_BACK, WINDOW_SPAN_DAYS)
+        dates = trailing_window(datetime.now(UTC), WINDOW_NEWEST_DAYS_BACK, WINDOW_SPAN_DAYS)
 
     try:
         client = build_client()

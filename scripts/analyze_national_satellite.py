@@ -105,7 +105,7 @@ def run(
     """(station table, group table). `groups` maps station (str) to a group id."""
     joined = sb.join_satellite(ground, aod.rename(columns={"aod_055": sb.AOD_COLUMN}))
     joined["group"] = joined["station"].map(groups)
-    parts, group_rows = [], []
+    parts = []
     for gid, jg in joined.dropna(subset=["group"]).groupby("group"):
         res = sb.temporal_decoupling(jg.drop(columns="group"), min_days=min_days, fdr=1.0)
         if len(res) < min_group:

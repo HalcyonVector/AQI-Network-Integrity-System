@@ -14,9 +14,8 @@ import html
 import math
 import random
 
-import pandas as pd
-
 import dashboard_national as dn
+import pandas as pd
 
 LIMIT_24H = 60  # India's 24-hour PM2.5 standard, ug/m3
 CATEGORY = ["Good", "Satisfactory", "Moderate", "Poor", "Very poor", "Severe"]  # CPCB, same breaks as dn.BANDS

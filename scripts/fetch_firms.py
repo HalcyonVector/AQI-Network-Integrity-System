@@ -28,7 +28,7 @@ import logging
 import os
 import sys
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from io import StringIO
 from pathlib import Path
 
@@ -177,7 +177,7 @@ def write_acq_date_files(df: pd.DataFrame, logger: logging.Logger) -> list[Path]
     df = df.copy()
     df["acq_time"] = df["acq_time"].astype(str).str.zfill(4)
     if "fetched_at_utc" not in df.columns:  # migrated legacy rows keep their original timestamp
-        df.insert(0, "fetched_at_utc", datetime.now(timezone.utc).isoformat(timespec="seconds"))
+        df.insert(0, "fetched_at_utc", datetime.now(UTC).isoformat(timespec="seconds"))
 
     written = []
     for acq_date, group in df.groupby("acq_date"):
