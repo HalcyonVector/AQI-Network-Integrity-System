@@ -1,0 +1,1950 @@
+hour_start_ist,station,openaq_location_id,parameter,units,value,n_obs
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,co,Âµg/mÂ³,2590.0,1
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,no,Âµg/mÂ³,75.3,1
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,no2,Âµg/mÂ³,39.4,1
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,nox,ppb,82.2,1
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,o3,Âµg/mÂ³,3.7,1
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,pm10,Âµg/mÂ³,587.0,1
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,pm25,Âµg/mÂ³,296.0,1
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,relativehumidity,%,86.0,1
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,so2,Âµg/mÂ³,7.9,1
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,temperature,c,15.3,1
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,wind_direction,deg,31.0,1
+2026-12-24T21:00:00+05:30,"Narela, Delhi - DPCC",10485,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,co,Âµg/mÂ³,2992.5,4
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,no,Âµg/mÂ³,73.45,4
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,no2,Âµg/mÂ³,40.475,4
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,nox,ppb,81.15,4
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,o3,Âµg/mÂ³,4.575,4
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,pm10,Âµg/mÂ³,625.0,4
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,pm25,Âµg/mÂ³,357.0,4
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,relativehumidity,%,87.5,4
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,so2,Âµg/mÂ³,7.4,4
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,temperature,c,15.25,4
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,wind_direction,deg,31.0,4
+2026-12-24T22:00:00+05:30,"Narela, Delhi - DPCC",10485,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,co,Âµg/mÂ³,3130.0,3
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,no,Âµg/mÂ³,85.1333,3
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,no2,Âµg/mÂ³,37.0,3
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,nox,ppb,88.9,3
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,o3,Âµg/mÂ³,5.6667,3
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,pm10,Âµg/mÂ³,593.0,3
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,pm25,Âµg/mÂ³,349.0,3
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,relativehumidity,%,89.3333,3
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,so2,Âµg/mÂ³,8.6,3
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,temperature,c,15.2,3
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,wind_direction,deg,31.3333,3
+2026-12-24T23:00:00+05:30,"Narela, Delhi - DPCC",10485,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Mundka, Delhi - DPCC",10486,co,Âµg/mÂ³,0.0,1
+2026-12-24T21:00:00+05:30,"Mundka, Delhi - DPCC",10486,no,Âµg/mÂ³,74.6,1
+2026-12-24T21:00:00+05:30,"Mundka, Delhi - DPCC",10486,no2,Âµg/mÂ³,111.0,1
+2026-12-24T21:00:00+05:30,"Mundka, Delhi - DPCC",10486,nox,ppb,119.7,1
+2026-12-24T21:00:00+05:30,"Mundka, Delhi - DPCC",10486,pm25,Âµg/mÂ³,366.0,1
+2026-12-24T21:00:00+05:30,"Mundka, Delhi - DPCC",10486,so2,Âµg/mÂ³,25.5,1
+2026-12-24T22:00:00+05:30,"Mundka, Delhi - DPCC",10486,co,Âµg/mÂ³,0.0,4
+2026-12-24T22:00:00+05:30,"Mundka, Delhi - DPCC",10486,no,Âµg/mÂ³,82.775,4
+2026-12-24T22:00:00+05:30,"Mundka, Delhi - DPCC",10486,no2,Âµg/mÂ³,113.95,4
+2026-12-24T22:00:00+05:30,"Mundka, Delhi - DPCC",10486,nox,ppb,127.925,4
+2026-12-24T22:00:00+05:30,"Mundka, Delhi - DPCC",10486,pm10,Âµg/mÂ³,548.0,3
+2026-12-24T22:00:00+05:30,"Mundka, Delhi - DPCC",10486,pm25,Âµg/mÂ³,316.0,4
+2026-12-24T22:00:00+05:30,"Mundka, Delhi - DPCC",10486,so2,Âµg/mÂ³,27.325,4
+2026-12-24T23:00:00+05:30,"Mundka, Delhi - DPCC",10486,co,Âµg/mÂ³,0.0,3
+2026-12-24T23:00:00+05:30,"Mundka, Delhi - DPCC",10486,no,Âµg/mÂ³,85.8667,3
+2026-12-24T23:00:00+05:30,"Mundka, Delhi - DPCC",10486,no2,Âµg/mÂ³,121.4667,3
+2026-12-24T23:00:00+05:30,"Mundka, Delhi - DPCC",10486,nox,ppb,134.4333,3
+2026-12-24T23:00:00+05:30,"Mundka, Delhi - DPCC",10486,o3,Âµg/mÂ³,0.8,1
+2026-12-24T23:00:00+05:30,"Mundka, Delhi - DPCC",10486,pm10,Âµg/mÂ³,483.0,3
+2026-12-24T23:00:00+05:30,"Mundka, Delhi - DPCC",10486,pm25,Âµg/mÂ³,311.0,3
+2026-12-24T23:00:00+05:30,"Mundka, Delhi - DPCC",10486,so2,Âµg/mÂ³,28.6,3
+2026-12-24T21:00:00+05:30,"DTU, Delhi - CPCB",5626,co,Âµg/mÂ³,3010.0,1
+2026-12-24T21:00:00+05:30,"DTU, Delhi - CPCB",5626,no,Âµg/mÂ³,16.29,1
+2026-12-24T21:00:00+05:30,"DTU, Delhi - CPCB",5626,no2,Âµg/mÂ³,21.12,1
+2026-12-24T21:00:00+05:30,"DTU, Delhi - CPCB",5626,nox,ppb,24.75,1
+2026-12-24T21:00:00+05:30,"DTU, Delhi - CPCB",5626,o3,Âµg/mÂ³,5.22,1
+2026-12-24T21:00:00+05:30,"DTU, Delhi - CPCB",5626,pm10,Âµg/mÂ³,313.0,1
+2026-12-24T21:00:00+05:30,"DTU, Delhi - CPCB",5626,pm25,Âµg/mÂ³,232.0,1
+2026-12-24T21:00:00+05:30,"DTU, Delhi - CPCB",5626,relativehumidity,%,89.43,1
+2026-12-24T21:00:00+05:30,"DTU, Delhi - CPCB",5626,so2,Âµg/mÂ³,12.86,1
+2026-12-24T21:00:00+05:30,"DTU, Delhi - CPCB",5626,wind_direction,deg,357.82,1
+2026-12-24T22:00:00+05:30,"DTU, Delhi - CPCB",5626,co,Âµg/mÂ³,3282.5,4
+2026-12-24T22:00:00+05:30,"DTU, Delhi - CPCB",5626,no,Âµg/mÂ³,15.5075,4
+2026-12-24T22:00:00+05:30,"DTU, Delhi - CPCB",5626,no2,Âµg/mÂ³,23.1425,4
+2026-12-24T22:00:00+05:30,"DTU, Delhi - CPCB",5626,nox,ppb,24.9275,4
+2026-12-24T22:00:00+05:30,"DTU, Delhi - CPCB",5626,o3,Âµg/mÂ³,5.165,4
+2026-12-24T22:00:00+05:30,"DTU, Delhi - CPCB",5626,pm10,Âµg/mÂ³,288.9875,4
+2026-12-24T22:00:00+05:30,"DTU, Delhi - CPCB",5626,pm25,Âµg/mÂ³,210.0,4
+2026-12-24T22:00:00+05:30,"DTU, Delhi - CPCB",5626,relativehumidity,%,91.095,4
+2026-12-24T22:00:00+05:30,"DTU, Delhi - CPCB",5626,so2,Âµg/mÂ³,12.3775,4
+2026-12-24T22:00:00+05:30,"DTU, Delhi - CPCB",5626,wind_direction,deg,357.5925,4
+2026-12-24T23:00:00+05:30,"DTU, Delhi - CPCB",5626,co,Âµg/mÂ³,3343.3333,3
+2026-12-24T23:00:00+05:30,"DTU, Delhi - CPCB",5626,no,Âµg/mÂ³,19.2633,3
+2026-12-24T23:00:00+05:30,"DTU, Delhi - CPCB",5626,no2,Âµg/mÂ³,21.5767,3
+2026-12-24T23:00:00+05:30,"DTU, Delhi - CPCB",5626,nox,ppb,27.23,3
+2026-12-24T23:00:00+05:30,"DTU, Delhi - CPCB",5626,o3,Âµg/mÂ³,5.0433,3
+2026-12-24T23:00:00+05:30,"DTU, Delhi - CPCB",5626,pm10,Âµg/mÂ³,279.7867,3
+2026-12-24T23:00:00+05:30,"DTU, Delhi - CPCB",5626,pm25,Âµg/mÂ³,217.0,3
+2026-12-24T23:00:00+05:30,"DTU, Delhi - CPCB",5626,relativehumidity,%,92.97,3
+2026-12-24T23:00:00+05:30,"DTU, Delhi - CPCB",5626,so2,Âµg/mÂ³,12.8967,3
+2026-12-24T23:00:00+05:30,"DTU, Delhi - CPCB",5626,wind_direction,deg,357.5733,3
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,co,Âµg/mÂ³,9170.0,1
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,no,Âµg/mÂ³,99.0,1
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,no2,Âµg/mÂ³,27.2,1
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,nox,ppb,95.0,1
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,o3,Âµg/mÂ³,1.5,1
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,pm10,Âµg/mÂ³,347.0,1
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,pm25,Âµg/mÂ³,231.0,1
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,relativehumidity,%,78.0,1
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,so2,Âµg/mÂ³,57.1,1
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,temperature,c,15.7,1
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,wind_direction,deg,275.0,1
+2026-12-24T21:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,co,Âµg/mÂ³,8765.0,4
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,no,Âµg/mÂ³,49.525,4
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,no2,Âµg/mÂ³,29.45,4
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,nox,ppb,55.95,4
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,o3,Âµg/mÂ³,1.375,4
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,pm10,Âµg/mÂ³,350.75,4
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,pm25,Âµg/mÂ³,231.5,4
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,relativehumidity,%,78.5,4
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,so2,Âµg/mÂ³,53.2,4
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,temperature,c,16.625,4
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,wind_direction,deg,249.257,4
+2026-12-24T22:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,co,Âµg/mÂ³,8746.6667,3
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,no,Âµg/mÂ³,76.1,3
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,no2,Âµg/mÂ³,28.1,3
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,nox,ppb,76.8,3
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,o3,Âµg/mÂ³,1.5333,3
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,pm10,Âµg/mÂ³,362.0,3
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,pm25,Âµg/mÂ³,233.0,3
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,relativehumidity,%,78.6667,3
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,so2,Âµg/mÂ³,56.8667,3
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,temperature,c,16.1,3
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,wind_direction,deg,42.3296,3
+2026-12-24T23:00:00+05:30,"Anand Vihar, Delhi - DPCC",235,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,co,Âµg/mÂ³,6550.0,1
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,no,Âµg/mÂ³,121.1,1
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,no2,Âµg/mÂ³,79.2,1
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,nox,ppb,140.6,1
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,o3,Âµg/mÂ³,4.1,1
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,pm10,Âµg/mÂ³,509.0,1
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,pm25,Âµg/mÂ³,348.0,1
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,relativehumidity,%,91.0,1
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,so2,Âµg/mÂ³,22.7,1
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,temperature,c,15.3,1
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,wind_direction,deg,298.0,1
+2026-12-24T21:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,co,Âµg/mÂ³,5800.0,4
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,no,Âµg/mÂ³,101.1,4
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,no2,Âµg/mÂ³,75.025,4
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,nox,ppb,122.1,4
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,o3,Âµg/mÂ³,3.85,4
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,pm10,Âµg/mÂ³,515.0,4
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,pm25,Âµg/mÂ³,366.0,4
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,relativehumidity,%,91.0,4
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,so2,Âµg/mÂ³,20.475,4
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,temperature,c,15.175,4
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,wind_direction,deg,298.0,4
+2026-12-24T22:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,co,Âµg/mÂ³,4383.3333,3
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,no,Âµg/mÂ³,68.1,3
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,no2,Âµg/mÂ³,81.0667,3
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,nox,ppb,98.4667,3
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,o3,Âµg/mÂ³,3.7333,3
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,pm10,Âµg/mÂ³,503.0,3
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,pm25,Âµg/mÂ³,365.0,3
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,relativehumidity,%,91.0,3
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,so2,Âµg/mÂ³,18.9667,3
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,temperature,c,15.3333,3
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,wind_direction,deg,122.3011,3
+2026-12-24T23:00:00+05:30,"Ashok Vihar, Delhi - DPCC",8917,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,co,Âµg/mÂ³,4590.0,1
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,no,Âµg/mÂ³,135.1,1
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,no2,Âµg/mÂ³,88.6,1
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,nox,ppb,157.3,1
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,o3,Âµg/mÂ³,5.7,1
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,pm10,Âµg/mÂ³,462.0,1
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,pm25,Âµg/mÂ³,276.0,1
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,relativehumidity,%,84.0,1
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,so2,Âµg/mÂ³,9.7,1
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,temperature,c,15.2,1
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,wind_direction,deg,174.0,1
+2026-12-24T21:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,wind_speed,m/s,0.6,1
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,co,Âµg/mÂ³,3100.0,4
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,no,Âµg/mÂ³,28.925,4
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,no2,Âµg/mÂ³,76.9,4
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,nox,ppb,64.375,4
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,o3,Âµg/mÂ³,6.15,4
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,pm10,Âµg/mÂ³,436.0,4
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,pm25,Âµg/mÂ³,285.0,4
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,relativehumidity,%,82.75,4
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,so2,Âµg/mÂ³,7.55,4
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,temperature,c,15.475,4
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,wind_direction,deg,153.6982,4
+2026-12-24T22:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,wind_speed,m/s,0.85,4
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,co,Âµg/mÂ³,2570.0,3
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,no,Âµg/mÂ³,13.6667,3
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,no2,Âµg/mÂ³,62.6667,3
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,nox,ppb,44.5333,3
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,o3,Âµg/mÂ³,6.9667,3
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,pm10,Âµg/mÂ³,306.0,3
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,pm25,Âµg/mÂ³,230.0,3
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,relativehumidity,%,82.6667,3
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,so2,Âµg/mÂ³,5.7,3
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,temperature,c,15.3667,3
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,wind_direction,deg,134.988,3
+2026-12-24T23:00:00+05:30,"Dwarka-Sector 8, Delhi - DPCC ",6931,wind_speed,m/s,0.5,3
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,co,Âµg/mÂ³,2930.0,1
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,no,Âµg/mÂ³,86.3,1
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,no2,Âµg/mÂ³,70.1,1
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,nox,ppb,107.4,1
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,o3,Âµg/mÂ³,6.3,1
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,pm10,Âµg/mÂ³,527.0,1
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,pm25,Âµg/mÂ³,335.0,1
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,relativehumidity,%,85.0,1
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,so2,Âµg/mÂ³,15.0,1
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,temperature,c,17.4,1
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,wind_direction,deg,266.0,1
+2026-12-24T21:00:00+05:30,"Patparganj, Delhi - DPCC",6960,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,co,Âµg/mÂ³,3212.5,4
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,no,Âµg/mÂ³,91.225,4
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,no2,Âµg/mÂ³,68.625,4
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,nox,ppb,110.675,4
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,o3,Âµg/mÂ³,6.5,4
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,pm10,Âµg/mÂ³,488.0,4
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,pm25,Âµg/mÂ³,307.0,4
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,relativehumidity,%,85.5,4
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,so2,Âµg/mÂ³,15.425,4
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,temperature,c,17.35,4
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,wind_direction,deg,266.0,4
+2026-12-24T22:00:00+05:30,"Patparganj, Delhi - DPCC",6960,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,co,Âµg/mÂ³,3266.6667,3
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,no,Âµg/mÂ³,101.8667,3
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,no2,Âµg/mÂ³,61.4,3
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,nox,ppb,115.4667,3
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,o3,Âµg/mÂ³,6.2333,3
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,pm10,Âµg/mÂ³,517.0,3
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,pm25,Âµg/mÂ³,329.0,3
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,relativehumidity,%,86.3333,3
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,so2,Âµg/mÂ³,16.6667,3
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,temperature,c,17.2,3
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,wind_direction,deg,266.0,3
+2026-12-24T23:00:00+05:30,"Patparganj, Delhi - DPCC",6960,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,co,Âµg/mÂ³,3960.0,1
+2026-12-24T21:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,no,Âµg/mÂ³,115.1,1
+2026-12-24T21:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,no2,Âµg/mÂ³,116.9,1
+2026-12-24T21:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,nox,ppb,155.7,1
+2026-12-24T21:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,o3,Âµg/mÂ³,5.2,1
+2026-12-24T21:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,pm10,Âµg/mÂ³,451.0,1
+2026-12-24T21:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,pm25,Âµg/mÂ³,310.0,1
+2026-12-24T21:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,relativehumidity,%,91.0,1
+2026-12-24T21:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,so2,Âµg/mÂ³,51.8,1
+2026-12-24T21:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,temperature,c,15.8,1
+2026-12-24T21:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,co,Âµg/mÂ³,3845.0,4
+2026-12-24T22:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,no,Âµg/mÂ³,113.525,4
+2026-12-24T22:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,no2,Âµg/mÂ³,114.7,4
+2026-12-24T22:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,nox,ppb,153.325,4
+2026-12-24T22:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,o3,Âµg/mÂ³,5.1,4
+2026-12-24T22:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,pm10,Âµg/mÂ³,449.0,4
+2026-12-24T22:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,pm25,Âµg/mÂ³,338.0,4
+2026-12-24T22:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,relativehumidity,%,91.0,4
+2026-12-24T22:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,so2,Âµg/mÂ³,51.95,4
+2026-12-24T22:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,temperature,c,15.7,4
+2026-12-24T22:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,co,Âµg/mÂ³,3083.3333,3
+2026-12-24T23:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,no,Âµg/mÂ³,79.1,3
+2026-12-24T23:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,no2,Âµg/mÂ³,117.7333,3
+2026-12-24T23:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,nox,ppb,126.9667,3
+2026-12-24T23:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,o3,Âµg/mÂ³,4.2333,3
+2026-12-24T23:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,pm10,Âµg/mÂ³,400.0,3
+2026-12-24T23:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,pm25,Âµg/mÂ³,299.0,3
+2026-12-24T23:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,relativehumidity,%,91.0,3
+2026-12-24T23:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,so2,Âµg/mÂ³,50.7,3
+2026-12-24T23:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,temperature,c,15.8667,3
+2026-12-24T23:00:00+05:30,"Jawaharlal Nehru Stadium, Delhi - DPCC",6957,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,co,Âµg/mÂ³,6710.0,1
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,no,Âµg/mÂ³,201.3,1
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,no2,Âµg/mÂ³,65.6,1
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,nox,ppb,198.6,1
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,o3,Âµg/mÂ³,3.7,1
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,pm10,Âµg/mÂ³,488.0,1
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,pm25,Âµg/mÂ³,335.0,1
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,relativehumidity,%,88.0,1
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,so2,Âµg/mÂ³,28.6,1
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,temperature,c,17.2,1
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,wind_direction,deg,22.0,1
+2026-12-24T21:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,co,Âµg/mÂ³,6862.5,4
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,no,Âµg/mÂ³,206.225,4
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,no2,Âµg/mÂ³,66.225,4
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,nox,ppb,202.925,4
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,o3,Âµg/mÂ³,3.675,4
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,pm10,Âµg/mÂ³,498.75,4
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,pm25,Âµg/mÂ³,343.75,4
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,relativehumidity,%,89.75,4
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,so2,Âµg/mÂ³,28.55,4
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,temperature,c,17.2,4
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,wind_direction,deg,22.0,4
+2026-12-24T22:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,co,Âµg/mÂ³,6280.0,3
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,no,Âµg/mÂ³,192.6667,3
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,no2,Âµg/mÂ³,60.7333,3
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,nox,ppb,188.9667,3
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,o3,Âµg/mÂ³,3.5667,3
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,pm10,Âµg/mÂ³,531.0,3
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,pm25,Âµg/mÂ³,370.0,3
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,relativehumidity,%,90.0,3
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,so2,Âµg/mÂ³,27.7333,3
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,temperature,c,17.1667,3
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,wind_direction,deg,22.0,3
+2026-12-24T23:00:00+05:30,"Vivek Vihar, Delhi - DPCC",6938,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,co,Âµg/mÂ³,4250.0,1
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,no,Âµg/mÂ³,87.9,1
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,no2,Âµg/mÂ³,47.0,1
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,nox,ppb,96.5,1
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,o3,Âµg/mÂ³,7.4,1
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,pm10,Âµg/mÂ³,500.0,1
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,pm25,Âµg/mÂ³,293.0,1
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,relativehumidity,%,87.0,1
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,so2,Âµg/mÂ³,9.5,1
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,temperature,c,16.1,1
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,wind_direction,deg,323.0,1
+2026-12-24T21:00:00+05:30,"Rohini, Delhi - DPCC",10831,wind_speed,m/s,0.5,1
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,co,Âµg/mÂ³,4217.5,4
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,no,Âµg/mÂ³,86.725,4
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,no2,Âµg/mÂ³,40.025,4
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,nox,ppb,91.825,4
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,o3,Âµg/mÂ³,7.375,4
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,pm10,Âµg/mÂ³,415.0,4
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,pm25,Âµg/mÂ³,283.0,4
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,relativehumidity,%,88.25,4
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,so2,Âµg/mÂ³,9.375,4
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,temperature,c,15.95,4
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,wind_direction,deg,322.2501,4
+2026-12-24T22:00:00+05:30,"Rohini, Delhi - DPCC",10831,wind_speed,m/s,0.5,4
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,co,Âµg/mÂ³,3770.0,2
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,no,Âµg/mÂ³,65.7667,3
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,no2,Âµg/mÂ³,54.1667,3
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,nox,ppb,82.3,3
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,o3,Âµg/mÂ³,7.3333,3
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,pm10,Âµg/mÂ³,384.0,3
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,pm25,Âµg/mÂ³,269.0,3
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,relativehumidity,%,89.0,3
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,so2,Âµg/mÂ³,9.5,3
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,temperature,c,15.7333,3
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,wind_direction,deg,316.6667,3
+2026-12-24T23:00:00+05:30,"Rohini, Delhi - DPCC",10831,wind_speed,m/s,0.5,3
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,co,Âµg/mÂ³,3470.0,1
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,no,Âµg/mÂ³,74.9,1
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,no2,Âµg/mÂ³,44.5,1
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,nox,ppb,84.5,1
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,o3,Âµg/mÂ³,2.6,1
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,pm10,Âµg/mÂ³,552.0,1
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,pm25,Âµg/mÂ³,348.0,1
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,relativehumidity,%,89.0,1
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,so2,Âµg/mÂ³,10.7,1
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,temperature,c,15.7,1
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,wind_direction,deg,236.0,1
+2026-12-24T21:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,wind_speed,m/s,0.4,1
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,co,Âµg/mÂ³,3057.5,4
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,no,Âµg/mÂ³,70.3,4
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,no2,Âµg/mÂ³,43.2,4
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,nox,ppb,80.125,4
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,o3,Âµg/mÂ³,2.35,4
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,pm10,Âµg/mÂ³,522.0,4
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,pm25,Âµg/mÂ³,353.0,4
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,relativehumidity,%,89.0,4
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,so2,Âµg/mÂ³,10.325,4
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,temperature,c,15.775,4
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,wind_direction,deg,236.0,4
+2026-12-24T22:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,wind_speed,m/s,0.425,4
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,co,Âµg/mÂ³,2813.3333,3
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,no,Âµg/mÂ³,66.0333,3
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,no2,Âµg/mÂ³,42.3,3
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,nox,ppb,76.2,3
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,o3,Âµg/mÂ³,2.1667,3
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,pm10,Âµg/mÂ³,469.0,3
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,pm25,Âµg/mÂ³,337.0,3
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,relativehumidity,%,89.3333,3
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,so2,Âµg/mÂ³,10.3,3
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,temperature,c,15.8,3
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,wind_direction,deg,236.0,3
+2026-12-24T23:00:00+05:30,"Okhla Phase-2, Delhi - DPCC",8239,wind_speed,m/s,0.4667,3
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,co,Âµg/mÂ³,2930.0,1
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,no,Âµg/mÂ³,83.8,1
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,no2,Âµg/mÂ³,28.4,1
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,nox,ppb,83.3,1
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,o3,Âµg/mÂ³,2.9,1
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,pm10,Âµg/mÂ³,336.0,1
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,pm25,Âµg/mÂ³,221.0,1
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,relativehumidity,%,92.0,1
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,so2,Âµg/mÂ³,18.1,1
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,temperature,c,13.7,1
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,wind_direction,deg,115.0,1
+2026-12-24T21:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,wind_speed,m/s,1.6,1
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,co,Âµg/mÂ³,2762.5,4
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,no,Âµg/mÂ³,77.95,4
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,no2,Âµg/mÂ³,24.625,4
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,nox,ppb,76.475,4
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,o3,Âµg/mÂ³,2.925,4
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,pm10,Âµg/mÂ³,354.0,4
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,pm25,Âµg/mÂ³,243.0,4
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,relativehumidity,%,92.0,4
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,so2,Âµg/mÂ³,17.55,4
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,temperature,c,13.55,4
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,wind_direction,deg,144.5709,4
+2026-12-24T22:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,wind_speed,m/s,1.5,4
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,co,Âµg/mÂ³,2220.0,3
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,no,Âµg/mÂ³,41.7667,3
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,no2,Âµg/mÂ³,25.5,3
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,nox,ppb,47.5,3
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,o3,Âµg/mÂ³,2.8667,3
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,pm10,Âµg/mÂ³,327.0,3
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,pm25,Âµg/mÂ³,234.0,3
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,relativehumidity,%,92.0,3
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,so2,Âµg/mÂ³,17.3667,3
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,temperature,c,13.9333,3
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,wind_direction,deg,171.1087,3
+2026-12-24T23:00:00+05:30,"Sri Aurobindo Marg, Delhi - DPCC",10484,wind_speed,m/s,1.6333,3
+2026-12-24T21:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,co,Âµg/mÂ³,4640.0,1
+2026-12-24T21:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,no,Âµg/mÂ³,143.5,1
+2026-12-24T21:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,no2,Âµg/mÂ³,101.2,1
+2026-12-24T21:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,nox,ppb,170.5,1
+2026-12-24T21:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,o3,Âµg/mÂ³,5.5,1
+2026-12-24T21:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,pm10,Âµg/mÂ³,499.0,1
+2026-12-24T21:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,pm25,Âµg/mÂ³,295.0,1
+2026-12-24T21:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,so2,Âµg/mÂ³,50.3,1
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,co,Âµg/mÂ³,4747.5,4
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,no,Âµg/mÂ³,159.975,4
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,no2,Âµg/mÂ³,73.25,4
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,nox,ppb,169.0,4
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,o3,Âµg/mÂ³,6.7,4
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,pm10,Âµg/mÂ³,526.0,4
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,pm25,Âµg/mÂ³,315.0,4
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,relativehumidity,%,94.0,2
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,so2,Âµg/mÂ³,33.7,4
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,temperature,c,16.9,2
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,wind_direction,deg,51.0,2
+2026-12-24T22:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,wind_speed,m/s,0.3,2
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,co,Âµg/mÂ³,4716.6667,3
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,no,Âµg/mÂ³,144.9,3
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,no2,Âµg/mÂ³,67.2667,3
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,nox,ppb,153.6,3
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,o3,Âµg/mÂ³,4.6333,3
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,pm10,Âµg/mÂ³,478.0,3
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,pm25,Âµg/mÂ³,296.0,3
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,relativehumidity,%,93.6667,3
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,so2,Âµg/mÂ³,23.0333,3
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,temperature,c,17.1333,3
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,wind_direction,deg,50.3333,3
+2026-12-24T23:00:00+05:30,"Sonia Vihar, Delhi - DPCC",8475,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,co,Âµg/mÂ³,5120.0,1
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,no,Âµg/mÂ³,203.3,1
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,no2,Âµg/mÂ³,57.4,1
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,nox,ppb,195.8,1
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,o3,Âµg/mÂ³,4.8,1
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,pm10,Âµg/mÂ³,389.0,1
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,pm25,Âµg/mÂ³,240.0,1
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,relativehumidity,%,85.0,1
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,so2,Âµg/mÂ³,2.6,1
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,temperature,c,15.4,1
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,wind_direction,deg,163.0,1
+2026-12-24T21:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,wind_speed,m/s,0.5,1
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,co,Âµg/mÂ³,5125.0,4
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,no,Âµg/mÂ³,171.425,4
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,no2,Âµg/mÂ³,55.825,4
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,nox,ppb,169.075,4
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,o3,Âµg/mÂ³,4.775,4
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,pm10,Âµg/mÂ³,429.0,4
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,pm25,Âµg/mÂ³,296.0,4
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,relativehumidity,%,85.75,4
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,so2,Âµg/mÂ³,2.65,4
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,temperature,c,15.325,4
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,wind_direction,deg,145.7938,4
+2026-12-24T22:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,wind_speed,m/s,0.45,4
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,co,Âµg/mÂ³,4510.0,3
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,no,Âµg/mÂ³,104.2667,3
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,no2,Âµg/mÂ³,58.2667,3
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,nox,ppb,115.7667,3
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,o3,Âµg/mÂ³,4.4667,3
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,pm10,Âµg/mÂ³,415.0,3
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,pm25,Âµg/mÂ³,318.0,3
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,relativehumidity,%,87.0,3
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,so2,Âµg/mÂ³,1.9,3
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,temperature,c,15.4,3
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,wind_direction,deg,131.2144,3
+2026-12-24T23:00:00+05:30,"Major Dhyan Chand National Stadium, Delhi - DPCC",6929,wind_speed,m/s,0.4333,3
+2026-12-24T21:00:00+05:30,"Nangloi,Delhi-DPCC",10486,co,Âµg/mÂ³,0.0,1
+2026-12-24T21:00:00+05:30,"Nangloi,Delhi-DPCC",10486,no,Âµg/mÂ³,74.6,1
+2026-12-24T21:00:00+05:30,"Nangloi,Delhi-DPCC",10486,no2,Âµg/mÂ³,111.0,1
+2026-12-24T21:00:00+05:30,"Nangloi,Delhi-DPCC",10486,nox,ppb,119.7,1
+2026-12-24T21:00:00+05:30,"Nangloi,Delhi-DPCC",10486,pm25,Âµg/mÂ³,366.0,1
+2026-12-24T21:00:00+05:30,"Nangloi,Delhi-DPCC",10486,so2,Âµg/mÂ³,25.5,1
+2026-12-24T22:00:00+05:30,"Nangloi,Delhi-DPCC",10486,co,Âµg/mÂ³,0.0,4
+2026-12-24T22:00:00+05:30,"Nangloi,Delhi-DPCC",10486,no,Âµg/mÂ³,82.775,4
+2026-12-24T22:00:00+05:30,"Nangloi,Delhi-DPCC",10486,no2,Âµg/mÂ³,113.95,4
+2026-12-24T22:00:00+05:30,"Nangloi,Delhi-DPCC",10486,nox,ppb,127.925,4
+2026-12-24T22:00:00+05:30,"Nangloi,Delhi-DPCC",10486,pm10,Âµg/mÂ³,548.0,3
+2026-12-24T22:00:00+05:30,"Nangloi,Delhi-DPCC",10486,pm25,Âµg/mÂ³,316.0,4
+2026-12-24T22:00:00+05:30,"Nangloi,Delhi-DPCC",10486,so2,Âµg/mÂ³,27.325,4
+2026-12-24T23:00:00+05:30,"Nangloi,Delhi-DPCC",10486,co,Âµg/mÂ³,0.0,3
+2026-12-24T23:00:00+05:30,"Nangloi,Delhi-DPCC",10486,no,Âµg/mÂ³,85.8667,3
+2026-12-24T23:00:00+05:30,"Nangloi,Delhi-DPCC",10486,no2,Âµg/mÂ³,121.4667,3
+2026-12-24T23:00:00+05:30,"Nangloi,Delhi-DPCC",10486,nox,ppb,134.4333,3
+2026-12-24T23:00:00+05:30,"Nangloi,Delhi-DPCC",10486,o3,Âµg/mÂ³,0.8,1
+2026-12-24T23:00:00+05:30,"Nangloi,Delhi-DPCC",10486,pm10,Âµg/mÂ³,483.0,3
+2026-12-24T23:00:00+05:30,"Nangloi,Delhi-DPCC",10486,pm25,Âµg/mÂ³,311.0,3
+2026-12-24T23:00:00+05:30,"Nangloi,Delhi-DPCC",10486,so2,Âµg/mÂ³,28.6,3
+2026-12-24T21:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,co,Âµg/mÂ³,5430.0,1
+2026-12-24T21:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,no,Âµg/mÂ³,118.4,1
+2026-12-24T21:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,no2,Âµg/mÂ³,80.4,1
+2026-12-24T21:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,nox,ppb,138.9,1
+2026-12-24T21:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,o3,Âµg/mÂ³,4.6,1
+2026-12-24T21:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,pm10,Âµg/mÂ³,697.0,1
+2026-12-24T21:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,relativehumidity,%,87.0,1
+2026-12-24T21:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,so2,Âµg/mÂ³,27.0,1
+2026-12-24T21:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,temperature,c,14.6,1
+2026-12-24T21:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,wind_direction,deg,86.0,1
+2026-12-24T21:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,co,Âµg/mÂ³,5192.5,4
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,no,Âµg/mÂ³,119.95,4
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,no2,Âµg/mÂ³,71.9,4
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,nox,ppb,135.725,4
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,o3,Âµg/mÂ³,4.15,4
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,pm10,Âµg/mÂ³,572.0,4
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,pm25,Âµg/mÂ³,392.0,4
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,relativehumidity,%,87.75,4
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,so2,Âµg/mÂ³,29.9,4
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,temperature,c,14.525,4
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,wind_direction,deg,85.25,4
+2026-12-24T22:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,co,Âµg/mÂ³,4286.6667,3
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,no,Âµg/mÂ³,101.8667,3
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,no2,Âµg/mÂ³,71.5333,3
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,nox,ppb,120.8333,3
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,o3,Âµg/mÂ³,3.9,3
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,pm10,Âµg/mÂ³,506.0,3
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,pm25,Âµg/mÂ³,322.0,3
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,relativehumidity,%,88.0,3
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,so2,Âµg/mÂ³,30.9,3
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,temperature,c,14.4667,3
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,wind_direction,deg,85.0,3
+2026-12-24T23:00:00+05:30,"Jahangirpuri, Delhi - DPCC",8235,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,co,Âµg/mÂ³,1270.0,1
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,no,Âµg/mÂ³,16.0,1
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,no2,Âµg/mÂ³,70.7,1
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,nox,ppb,50.6,1
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,o3,Âµg/mÂ³,7.7,1
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,pm10,Âµg/mÂ³,361.0,1
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,pm25,Âµg/mÂ³,227.0,1
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,relativehumidity,%,91.0,1
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,so2,Âµg/mÂ³,23.9,1
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,temperature,c,13.7,1
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,wind_direction,deg,147.0,1
+2026-12-24T21:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,wind_speed,m/s,0.5,1
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,co,Âµg/mÂ³,1212.5,4
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,no,Âµg/mÂ³,16.675,4
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,no2,Âµg/mÂ³,68.15,4
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,nox,ppb,49.8,4
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,o3,Âµg/mÂ³,7.675,4
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,pm10,Âµg/mÂ³,364.0,4
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,pm25,Âµg/mÂ³,233.0,4
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,relativehumidity,%,91.0,4
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,so2,Âµg/mÂ³,24.15,4
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,temperature,c,13.55,4
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,wind_direction,deg,104.7613,4
+2026-12-24T22:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,wind_speed,m/s,0.5,4
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,co,Âµg/mÂ³,1203.3333,3
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,no,Âµg/mÂ³,18.7333,3
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,no2,Âµg/mÂ³,67.1667,3
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,nox,ppb,51.0,3
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,o3,Âµg/mÂ³,7.5333,3
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,pm10,Âµg/mÂ³,326.0,3
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,pm25,Âµg/mÂ³,215.0,3
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,relativehumidity,%,91.0,3
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,so2,Âµg/mÂ³,23.7667,3
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,temperature,c,13.4,3
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,wind_direction,deg,177.5924,3
+2026-12-24T23:00:00+05:30,"Najafgarh, Delhi - DPCC",10488,wind_speed,m/s,2.0333,3
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,co,Âµg/mÂ³,1580.0,1
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,no,Âµg/mÂ³,21.03,1
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,no2,Âµg/mÂ³,37.17,1
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,nox,ppb,36.87,1
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,o3,Âµg/mÂ³,21.68,1
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,pm10,Âµg/mÂ³,352.06,1
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,pm25,Âµg/mÂ³,249.68,1
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,relativehumidity,%,85.2,1
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,so2,Âµg/mÂ³,2.66,1
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,temperature,c,16.8,1
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,wind_direction,deg,192.8,1
+2026-12-24T21:00:00+05:30,"JNU, Delhi - DPCC",6254663,wind_speed,m/s,0.8,1
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,co,Âµg/mÂ³,1567.5,4
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,no,Âµg/mÂ³,19.18,4
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,no2,Âµg/mÂ³,34.9525,4
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,nox,ppb,34.185,4
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,o3,Âµg/mÂ³,22.475,4
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,pm10,Âµg/mÂ³,322.5625,4
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,pm25,Âµg/mÂ³,238.21,4
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,relativehumidity,%,86.55,4
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,so2,Âµg/mÂ³,2.775,4
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,temperature,c,16.55,4
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,wind_direction,deg,174.0262,4
+2026-12-24T22:00:00+05:30,"JNU, Delhi - DPCC",6254663,wind_speed,m/s,0.625,4
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,co,Âµg/mÂ³,1433.3333,3
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,no,Âµg/mÂ³,16.0933,3
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,no2,Âµg/mÂ³,29.83,3
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,nox,ppb,28.9533,3
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,o3,Âµg/mÂ³,22.3733,3
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,pm10,Âµg/mÂ³,246.6167,3
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,pm25,Âµg/mÂ³,211.0267,3
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,relativehumidity,%,86.8667,3
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,so2,Âµg/mÂ³,2.5667,3
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,temperature,c,16.5,3
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,wind_direction,deg,125.8097,3
+2026-12-24T23:00:00+05:30,"JNU, Delhi - DPCC",6254663,wind_speed,m/s,0.6333,3
+2026-12-24T21:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,co,Âµg/mÂ³,4750.0,1
+2026-12-24T21:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,no,Âµg/mÂ³,57.6,1
+2026-12-24T21:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,no2,Âµg/mÂ³,33.48,1
+2026-12-24T21:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,nox,ppb,64.59,1
+2026-12-24T21:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,o3,Âµg/mÂ³,9.71,1
+2026-12-24T21:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,pm10,Âµg/mÂ³,423.16,1
+2026-12-24T21:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,pm25,Âµg/mÂ³,238.24,1
+2026-12-24T22:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,co,Âµg/mÂ³,4390.0,4
+2026-12-24T22:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,no,Âµg/mÂ³,49.8325,4
+2026-12-24T22:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,no2,Âµg/mÂ³,32.81,4
+2026-12-24T22:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,nox,ppb,57.955,4
+2026-12-24T22:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,o3,Âµg/mÂ³,8.045,4
+2026-12-24T22:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,pm10,Âµg/mÂ³,408.4075,4
+2026-12-24T22:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,pm25,Âµg/mÂ³,233.3825,4
+2026-12-24T23:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,co,Âµg/mÂ³,4245.0,2
+2026-12-24T23:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,no,Âµg/mÂ³,48.91,2
+2026-12-24T23:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,no2,Âµg/mÂ³,28.765,2
+2026-12-24T23:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,nox,ppb,55.045,2
+2026-12-24T23:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,o3,Âµg/mÂ³,8.565,2
+2026-12-24T23:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,pm10,Âµg/mÂ³,414.46,2
+2026-12-24T23:00:00+05:30,"Burari Crossing, Delhi - IITM",5541,pm25,Âµg/mÂ³,229.58,2
+2026-12-24T21:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,co,Âµg/mÂ³,3820.0,1
+2026-12-24T21:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,no,Âµg/mÂ³,50.34,1
+2026-12-24T21:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,no2,Âµg/mÂ³,0.01,1
+2026-12-24T21:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,nox,ppb,35.52,1
+2026-12-24T21:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,o3,Âµg/mÂ³,34.51,1
+2026-12-24T21:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,pm10,Âµg/mÂ³,365.1,1
+2026-12-24T21:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,pm25,Âµg/mÂ³,228.01,1
+2026-12-24T21:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,relativehumidity,%,85.2,1
+2026-12-24T21:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,so2,Âµg/mÂ³,7.92,1
+2026-12-24T21:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,temperature,c,16.9,1
+2026-12-24T21:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,wind_direction,deg,100.1,1
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,co,Âµg/mÂ³,3440.0,4
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,no,Âµg/mÂ³,36.8075,4
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,no2,Âµg/mÂ³,6.24,4
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,nox,ppb,32.4825,4
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,o3,Âµg/mÂ³,30.3975,4
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,pm10,Âµg/mÂ³,378.815,4
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,pm25,Âµg/mÂ³,231.7525,4
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,relativehumidity,%,86.45,4
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,so2,Âµg/mÂ³,7.9175,4
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,temperature,c,16.825,4
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,wind_direction,deg,113.823,4
+2026-12-24T22:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,wind_speed,m/s,0.4,2
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,co,Âµg/mÂ³,3060.0,3
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,no,Âµg/mÂ³,34.5933,3
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,no2,Âµg/mÂ³,5.0733,3
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,nox,ppb,30.8233,3
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,o3,Âµg/mÂ³,30.58,3
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,pm10,Âµg/mÂ³,382.18,3
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,pm25,Âµg/mÂ³,244.3533,3
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,relativehumidity,%,87.2,3
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,so2,Âµg/mÂ³,7.5033,3
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,temperature,c,16.7667,3
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,wind_direction,deg,99.3542,3
+2026-12-24T23:00:00+05:30,"Commonwealth Sports Complex, Delhi - DPCC",6254665,wind_speed,m/s,0.4,2
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,co,Âµg/mÂ³,3080.0,1
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,no,Âµg/mÂ³,45.49,1
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,no2,Âµg/mÂ³,80.34,1
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,nox,ppb,79.72,1
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,o3,Âµg/mÂ³,1.16,1
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,pm10,Âµg/mÂ³,395.7,1
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,pm25,Âµg/mÂ³,177.3,1
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,relativehumidity,%,85.01,1
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,so2,Âµg/mÂ³,15.2,1
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,temperature,c,16.45,1
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,wind_direction,deg,42.77,1
+2026-12-24T21:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,wind_speed,m/s,2.3,1
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,co,Âµg/mÂ³,3155.0,4
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,no,Âµg/mÂ³,57.2025,4
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,no2,Âµg/mÂ³,79.275,4
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,nox,ppb,88.745,4
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,o3,Âµg/mÂ³,1.4375,4
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,pm10,Âµg/mÂ³,387.725,4
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,pm25,Âµg/mÂ³,181.0,4
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,relativehumidity,%,85.96,4
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,so2,Âµg/mÂ³,15.46,4
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,temperature,c,16.375,4
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,wind_direction,deg,46.3855,4
+2026-12-24T22:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,wind_speed,m/s,1.93,4
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,co,Âµg/mÂ³,3230.0,2
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,no,Âµg/mÂ³,61.855,2
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,no2,Âµg/mÂ³,79.04,2
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,nox,ppb,92.49,2
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,o3,Âµg/mÂ³,0.81,2
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,pm10,Âµg/mÂ³,395.9,2
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,pm25,Âµg/mÂ³,192.95,2
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,relativehumidity,%,87.445,2
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,so2,Âµg/mÂ³,15.19,2
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,temperature,c,16.23,2
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,wind_direction,deg,23.965,2
+2026-12-24T23:00:00+05:30,"Chandni Chowk, Delhi - IITM",11603,wind_speed,m/s,1.855,2
+2026-12-24T21:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,co,Âµg/mÂ³,2180.0,1
+2026-12-24T21:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,no,Âµg/mÂ³,35.59,1
+2026-12-24T21:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,no2,Âµg/mÂ³,64.88,1
+2026-12-24T21:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,nox,ppb,63.4,1
+2026-12-24T21:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,o3,Âµg/mÂ³,6.47,1
+2026-12-24T21:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,pm10,Âµg/mÂ³,328.44,1
+2026-12-24T21:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,pm25,Âµg/mÂ³,156.63,1
+2026-12-24T22:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,co,Âµg/mÂ³,1787.5,4
+2026-12-24T22:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,no,Âµg/mÂ³,14.4375,4
+2026-12-24T22:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,no2,Âµg/mÂ³,56.295,4
+2026-12-24T22:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,nox,ppb,41.6825,4
+2026-12-24T22:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,o3,Âµg/mÂ³,9.7075,4
+2026-12-24T22:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,pm10,Âµg/mÂ³,277.515,4
+2026-12-24T22:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,pm25,Âµg/mÂ³,147.9175,4
+2026-12-24T23:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,co,Âµg/mÂ³,1876.6667,3
+2026-12-24T23:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,no,Âµg/mÂ³,33.36,3
+2026-12-24T23:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,no2,Âµg/mÂ³,58.2033,3
+2026-12-24T23:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,nox,ppb,58.0867,3
+2026-12-24T23:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,o3,Âµg/mÂ³,6.2233,3
+2026-12-24T23:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,pm10,Âµg/mÂ³,227.0333,3
+2026-12-24T23:00:00+05:30,"IGI Airport (T3), Delhi - IITM",5650,pm25,Âµg/mÂ³,124.2767,3
+2026-12-24T21:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,co,Âµg/mÂ³,840.0,1
+2026-12-24T21:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,no,Âµg/mÂ³,7.2,1
+2026-12-24T21:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,no2,Âµg/mÂ³,52.08,1
+2026-12-24T21:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,nox,ppb,33.55,1
+2026-12-24T21:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,o3,Âµg/mÂ³,7.49,1
+2026-12-24T21:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,pm10,Âµg/mÂ³,244.5,1
+2026-12-24T21:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,pm25,Âµg/mÂ³,75.8,1
+2026-12-24T21:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,relativehumidity,%,98.3,1
+2026-12-24T21:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,so2,Âµg/mÂ³,11.52,1
+2026-12-24T21:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,wind_direction,deg,10.88,1
+2026-12-24T21:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,wind_speed,m/s,0.09,1
+2026-12-24T22:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,co,Âµg/mÂ³,1100.0,4
+2026-12-24T22:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,no,Âµg/mÂ³,15.9175,4
+2026-12-24T22:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,no2,Âµg/mÂ³,56.425,4
+2026-12-24T22:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,nox,ppb,42.9525,4
+2026-12-24T22:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,o3,Âµg/mÂ³,10.845,4
+2026-12-24T22:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,pm10,Âµg/mÂ³,254.475,4
+2026-12-24T22:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,pm25,Âµg/mÂ³,80.325,4
+2026-12-24T22:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,relativehumidity,%,98.3,4
+2026-12-24T22:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,so2,Âµg/mÂ³,12.115,4
+2026-12-24T22:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,wind_direction,deg,7.9625,4
+2026-12-24T22:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,wind_speed,m/s,0.09,4
+2026-12-24T23:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,co,Âµg/mÂ³,1296.6667,3
+2026-12-24T23:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,no,Âµg/mÂ³,18.7767,3
+2026-12-24T23:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,no2,Âµg/mÂ³,52.01,3
+2026-12-24T23:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,nox,ppb,42.93,3
+2026-12-24T23:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,o3,Âµg/mÂ³,11.9633,3
+2026-12-24T23:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,pm10,Âµg/mÂ³,250.8,3
+2026-12-24T23:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,pm25,Âµg/mÂ³,91.6,3
+2026-12-24T23:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,relativehumidity,%,98.3,3
+2026-12-24T23:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,so2,Âµg/mÂ³,11.7667,3
+2026-12-24T23:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,wind_direction,deg,8.2533,3
+2026-12-24T23:00:00+05:30,"NSIT Dwarka, Delhi - CPCB",5622,wind_speed,m/s,0.09,3
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,co,Âµg/mÂ³,1360.0,1
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,no,Âµg/mÂ³,6.51,1
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,no2,Âµg/mÂ³,24.61,1
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,nox,ppb,18.38,1
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,o3,Âµg/mÂ³,27.43,1
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,pm10,Âµg/mÂ³,285.86,1
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,pm25,Âµg/mÂ³,188.91,1
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,relativehumidity,%,85.0,1
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,so2,Âµg/mÂ³,4.98,1
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,temperature,c,17.3,1
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,wind_direction,deg,182.5,1
+2026-12-24T21:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,wind_speed,m/s,1.1,1
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,co,Âµg/mÂ³,1275.0,4
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,no,Âµg/mÂ³,4.9725,4
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,no2,Âµg/mÂ³,21.805,4
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,nox,ppb,15.64,4
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,o3,Âµg/mÂ³,27.025,4
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,pm10,Âµg/mÂ³,262.24,4
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,pm25,Âµg/mÂ³,185.305,4
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,relativehumidity,%,83.7,4
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,so2,Âµg/mÂ³,4.36,4
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,temperature,c,17.15,4
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,wind_direction,deg,218.5005,4
+2026-12-24T22:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,wind_speed,m/s,0.725,4
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,co,Âµg/mÂ³,1540.0,3
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,no,Âµg/mÂ³,6.6633,3
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,no2,Âµg/mÂ³,38.46,3
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,nox,ppb,25.8767,3
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,o3,Âµg/mÂ³,12.2767,3
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,pm10,Âµg/mÂ³,256.7467,3
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,pm25,Âµg/mÂ³,176.8,3
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,relativehumidity,%,86.8667,3
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,so2,Âµg/mÂ³,3.9967,3
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,temperature,c,16.5,3
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,wind_direction,deg,220.87,3
+2026-12-24T23:00:00+05:30,"IGNOU_Maidan Garhi, Delhi - DPCC",6254666,wind_speed,m/s,0.6,3
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,co,Âµg/mÂ³,2220.0,1
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,no,Âµg/mÂ³,8.7,1
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,no2,Âµg/mÂ³,37.4,1
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,nox,ppb,26.9,1
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,o3,Âµg/mÂ³,4.1,1
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,pm10,Âµg/mÂ³,437.0,1
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,pm25,Âµg/mÂ³,299.0,1
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,relativehumidity,%,88.0,1
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,so2,Âµg/mÂ³,7.8,1
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,temperature,c,14.5,1
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,wind_direction,deg,229.0,1
+2026-12-24T21:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,wind_speed,m/s,0.9,1
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,co,Âµg/mÂ³,2162.5,4
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,no,Âµg/mÂ³,6.325,4
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,no2,Âµg/mÂ³,38.2,4
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,nox,ppb,25.45,4
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,o3,Âµg/mÂ³,4.525,4
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,pm10,Âµg/mÂ³,443.0,4
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,pm25,Âµg/mÂ³,300.0,4
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,relativehumidity,%,85.75,4
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,so2,Âµg/mÂ³,8.35,4
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,temperature,c,14.75,4
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,wind_direction,deg,241.0203,4
+2026-12-24T22:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,wind_speed,m/s,1.025,4
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,co,Âµg/mÂ³,1920.0,3
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,no,Âµg/mÂ³,2.4,3
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,no2,Âµg/mÂ³,31.1667,3
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,nox,ppb,18.5333,3
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,o3,Âµg/mÂ³,5.1667,3
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,pm10,Âµg/mÂ³,372.0,3
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,pm25,Âµg/mÂ³,256.0,3
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,relativehumidity,%,86.3333,3
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,so2,Âµg/mÂ³,8.1,3
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,temperature,c,14.6333,3
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,wind_direction,deg,250.606,3
+2026-12-24T23:00:00+05:30,"Dr. Karni Singh Shooting Range, Delhi - DPCC",6934,wind_speed,m/s,0.7667,3
+2026-12-24T21:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,co,Âµg/mÂ³,2550.0,1
+2026-12-24T21:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,no,Âµg/mÂ³,175.39,1
+2026-12-24T21:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,no2,Âµg/mÂ³,20.97,1
+2026-12-24T21:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,nox,ppb,153.73,1
+2026-12-24T21:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,o3,Âµg/mÂ³,35.79,1
+2026-12-24T21:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,pm10,Âµg/mÂ³,408.7,1
+2026-12-24T21:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,pm25,Âµg/mÂ³,221.5,1
+2026-12-24T22:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,co,Âµg/mÂ³,2012.5,4
+2026-12-24T22:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,no,Âµg/mÂ³,114.6,4
+2026-12-24T22:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,no2,Âµg/mÂ³,31.3725,4
+2026-12-24T22:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,nox,ppb,109.82,4
+2026-12-24T22:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,o3,Âµg/mÂ³,34.1425,4
+2026-12-24T22:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,pm10,Âµg/mÂ³,432.75,4
+2026-12-24T22:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,pm25,Âµg/mÂ³,229.775,4
+2026-12-24T23:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,co,Âµg/mÂ³,1066.6667,3
+2026-12-24T23:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,no,Âµg/mÂ³,30.6067,3
+2026-12-24T23:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,no2,Âµg/mÂ³,46.27,3
+2026-12-24T23:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,nox,ppb,49.4867,3
+2026-12-24T23:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,o3,Âµg/mÂ³,31.5067,3
+2026-12-24T23:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,pm10,Âµg/mÂ³,338.6,3
+2026-12-24T23:00:00+05:30,"IIT Delhi, Delhi - IITM",6148686,pm25,Âµg/mÂ³,214.9,3
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,co,Âµg/mÂ³,2850.0,1
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,no,Âµg/mÂ³,63.7,1
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,no2,Âµg/mÂ³,43.8,1
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,nox,ppb,75.1,1
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,o3,Âµg/mÂ³,4.3,1
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,pm10,Âµg/mÂ³,304.0,1
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,pm25,Âµg/mÂ³,207.0,1
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,relativehumidity,%,92.0,1
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,so2,Âµg/mÂ³,52.7,1
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,temperature,c,15.3,1
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,wind_direction,deg,35.0,1
+2026-12-24T21:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,co,Âµg/mÂ³,2940.0,4
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,no,Âµg/mÂ³,67.475,4
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,no2,Âµg/mÂ³,37.1,4
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,nox,ppb,74.55,4
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,o3,Âµg/mÂ³,4.5,4
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,pm10,Âµg/mÂ³,322.0,4
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,pm25,Âµg/mÂ³,226.0,4
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,relativehumidity,%,92.5,4
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,so2,Âµg/mÂ³,51.5,4
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,temperature,c,15.45,4
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,wind_direction,deg,35.0,4
+2026-12-24T22:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,co,Âµg/mÂ³,2826.6667,3
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,no,Âµg/mÂ³,67.7,3
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,no2,Âµg/mÂ³,35.9667,3
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,nox,ppb,74.1333,3
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,o3,Âµg/mÂ³,4.5,3
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,pm10,Âµg/mÂ³,339.0,3
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,pm25,Âµg/mÂ³,251.0,3
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,relativehumidity,%,92.6667,3
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,so2,Âµg/mÂ³,50.3667,3
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,temperature,c,15.8,3
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,wind_direction,deg,35.0,3
+2026-12-24T23:00:00+05:30,"Mandir Marg, Delhi - DPCC",6358,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,co,Âµg/mÂ³,2460.0,1
+2026-12-24T21:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,no,Âµg/mÂ³,16.11,1
+2026-12-24T21:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,no2,Âµg/mÂ³,83.29,1
+2026-12-24T21:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,nox,ppb,57.4,1
+2026-12-24T21:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,o3,Âµg/mÂ³,21.61,1
+2026-12-24T21:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,pm10,Âµg/mÂ³,318.64,1
+2026-12-24T21:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,pm25,Âµg/mÂ³,191.21,1
+2026-12-24T21:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,relativehumidity,%,82.0,1
+2026-12-24T21:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,so2,Âµg/mÂ³,4.39,1
+2026-12-24T21:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,temperature,c,16.1,1
+2026-12-24T21:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,wind_direction,deg,347.7,1
+2026-12-24T22:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,co,Âµg/mÂ³,2465.0,4
+2026-12-24T22:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,no,Âµg/mÂ³,14.9775,4
+2026-12-24T22:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,no2,Âµg/mÂ³,73.47,4
+2026-12-24T22:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,nox,ppb,51.26,4
+2026-12-24T22:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,o3,Âµg/mÂ³,21.3775,4
+2026-12-24T22:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,pm10,Âµg/mÂ³,325.1825,4
+2026-12-24T22:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,pm25,Âµg/mÂ³,197.1575,4
+2026-12-24T22:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,relativehumidity,%,83.375,4
+2026-12-24T22:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,so2,Âµg/mÂ³,4.6775,4
+2026-12-24T22:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,temperature,c,16.075,4
+2026-12-24T22:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,wind_direction,deg,16.6602,4
+2026-12-24T23:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,co,Âµg/mÂ³,2383.3333,3
+2026-12-24T23:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,no,Âµg/mÂ³,11.9967,3
+2026-12-24T23:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,no2,Âµg/mÂ³,54.62,3
+2026-12-24T23:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,nox,ppb,38.8033,3
+2026-12-24T23:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,o3,Âµg/mÂ³,18.4933,3
+2026-12-24T23:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,pm10,Âµg/mÂ³,313.4,3
+2026-12-24T23:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,pm25,Âµg/mÂ³,194.9767,3
+2026-12-24T23:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,relativehumidity,%,83.2333,3
+2026-12-24T23:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,so2,Âµg/mÂ³,4.3633,3
+2026-12-24T23:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,temperature,c,15.6,3
+2026-12-24T23:00:00+05:30,"NSUT Jaffarpur, Delhi - DPCC",6254664,wind_direction,deg,170.85,2
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,co,Âµg/mÂ³,2110.0,1
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,no,Âµg/mÂ³,53.64,1
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,no2,Âµg/mÂ³,22.71,1
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,nox,ppb,55.69,1
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,o3,Âµg/mÂ³,1.73,1
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,pm10,Âµg/mÂ³,254.73,1
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,pm25,Âµg/mÂ³,150.16,1
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,relativehumidity,%,94.5,1
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,so2,Âµg/mÂ³,2.39,1
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,temperature,c,13.8,1
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,wind_direction,deg,274.3,1
+2026-12-24T21:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,wind_speed,m/s,0.0,1
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,co,Âµg/mÂ³,2540.0,4
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,no,Âµg/mÂ³,66.5125,4
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,no2,Âµg/mÂ³,21.3475,4
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,nox,ppb,65.4325,4
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,o3,Âµg/mÂ³,1.7025,4
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,pm10,Âµg/mÂ³,274.05,4
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,pm25,Âµg/mÂ³,162.17,4
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,relativehumidity,%,95.25,4
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,so2,Âµg/mÂ³,2.25,4
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,temperature,c,13.675,4
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,wind_direction,deg,288.219,4
+2026-12-24T22:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,wind_speed,m/s,0.0,4
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,co,Âµg/mÂ³,3006.6667,3
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,no,Âµg/mÂ³,81.8567,3
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,no2,Âµg/mÂ³,20.6467,3
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,nox,ppb,77.53,3
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,o3,Âµg/mÂ³,1.5533,3
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,pm10,Âµg/mÂ³,294.66,3
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,pm25,Âµg/mÂ³,182.7567,3
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,relativehumidity,%,96.1333,3
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,so2,Âµg/mÂ³,1.58,3
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,temperature,c,13.6333,3
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,wind_direction,deg,289.5524,3
+2026-12-24T23:00:00+05:30,"Talkatora Garden, Delhi - DPCC",6254594,wind_speed,m/s,0.0,3
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,co,Âµg/mÂ³,9320.0,1
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,no,Âµg/mÂ³,186.0,1
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,no2,Âµg/mÂ³,52.1,1
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,nox,ppb,178.9,1
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,o3,Âµg/mÂ³,8.8,1
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,pm10,Âµg/mÂ³,465.0,1
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,pm25,Âµg/mÂ³,331.0,1
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,relativehumidity,%,90.0,1
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,so2,Âµg/mÂ³,6.9,1
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,temperature,c,16.0,1
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,wind_direction,deg,193.0,1
+2026-12-24T21:00:00+05:30,"R K Puram, Delhi - DPCC",17,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,co,Âµg/mÂ³,8852.5,4
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,no,Âµg/mÂ³,159.925,4
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,no2,Âµg/mÂ³,50.575,4
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,nox,ppb,156.9,4
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,o3,Âµg/mÂ³,7.825,4
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,pm10,Âµg/mÂ³,450.0,4
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,pm25,Âµg/mÂ³,335.0,4
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,relativehumidity,%,90.5,4
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,so2,Âµg/mÂ³,6.025,4
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,temperature,c,15.875,4
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,wind_direction,deg,162.3178,4
+2026-12-24T22:00:00+05:30,"R K Puram, Delhi - DPCC",17,wind_speed,m/s,0.35,4
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,co,Âµg/mÂ³,5626.6667,3
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,no,Âµg/mÂ³,72.7667,3
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,no2,Âµg/mÂ³,62.4,3
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,nox,ppb,92.5,3
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,o3,Âµg/mÂ³,8.5333,3
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,pm10,Âµg/mÂ³,458.0,3
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,pm25,Âµg/mÂ³,357.0,3
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,relativehumidity,%,90.6667,3
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,so2,Âµg/mÂ³,4.9333,3
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,temperature,c,16.2667,3
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,wind_direction,deg,88.6869,3
+2026-12-24T23:00:00+05:30,"R K Puram, Delhi - DPCC",17,wind_speed,m/s,0.4333,3
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,co,Âµg/mÂ³,3730.0,1
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,no,Âµg/mÂ³,65.0,1
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,no2,Âµg/mÂ³,65.6,1
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,nox,ppb,87.8,1
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,o3,Âµg/mÂ³,4.7,1
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,pm10,Âµg/mÂ³,449.0,1
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,pm25,Âµg/mÂ³,250.0,1
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,relativehumidity,%,90.0,1
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,so2,Âµg/mÂ³,46.6,1
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,temperature,c,16.4,1
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,wind_direction,deg,152.0,1
+2026-12-24T21:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,co,Âµg/mÂ³,3447.5,4
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,no,Âµg/mÂ³,56.575,4
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,no2,Âµg/mÂ³,63.675,4
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,nox,ppb,79.825,4
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,o3,Âµg/mÂ³,4.575,4
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,pm10,Âµg/mÂ³,418.0,4
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,pm25,Âµg/mÂ³,260.0,4
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,relativehumidity,%,89.75,4
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,so2,Âµg/mÂ³,47.975,4
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,temperature,c,16.475,4
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,wind_direction,deg,162.5063,4
+2026-12-24T22:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,co,Âµg/mÂ³,3133.3333,3
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,no,Âµg/mÂ³,47.7667,3
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,no2,Âµg/mÂ³,64.9667,3
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,nox,ppb,73.4,3
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,o3,Âµg/mÂ³,4.5333,3
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,pm10,Âµg/mÂ³,407.0,3
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,pm25,Âµg/mÂ³,266.0,3
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,relativehumidity,%,90.0,3
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,so2,Âµg/mÂ³,47.4,3
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,temperature,c,16.5333,3
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,wind_direction,deg,154.646,3
+2026-12-24T23:00:00+05:30,"Punjabi Bagh, Delhi - DPCC",50,wind_speed,m/s,0.4,3
+2026-12-24T21:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,co,Âµg/mÂ³,1810.0,1
+2026-12-24T21:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,no,Âµg/mÂ³,14.24,1
+2026-12-24T21:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,no2,Âµg/mÂ³,21.03,1
+2026-12-24T21:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,nox,ppb,41.65,1
+2026-12-24T21:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,o3,Âµg/mÂ³,14.27,1
+2026-12-24T21:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,pm10,Âµg/mÂ³,197.4,1
+2026-12-24T21:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,pm25,Âµg/mÂ³,112.5,1
+2026-12-24T21:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,so2,Âµg/mÂ³,3.81,1
+2026-12-24T21:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,temperature,c,15.76,1
+2026-12-24T21:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,wind_direction,deg,171.32,1
+2026-12-24T21:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,wind_speed,m/s,0.84,1
+2026-12-24T22:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,co,Âµg/mÂ³,1970.0,3
+2026-12-24T22:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,no,Âµg/mÂ³,14.65,3
+2026-12-24T22:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,no2,Âµg/mÂ³,19.24,3
+2026-12-24T22:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,nox,ppb,40.67,3
+2026-12-24T22:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,o3,Âµg/mÂ³,14.7333,3
+2026-12-24T22:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,pm10,Âµg/mÂ³,197.4333,3
+2026-12-24T22:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,pm25,Âµg/mÂ³,112.5333,3
+2026-12-24T22:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,so2,Âµg/mÂ³,3.79,3
+2026-12-24T22:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,temperature,c,15.82,3
+2026-12-24T22:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,wind_direction,deg,171.32,3
+2026-12-24T22:00:00+05:30,"New Industrial Town, Faridabad - HSPCB",10920,wind_speed,m/s,0.84,3
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,co,Âµg/mÂ³,3180.0,1
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,no,Âµg/mÂ³,15.38,1
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,no2,Âµg/mÂ³,23.84,1
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,nox,ppb,34.89,1
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,o3,Âµg/mÂ³,6.42,1
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,pm10,Âµg/mÂ³,395.7,1
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,pm25,Âµg/mÂ³,190.1,1
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,relativehumidity,%,14.17,1
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,so2,Âµg/mÂ³,6.65,1
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,temperature,c,15.6,1
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,wind_direction,deg,153.71,1
+2026-12-24T21:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,wind_speed,m/s,0.96,1
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,co,Âµg/mÂ³,1647.5,4
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,no,Âµg/mÂ³,15.3475,4
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,no2,Âµg/mÂ³,23.995,4
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,nox,ppb,35.435,4
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,o3,Âµg/mÂ³,6.385,4
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,pm10,Âµg/mÂ³,432.55,4
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,pm25,Âµg/mÂ³,207.8,4
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,relativehumidity,%,14.1425,4
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,so2,Âµg/mÂ³,3.845,4
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,temperature,c,15.54,4
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,wind_direction,deg,115.3774,4
+2026-12-24T22:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,wind_speed,m/s,0.96,4
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,co,Âµg/mÂ³,1376.6667,3
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,no,Âµg/mÂ³,15.02,3
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,no2,Âµg/mÂ³,24.8967,3
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,nox,ppb,34.21,3
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,o3,Âµg/mÂ³,6.0233,3
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,pm10,Âµg/mÂ³,378.5,3
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,pm25,Âµg/mÂ³,181.8667,3
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,relativehumidity,%,14.01,3
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,so2,Âµg/mÂ³,2.4267,3
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,temperature,c,15.2867,3
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,wind_direction,deg,166.0006,3
+2026-12-24T23:00:00+05:30,"Sector 11, Faridabad - HSPCB",10908,wind_speed,m/s,0.96,3
+2026-12-24T21:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,co,Âµg/mÂ³,630.0,1
+2026-12-24T21:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,no,Âµg/mÂ³,19.02,1
+2026-12-24T21:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,no2,Âµg/mÂ³,29.71,1
+2026-12-24T21:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,nox,ppb,40.57,1
+2026-12-24T21:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,o3,Âµg/mÂ³,21.16,1
+2026-12-24T21:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,pm10,Âµg/mÂ³,165.58,1
+2026-12-24T21:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,pm25,Âµg/mÂ³,97.82,1
+2026-12-24T21:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,relativehumidity,%,62.46,1
+2026-12-24T21:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,so2,Âµg/mÂ³,1.95,1
+2026-12-24T21:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,wind_direction,deg,170.59,1
+2026-12-24T21:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,wind_speed,m/s,0.79,1
+2026-12-24T22:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,co,Âµg/mÂ³,510.0,4
+2026-12-24T22:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,no,Âµg/mÂ³,20.995,4
+2026-12-24T22:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,no2,Âµg/mÂ³,30.4625,4
+2026-12-24T22:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,nox,ppb,40.025,4
+2026-12-24T22:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,o3,Âµg/mÂ³,21.6425,4
+2026-12-24T22:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,pm10,Âµg/mÂ³,163.1475,4
+2026-12-24T22:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,pm25,Âµg/mÂ³,96.3275,4
+2026-12-24T22:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,relativehumidity,%,62.56,4
+2026-12-24T22:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,so2,Âµg/mÂ³,1.83,4
+2026-12-24T22:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,wind_direction,deg,170.4,4
+2026-12-24T22:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,wind_speed,m/s,0.77,4
+2026-12-24T23:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,co,Âµg/mÂ³,590.0,3
+2026-12-24T23:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,no,Âµg/mÂ³,20.55,3
+2026-12-24T23:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,no2,Âµg/mÂ³,30.28,3
+2026-12-24T23:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,nox,ppb,42.3733,3
+2026-12-24T23:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,o3,Âµg/mÂ³,21.35,3
+2026-12-24T23:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,pm10,Âµg/mÂ³,158.98,3
+2026-12-24T23:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,pm25,Âµg/mÂ³,93.7733,3
+2026-12-24T23:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,relativehumidity,%,62.56,3
+2026-12-24T23:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,so2,Âµg/mÂ³,1.91,3
+2026-12-24T23:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,wind_direction,deg,170.3,3
+2026-12-24T23:00:00+05:30,"Sector 30, Faridabad - HSPCB",10820,wind_speed,m/s,0.75,3
+2026-12-24T21:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,co,Âµg/mÂ³,1770.0,1
+2026-12-24T21:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,no,Âµg/mÂ³,8.48,1
+2026-12-24T21:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,no2,Âµg/mÂ³,17.08,1
+2026-12-24T21:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,nox,ppb,15.98,1
+2026-12-24T21:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,o3,Âµg/mÂ³,5.09,1
+2026-12-24T21:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,pm10,Âµg/mÂ³,349.93,1
+2026-12-24T21:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,pm25,Âµg/mÂ³,166.53,1
+2026-12-24T22:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,co,Âµg/mÂ³,1840.0,4
+2026-12-24T22:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,no,Âµg/mÂ³,4.59,4
+2026-12-24T22:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,no2,Âµg/mÂ³,20.7575,4
+2026-12-24T22:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,nox,ppb,14.77,4
+2026-12-24T22:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,o3,Âµg/mÂ³,5.61,4
+2026-12-24T22:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,pm10,Âµg/mÂ³,325.74,4
+2026-12-24T22:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,pm25,Âµg/mÂ³,172.235,4
+2026-12-24T23:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,co,Âµg/mÂ³,2013.3333,3
+2026-12-24T23:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,no,Âµg/mÂ³,5.1367,3
+2026-12-24T23:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,no2,Âµg/mÂ³,22.7033,3
+2026-12-24T23:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,nox,ppb,16.25,3
+2026-12-24T23:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,o3,Âµg/mÂ³,6.09,3
+2026-12-24T23:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,pm10,Âµg/mÂ³,326.9267,3
+2026-12-24T23:00:00+05:30,"NISE Gwal Pahari, Gurugram - IITM",10921,pm25,Âµg/mÂ³,195.4367,3
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,co,Âµg/mÂ³,2300.0,1
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,no,Âµg/mÂ³,25.7,1
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,no2,Âµg/mÂ³,13.6,1
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,nox,ppb,28.1,1
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,o3,Âµg/mÂ³,5.4,1
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,pm10,Âµg/mÂ³,343.0,1
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,pm25,Âµg/mÂ³,175.0,1
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,relativehumidity,%,74.0,1
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,so2,Âµg/mÂ³,10.2,1
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,temperature,c,14.0,1
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,wind_direction,deg,352.0,1
+2026-12-24T21:00:00+05:30,"Pusa, Delhi - DPCC",6356,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,co,Âµg/mÂ³,2572.5,4
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,no,Âµg/mÂ³,36.8,4
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,no2,Âµg/mÂ³,9.0,4
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,nox,ppb,34.8,4
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,o3,Âµg/mÂ³,5.65,4
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,pm10,Âµg/mÂ³,349.0,4
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,pm25,Âµg/mÂ³,191.0,4
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,relativehumidity,%,74.0,4
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,so2,Âµg/mÂ³,10.225,4
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,temperature,c,14.0,4
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,wind_direction,deg,352.0,4
+2026-12-24T22:00:00+05:30,"Pusa, Delhi - DPCC",6356,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,co,Âµg/mÂ³,3070.0,3
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,no,Âµg/mÂ³,36.7667,3
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,no2,Âµg/mÂ³,11.1667,3
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,nox,ppb,35.8667,3
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,o3,Âµg/mÂ³,6.0,3
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,pm10,Âµg/mÂ³,349.0,3
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,pm25,Âµg/mÂ³,217.0,3
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,relativehumidity,%,74.0,3
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,so2,Âµg/mÂ³,12.1,3
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,temperature,c,14.2667,3
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,wind_direction,deg,352.0,3
+2026-12-24T23:00:00+05:30,"Pusa, Delhi - DPCC",6356,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Alipur, Delhi - DPCC",6932,co,Âµg/mÂ³,2260.0,1
+2026-12-24T21:00:00+05:30,"Alipur, Delhi - DPCC",6932,no,Âµg/mÂ³,19.2,1
+2026-12-24T21:00:00+05:30,"Alipur, Delhi - DPCC",6932,no2,Âµg/mÂ³,58.8,1
+2026-12-24T21:00:00+05:30,"Alipur, Delhi - DPCC",6932,nox,ppb,46.9,1
+2026-12-24T21:00:00+05:30,"Alipur, Delhi - DPCC",6932,o3,Âµg/mÂ³,0.5,1
+2026-12-24T21:00:00+05:30,"Alipur, Delhi - DPCC",6932,pm10,Âµg/mÂ³,466.0,1
+2026-12-24T21:00:00+05:30,"Alipur, Delhi - DPCC",6932,pm25,Âµg/mÂ³,245.0,1
+2026-12-24T21:00:00+05:30,"Alipur, Delhi - DPCC",6932,relativehumidity,%,98.0,1
+2026-12-24T21:00:00+05:30,"Alipur, Delhi - DPCC",6932,so2,Âµg/mÂ³,4.9,1
+2026-12-24T21:00:00+05:30,"Alipur, Delhi - DPCC",6932,temperature,c,14.1,1
+2026-12-24T21:00:00+05:30,"Alipur, Delhi - DPCC",6932,wind_direction,deg,9.0,1
+2026-12-24T22:00:00+05:30,"Alipur, Delhi - DPCC",6932,co,Âµg/mÂ³,2695.0,4
+2026-12-24T22:00:00+05:30,"Alipur, Delhi - DPCC",6932,no,Âµg/mÂ³,23.675,4
+2026-12-24T22:00:00+05:30,"Alipur, Delhi - DPCC",6932,no2,Âµg/mÂ³,50.5,4
+2026-12-24T22:00:00+05:30,"Alipur, Delhi - DPCC",6932,nox,ppb,46.1,4
+2026-12-24T22:00:00+05:30,"Alipur, Delhi - DPCC",6932,o3,Âµg/mÂ³,0.775,4
+2026-12-24T22:00:00+05:30,"Alipur, Delhi - DPCC",6932,pm10,Âµg/mÂ³,525.0,4
+2026-12-24T22:00:00+05:30,"Alipur, Delhi - DPCC",6932,pm25,Âµg/mÂ³,293.0,4
+2026-12-24T22:00:00+05:30,"Alipur, Delhi - DPCC",6932,relativehumidity,%,98.0,4
+2026-12-24T22:00:00+05:30,"Alipur, Delhi - DPCC",6932,so2,Âµg/mÂ³,6.0,4
+2026-12-24T22:00:00+05:30,"Alipur, Delhi - DPCC",6932,temperature,c,13.775,4
+2026-12-24T22:00:00+05:30,"Alipur, Delhi - DPCC",6932,wind_direction,deg,9.0,4
+2026-12-24T23:00:00+05:30,"Alipur, Delhi - DPCC",6932,co,Âµg/mÂ³,2265.0,2
+2026-12-24T23:00:00+05:30,"Alipur, Delhi - DPCC",6932,no,Âµg/mÂ³,22.5,3
+2026-12-24T23:00:00+05:30,"Alipur, Delhi - DPCC",6932,no2,Âµg/mÂ³,43.5667,3
+2026-12-24T23:00:00+05:30,"Alipur, Delhi - DPCC",6932,nox,ppb,41.4667,3
+2026-12-24T23:00:00+05:30,"Alipur, Delhi - DPCC",6932,o3,Âµg/mÂ³,0.6667,3
+2026-12-24T23:00:00+05:30,"Alipur, Delhi - DPCC",6932,pm10,Âµg/mÂ³,544.0,3
+2026-12-24T23:00:00+05:30,"Alipur, Delhi - DPCC",6932,pm25,Âµg/mÂ³,317.0,3
+2026-12-24T23:00:00+05:30,"Alipur, Delhi - DPCC",6932,relativehumidity,%,98.0,3
+2026-12-24T23:00:00+05:30,"Alipur, Delhi - DPCC",6932,so2,Âµg/mÂ³,6.5,3
+2026-12-24T23:00:00+05:30,"Alipur, Delhi - DPCC",6932,temperature,c,13.6333,3
+2026-12-24T23:00:00+05:30,"Alipur, Delhi - DPCC",6932,wind_direction,deg,9.0,3
+2026-12-24T21:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,no,Âµg/mÂ³,73.2,1
+2026-12-24T21:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,no2,Âµg/mÂ³,37.0,1
+2026-12-24T21:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,nox,ppb,79.2,1
+2026-12-24T21:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,o3,Âµg/mÂ³,12.33,1
+2026-12-24T21:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,pm10,Âµg/mÂ³,535.0,1
+2026-12-24T21:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,pm25,Âµg/mÂ³,306.0,1
+2026-12-24T21:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,relativehumidity,%,91.0,1
+2026-12-24T21:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,temperature,c,16.8,1
+2026-12-24T21:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,wind_direction,deg,64.0,1
+2026-12-24T21:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,no,Âµg/mÂ³,51.85,4
+2026-12-24T22:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,no2,Âµg/mÂ³,35.775,4
+2026-12-24T22:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,nox,ppb,61.175,4
+2026-12-24T22:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,o3,Âµg/mÂ³,13.955,4
+2026-12-24T22:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,pm10,Âµg/mÂ³,501.5,4
+2026-12-24T22:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,pm25,Âµg/mÂ³,292.25,4
+2026-12-24T22:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,relativehumidity,%,91.0,4
+2026-12-24T22:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,temperature,c,16.75,4
+2026-12-24T22:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,wind_direction,deg,268.1684,4
+2026-12-24T22:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,no,Âµg/mÂ³,16.1667,3
+2026-12-24T23:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,no2,Âµg/mÂ³,27.9667,3
+2026-12-24T23:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,nox,ppb,28.0333,3
+2026-12-24T23:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,o3,Âµg/mÂ³,11.5567,3
+2026-12-24T23:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,pm10,Âµg/mÂ³,401.0,3
+2026-12-24T23:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,pm25,Âµg/mÂ³,251.0,3
+2026-12-24T23:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,relativehumidity,%,91.3333,3
+2026-12-24T23:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,temperature,c,17.1,3
+2026-12-24T23:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,wind_direction,deg,156.6792,3
+2026-12-24T23:00:00+05:30,"Indirapuram, Ghaziabad - UPPCB",6924,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,co,Âµg/mÂ³,2190.0,1
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,no,Âµg/mÂ³,32.13,1
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,no2,Âµg/mÂ³,113.0,1
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,nox,ppb,84.8,1
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,o3,Âµg/mÂ³,3.21,1
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,pm10,Âµg/mÂ³,167.06,1
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,pm25,Âµg/mÂ³,106.41,1
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,relativehumidity,%,87.62,1
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,so2,Âµg/mÂ³,8.27,1
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,temperature,c,19.76,1
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,wind_direction,deg,176.51,1
+2026-12-24T21:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,wind_speed,m/s,0.95,1
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,co,Âµg/mÂ³,2175.0,4
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,no,Âµg/mÂ³,71.5725,4
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,no2,Âµg/mÂ³,120.985,4
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,nox,ppb,120.6075,4
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,o3,Âµg/mÂ³,3.1625,4
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,pm10,Âµg/mÂ³,164.5275,4
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,pm25,Âµg/mÂ³,104.795,4
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,relativehumidity,%,89.125,4
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,so2,Âµg/mÂ³,7.9875,4
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,temperature,c,19.515,4
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,wind_direction,deg,177.4696,4
+2026-12-24T22:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,wind_speed,m/s,0.82,4
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,co,Âµg/mÂ³,2376.6667,3
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,no,Âµg/mÂ³,86.97,3
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,no2,Âµg/mÂ³,114.78,3
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,nox,ppb,129.7133,3
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,o3,Âµg/mÂ³,4.25,3
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,pm10,Âµg/mÂ³,159.94,3
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,pm25,Âµg/mÂ³,101.8767,3
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,relativehumidity,%,90.9033,3
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,so2,Âµg/mÂ³,7.87,3
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,temperature,c,19.1167,3
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,wind_direction,deg,153.6622,3
+2026-12-24T23:00:00+05:30,"Govindpuram, Ghaziabad - UPPCB",6311324,wind_speed,m/s,0.6167,3
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,co,Âµg/mÂ³,1120.0,1
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,no,Âµg/mÂ³,108.8,1
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,no2,Âµg/mÂ³,102.7,1
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,nox,ppb,143.1,1
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,o3,Âµg/mÂ³,8.4,1
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,pm10,Âµg/mÂ³,241.0,1
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,pm25,Âµg/mÂ³,182.0,1
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,relativehumidity,%,93.0,1
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,so2,Âµg/mÂ³,8.7,1
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,temperature,c,18.8,1
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,wind_direction,deg,134.0,1
+2026-12-24T21:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,co,Âµg/mÂ³,1162.5,4
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,no,Âµg/mÂ³,105.225,4
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,no2,Âµg/mÂ³,88.825,4
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,nox,ppb,132.8,4
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,o3,Âµg/mÂ³,9.65,4
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,pm10,Âµg/mÂ³,236.5,4
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,pm25,Âµg/mÂ³,180.25,4
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,relativehumidity,%,93.75,4
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,so2,Âµg/mÂ³,7.775,4
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,temperature,c,18.775,4
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,wind_direction,deg,134.25,4
+2026-12-24T22:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,co,Âµg/mÂ³,643.3333,3
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,no,Âµg/mÂ³,47.9,3
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,no2,Âµg/mÂ³,89.1333,3
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,nox,ppb,86.3333,3
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,o3,Âµg/mÂ³,9.7,3
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,pm10,Âµg/mÂ³,223.0,3
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,pm25,Âµg/mÂ³,175.0,3
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,relativehumidity,%,93.3333,3
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,so2,Âµg/mÂ³,7.0,3
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,temperature,c,18.5667,3
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,wind_direction,deg,276.2532,3
+2026-12-24T23:00:00+05:30,"Vasundhara, Ghaziabad - UPPCB",5665,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,co,Âµg/mÂ³,4570.0,1
+2026-12-24T21:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,o3,Âµg/mÂ³,8.38,1
+2026-12-24T21:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,pm10,Âµg/mÂ³,360.67,1
+2026-12-24T21:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,pm25,Âµg/mÂ³,270.51,1
+2026-12-24T21:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,relativehumidity,%,83.05,1
+2026-12-24T21:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,so2,Âµg/mÂ³,12.35,1
+2026-12-24T21:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,temperature,c,20.62,1
+2026-12-24T21:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,wind_direction,deg,11.35,1
+2026-12-24T21:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,wind_speed,m/s,0.31,1
+2026-12-24T22:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,co,Âµg/mÂ³,4680.0,4
+2026-12-24T22:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,o3,Âµg/mÂ³,8.51,4
+2026-12-24T22:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,pm10,Âµg/mÂ³,337.435,4
+2026-12-24T22:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,pm25,Âµg/mÂ³,253.0775,4
+2026-12-24T22:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,relativehumidity,%,84.3725,4
+2026-12-24T22:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,so2,Âµg/mÂ³,12.615,4
+2026-12-24T22:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,temperature,c,20.325,4
+2026-12-24T22:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,wind_direction,deg,11.59,4
+2026-12-24T22:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,wind_speed,m/s,0.6275,4
+2026-12-24T23:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,co,Âµg/mÂ³,4246.6667,3
+2026-12-24T23:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,o3,Âµg/mÂ³,7.7467,3
+2026-12-24T23:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,pm10,Âµg/mÂ³,305.4967,3
+2026-12-24T23:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,pm25,Âµg/mÂ³,229.12,3
+2026-12-24T23:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,relativehumidity,%,85.7933,3
+2026-12-24T23:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,so2,Âµg/mÂ³,10.2367,3
+2026-12-24T23:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,temperature,c,20.0467,3
+2026-12-24T23:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,wind_direction,deg,11.1567,3
+2026-12-24T23:00:00+05:30,"Ved Vihar-Loni, Ghaziabad - UPPCB",6299678,wind_speed,m/s,0.4233,3
+2026-12-24T21:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,co,Âµg/mÂ³,560.0,1
+2026-12-24T21:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,no,Âµg/mÂ³,14.88,1
+2026-12-24T21:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,no2,Âµg/mÂ³,12.84,1
+2026-12-24T21:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,nox,ppb,18.64,1
+2026-12-24T21:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,o3,Âµg/mÂ³,22.88,1
+2026-12-24T21:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,pm10,Âµg/mÂ³,188.56,1
+2026-12-24T21:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,pm25,Âµg/mÂ³,114.48,1
+2026-12-24T21:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,relativehumidity,%,88.54,1
+2026-12-24T21:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,temperature,c,17.85,1
+2026-12-24T21:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,wind_direction,deg,185.25,1
+2026-12-24T21:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,wind_speed,m/s,0.52,1
+2026-12-24T22:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,co,Âµg/mÂ³,567.5,4
+2026-12-24T22:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,no,Âµg/mÂ³,18.7075,4
+2026-12-24T22:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,no2,Âµg/mÂ³,24.945,4
+2026-12-24T22:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,nox,ppb,28.0375,4
+2026-12-24T22:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,o3,Âµg/mÂ³,22.9675,4
+2026-12-24T22:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,pm10,Âµg/mÂ³,211.06,4
+2026-12-24T22:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,pm25,Âµg/mÂ³,128.175,4
+2026-12-24T22:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,relativehumidity,%,84.3275,4
+2026-12-24T22:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,temperature,c,18.8975,4
+2026-12-24T22:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,wind_direction,deg,127.3082,4
+2026-12-24T22:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,wind_speed,m/s,1.1725,4
+2026-12-24T23:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,co,Âµg/mÂ³,523.3333,3
+2026-12-24T23:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,no,Âµg/mÂ³,13.7833,3
+2026-12-24T23:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,no2,Âµg/mÂ³,26.53,3
+2026-12-24T23:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,nox,ppb,24.9133,3
+2026-12-24T23:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,o3,Âµg/mÂ³,24.7033,3
+2026-12-24T23:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,pm10,Âµg/mÂ³,236.7,3
+2026-12-24T23:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,pm25,Âµg/mÂ³,143.7067,3
+2026-12-24T23:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,relativehumidity,%,80.6333,3
+2026-12-24T23:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,temperature,c,19.2933,3
+2026-12-24T23:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,wind_direction,deg,114.2224,3
+2026-12-24T23:00:00+05:30,"Wave City, Ghaziabad - UPPCB",6458520,wind_speed,m/s,1.1967,3
+2026-12-24T21:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,co,Âµg/mÂ³,6430.0,1
+2026-12-24T21:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,no,Âµg/mÂ³,106.5,1
+2026-12-24T21:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,no2,Âµg/mÂ³,122.0,1
+2026-12-24T21:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,nox,ppb,6.9,1
+2026-12-24T21:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,o3,Âµg/mÂ³,2.1,1
+2026-12-24T21:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,relativehumidity,%,74.0,1
+2026-12-24T21:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,so2,Âµg/mÂ³,15.2,1
+2026-12-24T21:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,temperature,c,22.0,1
+2026-12-24T21:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,wind_direction,deg,103.0,1
+2026-12-24T21:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,co,Âµg/mÂ³,7076.6667,3
+2026-12-24T22:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,no,Âµg/mÂ³,144.325,4
+2026-12-24T22:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,no2,Âµg/mÂ³,93.125,4
+2026-12-24T22:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,nox,ppb,6.875,4
+2026-12-24T22:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,o3,Âµg/mÂ³,5.225,4
+2026-12-24T22:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,relativehumidity,%,77.5,4
+2026-12-24T22:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,so2,Âµg/mÂ³,10.75,4
+2026-12-24T22:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,temperature,c,21.55,4
+2026-12-24T22:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,wind_direction,deg,93.4323,4
+2026-12-24T22:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,co,Âµg/mÂ³,6765.0,2
+2026-12-24T23:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,no,Âµg/mÂ³,189.0333,3
+2026-12-24T23:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,no2,Âµg/mÂ³,110.0333,3
+2026-12-24T23:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,nox,ppb,6.8,3
+2026-12-24T23:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,o3,Âµg/mÂ³,4.7333,3
+2026-12-24T23:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,relativehumidity,%,79.6667,3
+2026-12-24T23:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,so2,Âµg/mÂ³,15.4333,3
+2026-12-24T23:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,temperature,c,21.0667,3
+2026-12-24T23:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,wind_direction,deg,107.5535,3
+2026-12-24T23:00:00+05:30,"Loni, Ghaziabad - UPPCB",7005,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,co,Âµg/mÂ³,3450.0,1
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,no,Âµg/mÂ³,44.5,1
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,no2,Âµg/mÂ³,60.5,1
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,nox,ppb,68.4,1
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,o3,Âµg/mÂ³,3.43,1
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,pm10,Âµg/mÂ³,230.0,1
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,pm25,Âµg/mÂ³,160.0,1
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,relativehumidity,%,76.0,1
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,so2,Âµg/mÂ³,8.8,1
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,temperature,c,20.6,1
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,wind_direction,deg,338.0,1
+2026-12-24T21:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,co,Âµg/mÂ³,4046.6667,3
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,no,Âµg/mÂ³,48.125,4
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,no2,Âµg/mÂ³,61.525,4
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,nox,ppb,71.875,4
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,o3,Âµg/mÂ³,3.7825,4
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,pm10,Âµg/mÂ³,236.5,4
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,pm25,Âµg/mÂ³,165.0,4
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,relativehumidity,%,76.5,4
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,so2,Âµg/mÂ³,9.625,4
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,temperature,c,20.425,4
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,wind_direction,deg,300.7577,4
+2026-12-24T22:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,co,Âµg/mÂ³,1550.0,3
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,no,Âµg/mÂ³,42.5333,3
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,no2,Âµg/mÂ³,60.0333,3
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,nox,ppb,66.5,3
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,o3,Âµg/mÂ³,3.14,3
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,pm10,Âµg/mÂ³,256.0,3
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,pm25,Âµg/mÂ³,180.0,3
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,relativehumidity,%,76.3333,3
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,so2,Âµg/mÂ³,9.8333,3
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,temperature,c,20.8667,3
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,wind_direction,deg,251.5365,3
+2026-12-24T23:00:00+05:30,"Sanjay Nagar, Ghaziabad - UPPCB",10919,wind_speed,m/s,0.3667,3
+2026-12-24T21:00:00+05:30,"Sector - 62, Noida - IITM",5616,co,Âµg/mÂ³,4690.0,1
+2026-12-24T21:00:00+05:30,"Sector - 62, Noida - IITM",5616,no,Âµg/mÂ³,26.05,1
+2026-12-24T21:00:00+05:30,"Sector - 62, Noida - IITM",5616,no2,Âµg/mÂ³,136.22,1
+2026-12-24T21:00:00+05:30,"Sector - 62, Noida - IITM",5616,nox,ppb,4.73,1
+2026-12-24T21:00:00+05:30,"Sector - 62, Noida - IITM",5616,pm10,Âµg/mÂ³,342.54,1
+2026-12-24T21:00:00+05:30,"Sector - 62, Noida - IITM",5616,pm25,Âµg/mÂ³,51.25,1
+2026-12-24T22:00:00+05:30,"Sector - 62, Noida - IITM",5616,co,Âµg/mÂ³,4910.0,4
+2026-12-24T22:00:00+05:30,"Sector - 62, Noida - IITM",5616,no,Âµg/mÂ³,37.91,4
+2026-12-24T22:00:00+05:30,"Sector - 62, Noida - IITM",5616,no2,Âµg/mÂ³,99.445,4
+2026-12-24T22:00:00+05:30,"Sector - 62, Noida - IITM",5616,nox,ppb,3.45,4
+2026-12-24T22:00:00+05:30,"Sector - 62, Noida - IITM",5616,pm10,Âµg/mÂ³,371.2475,4
+2026-12-24T22:00:00+05:30,"Sector - 62, Noida - IITM",5616,pm25,Âµg/mÂ³,22.0825,4
+2026-12-24T23:00:00+05:30,"Sector - 62, Noida - IITM",5616,co,Âµg/mÂ³,3833.3333,3
+2026-12-24T23:00:00+05:30,"Sector - 62, Noida - IITM",5616,no,Âµg/mÂ³,27.7267,3
+2026-12-24T23:00:00+05:30,"Sector - 62, Noida - IITM",5616,no2,Âµg/mÂ³,74.1067,3
+2026-12-24T23:00:00+05:30,"Sector - 62, Noida - IITM",5616,nox,ppb,2.7967,3
+2026-12-24T23:00:00+05:30,"Sector - 62, Noida - IITM",5616,pm10,Âµg/mÂ³,327.5467,3
+2026-12-24T23:00:00+05:30,"Sector - 62, Noida - IITM",5616,pm25,Âµg/mÂ³,16.8833,3
+2026-12-24T21:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,co,Âµg/mÂ³,2740.0,1
+2026-12-24T21:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,no,Âµg/mÂ³,82.49,1
+2026-12-24T21:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,no2,Âµg/mÂ³,33.98,1
+2026-12-24T21:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,nox,ppb,85.14,1
+2026-12-24T21:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,o3,Âµg/mÂ³,1.91,1
+2026-12-24T21:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,pm10,Âµg/mÂ³,307.97,1
+2026-12-24T21:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,pm25,Âµg/mÂ³,173.59,1
+2026-12-24T21:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,relativehumidity,%,93.4,1
+2026-12-24T21:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,so2,Âµg/mÂ³,1.47,1
+2026-12-24T21:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,temperature,c,15.2,1
+2026-12-24T21:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,wind_direction,deg,138.6,1
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,co,Âµg/mÂ³,2647.5,4
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,no,Âµg/mÂ³,77.9575,4
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,no2,Âµg/mÂ³,31.715,4
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,nox,ppb,80.2525,4
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,o3,Âµg/mÂ³,3.4975,4
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,pm10,Âµg/mÂ³,328.28,4
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,pm25,Âµg/mÂ³,181.3075,4
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,relativehumidity,%,94.2,4
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,so2,Âµg/mÂ³,1.9125,4
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,temperature,c,15.55,4
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,wind_direction,deg,136.5012,4
+2026-12-24T22:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,wind_speed,m/s,0.425,4
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,co,Âµg/mÂ³,2770.0,3
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,no,Âµg/mÂ³,65.1867,3
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,no2,Âµg/mÂ³,29.8633,3
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,nox,ppb,68.8833,3
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,o3,Âµg/mÂ³,2.5233,3
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,pm10,Âµg/mÂ³,330.5533,3
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,pm25,Âµg/mÂ³,185.7033,3
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,relativehumidity,%,93.2333,3
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,so2,Âµg/mÂ³,1.9467,3
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,temperature,c,16.0667,3
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,wind_direction,deg,130.31,3
+2026-12-24T23:00:00+05:30,"Cantonment Area, Delhi - DPCC",6257818,wind_speed,m/s,0.4,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,co,Âµg/mÂ³,4390.0,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,no,Âµg/mÂ³,84.0,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,no2,Âµg/mÂ³,62.9,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,nox,ppb,101.7,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,o3,Âµg/mÂ³,6.4,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,pm10,Âµg/mÂ³,561.0,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,pm25,Âµg/mÂ³,312.0,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,relativehumidity,%,84.0,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,so2,Âµg/mÂ³,3.3,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,temperature,c,14.4,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,wind_direction,deg,163.0,1
+2026-12-24T21:00:00+05:30,"Bawana, Delhi - DPCC",8472,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,co,Âµg/mÂ³,4675.0,4
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,no,Âµg/mÂ³,89.55,4
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,no2,Âµg/mÂ³,55.25,4
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,nox,ppb,102.2,4
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,o3,Âµg/mÂ³,6.375,4
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,pm10,Âµg/mÂ³,599.0,4
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,pm25,Âµg/mÂ³,351.0,4
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,relativehumidity,%,84.75,4
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,so2,Âµg/mÂ³,3.1,4
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,temperature,c,14.375,4
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,wind_direction,deg,181.2987,4
+2026-12-24T22:00:00+05:30,"Bawana, Delhi - DPCC",8472,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,co,Âµg/mÂ³,4633.3333,3
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,no,Âµg/mÂ³,83.3,3
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,no2,Âµg/mÂ³,47.0667,3
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,nox,ppb,92.7667,3
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,o3,Âµg/mÂ³,6.1667,3
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,pm10,Âµg/mÂ³,536.0,3
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,pm25,Âµg/mÂ³,320.0,3
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,relativehumidity,%,86.0,3
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,so2,Âµg/mÂ³,2.9,3
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,temperature,c,14.3,3
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,wind_direction,deg,187.0,3
+2026-12-24T23:00:00+05:30,"Bawana, Delhi - DPCC",8472,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,relativehumidity,%,92.93,1
+2026-12-24T22:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,co,Âµg/mÂ³,730.0,4
+2026-12-24T22:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,no,Âµg/mÂ³,10.15,4
+2026-12-24T22:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,no2,Âµg/mÂ³,21.645,4
+2026-12-24T22:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,nox,ppb,19.7675,4
+2026-12-24T22:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,o3,Âµg/mÂ³,8.7175,4
+2026-12-24T22:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,pm10,Âµg/mÂ³,228.55,4
+2026-12-24T22:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,pm25,Âµg/mÂ³,133.85,4
+2026-12-24T22:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,relativehumidity,%,92.93,3
+2026-12-24T22:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,so2,Âµg/mÂ³,6.975,4
+2026-12-24T22:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,wind_direction,deg,322.0283,4
+2026-12-24T22:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,wind_speed,m/s,0.8675,4
+2026-12-24T23:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,co,Âµg/mÂ³,710.0,3
+2026-12-24T23:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,no,Âµg/mÂ³,10.34,3
+2026-12-24T23:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,no2,Âµg/mÂ³,22.2,3
+2026-12-24T23:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,nox,ppb,20.2133,3
+2026-12-24T23:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,o3,Âµg/mÂ³,8.4333,3
+2026-12-24T23:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,pm10,Âµg/mÂ³,247.8333,3
+2026-12-24T23:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,pm25,Âµg/mÂ³,143.8667,3
+2026-12-24T23:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,relativehumidity,%,92.95,3
+2026-12-24T23:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,so2,Âµg/mÂ³,7.0467,3
+2026-12-24T23:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,wind_direction,deg,8.4477,3
+2026-12-24T23:00:00+05:30,"IHBAS, Dilshad Garden, Delhi - CPCB",6359,wind_speed,m/s,0.89,3
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,co,Âµg/mÂ³,3920.0,1
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,no,Âµg/mÂ³,90.0,1
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,no2,Âµg/mÂ³,62.1,1
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,nox,ppb,106.2,1
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,o3,Âµg/mÂ³,3.5,1
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,pm10,Âµg/mÂ³,725.0,1
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,pm25,Âµg/mÂ³,520.0,1
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,relativehumidity,%,88.0,1
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,so2,Âµg/mÂ³,27.7,1
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,temperature,c,17.2,1
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,wind_direction,deg,294.0,1
+2026-12-24T21:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,co,Âµg/mÂ³,3015.0,4
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,no,Âµg/mÂ³,60.025,4
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,no2,Âµg/mÂ³,70.675,4
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,nox,ppb,86.375,4
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,o3,Âµg/mÂ³,3.5,4
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,pm10,Âµg/mÂ³,674.0,4
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,pm25,Âµg/mÂ³,444.0,4
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,relativehumidity,%,86.5,4
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,so2,Âµg/mÂ³,27.65,4
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,temperature,c,18.0,4
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,wind_direction,deg,295.9995,4
+2026-12-24T22:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,co,Âµg/mÂ³,1850.0,3
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,no,Âµg/mÂ³,70.7667,3
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,no2,Âµg/mÂ³,68.7333,3
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,nox,ppb,94.1333,3
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,o3,Âµg/mÂ³,3.2667,3
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,pm10,Âµg/mÂ³,460.0,3
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,pm25,Âµg/mÂ³,307.0,3
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,relativehumidity,%,83.6667,3
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,so2,Âµg/mÂ³,24.0333,3
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,temperature,c,17.9,3
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,wind_direction,deg,299.9954,3
+2026-12-24T23:00:00+05:30,"Nehru Nagar, Delhi - DPCC",8365,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"ITO, Delhi - CPCB",5613,co,Âµg/mÂ³,900.0,1
+2026-12-24T21:00:00+05:30,"ITO, Delhi - CPCB",5613,no,Âµg/mÂ³,32.8,1
+2026-12-24T21:00:00+05:30,"ITO, Delhi - CPCB",5613,no2,Âµg/mÂ³,59.6,1
+2026-12-24T21:00:00+05:30,"ITO, Delhi - CPCB",5613,nox,ppb,58.3,1
+2026-12-24T21:00:00+05:30,"ITO, Delhi - CPCB",5613,o3,Âµg/mÂ³,6.2,1
+2026-12-24T21:00:00+05:30,"ITO, Delhi - CPCB",5613,pm10,Âµg/mÂ³,440.0,1
+2026-12-24T21:00:00+05:30,"ITO, Delhi - CPCB",5613,pm25,Âµg/mÂ³,255.01,1
+2026-12-24T21:00:00+05:30,"ITO, Delhi - CPCB",5613,so2,Âµg/mÂ³,45.2,1
+2026-12-24T22:00:00+05:30,"ITO, Delhi - CPCB",5613,co,Âµg/mÂ³,1017.5,4
+2026-12-24T22:00:00+05:30,"ITO, Delhi - CPCB",5613,no,Âµg/mÂ³,32.025,4
+2026-12-24T22:00:00+05:30,"ITO, Delhi - CPCB",5613,no2,Âµg/mÂ³,53.175,4
+2026-12-24T22:00:00+05:30,"ITO, Delhi - CPCB",5613,nox,ppb,54.325,4
+2026-12-24T22:00:00+05:30,"ITO, Delhi - CPCB",5613,o3,Âµg/mÂ³,6.85,4
+2026-12-24T22:00:00+05:30,"ITO, Delhi - CPCB",5613,pm10,Âµg/mÂ³,458.75,4
+2026-12-24T22:00:00+05:30,"ITO, Delhi - CPCB",5613,pm25,Âµg/mÂ³,275.9075,4
+2026-12-24T22:00:00+05:30,"ITO, Delhi - CPCB",5613,so2,Âµg/mÂ³,45.0,4
+2026-12-24T23:00:00+05:30,"ITO, Delhi - CPCB",5613,co,Âµg/mÂ³,690.0,3
+2026-12-24T23:00:00+05:30,"ITO, Delhi - CPCB",5613,no,Âµg/mÂ³,32.2,3
+2026-12-24T23:00:00+05:30,"ITO, Delhi - CPCB",5613,no2,Âµg/mÂ³,55.2,3
+2026-12-24T23:00:00+05:30,"ITO, Delhi - CPCB",5613,nox,ppb,55.5333,3
+2026-12-24T23:00:00+05:30,"ITO, Delhi - CPCB",5613,o3,Âµg/mÂ³,6.3667,3
+2026-12-24T23:00:00+05:30,"ITO, Delhi - CPCB",5613,pm10,Âµg/mÂ³,463.0,3
+2026-12-24T23:00:00+05:30,"ITO, Delhi - CPCB",5613,pm25,Âµg/mÂ³,308.0,3
+2026-12-24T23:00:00+05:30,"ITO, Delhi - CPCB",5613,so2,Âµg/mÂ³,44.9667,3
+2026-12-24T21:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,co,Âµg/mÂ³,3520.0,1
+2026-12-24T21:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,no,Âµg/mÂ³,25.71,1
+2026-12-24T21:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,no2,Âµg/mÂ³,27.65,1
+2026-12-24T21:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,nox,ppb,35.62,1
+2026-12-24T21:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,o3,Âµg/mÂ³,17.52,1
+2026-12-24T21:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,pm10,Âµg/mÂ³,435.77,1
+2026-12-24T21:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,pm25,Âµg/mÂ³,220.55,1
+2026-12-24T22:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,co,Âµg/mÂ³,3435.0,4
+2026-12-24T22:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,no,Âµg/mÂ³,30.55,4
+2026-12-24T22:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,no2,Âµg/mÂ³,27.6,4
+2026-12-24T22:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,nox,ppb,39.515,4
+2026-12-24T22:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,o3,Âµg/mÂ³,13.2225,4
+2026-12-24T22:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,pm10,Âµg/mÂ³,423.935,4
+2026-12-24T22:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,pm25,Âµg/mÂ³,251.0725,4
+2026-12-24T23:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,co,Âµg/mÂ³,3103.3333,3
+2026-12-24T23:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,no,Âµg/mÂ³,26.1467,3
+2026-12-24T23:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,no2,Âµg/mÂ³,27.2733,3
+2026-12-24T23:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,nox,ppb,35.7633,3
+2026-12-24T23:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,o3,Âµg/mÂ³,12.14,3
+2026-12-24T23:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,pm10,Âµg/mÂ³,403.8567,3
+2026-12-24T23:00:00+05:30,"CRRI Mathura Road, Delhi - IITM",5627,pm25,Âµg/mÂ³,246.8767,3
+2026-12-24T21:00:00+05:30,"Shadipur, Delhi - CPCB",5630,co,Âµg/mÂ³,370.0,1
+2026-12-24T21:00:00+05:30,"Shadipur, Delhi - CPCB",5630,no,Âµg/mÂ³,29.51,1
+2026-12-24T21:00:00+05:30,"Shadipur, Delhi - CPCB",5630,no2,Âµg/mÂ³,80.65,1
+2026-12-24T21:00:00+05:30,"Shadipur, Delhi - CPCB",5630,nox,ppb,66.48,1
+2026-12-24T21:00:00+05:30,"Shadipur, Delhi - CPCB",5630,o3,Âµg/mÂ³,7.26,1
+2026-12-24T21:00:00+05:30,"Shadipur, Delhi - CPCB",5630,pm10,Âµg/mÂ³,326.4,1
+2026-12-24T21:00:00+05:30,"Shadipur, Delhi - CPCB",5630,pm25,Âµg/mÂ³,127.5,1
+2026-12-24T21:00:00+05:30,"Shadipur, Delhi - CPCB",5630,relativehumidity,%,79.44,1
+2026-12-24T21:00:00+05:30,"Shadipur, Delhi - CPCB",5630,so2,Âµg/mÂ³,9.3,1
+2026-12-24T21:00:00+05:30,"Shadipur, Delhi - CPCB",5630,wind_direction,deg,137.5,1
+2026-12-24T21:00:00+05:30,"Shadipur, Delhi - CPCB",5630,wind_speed,m/s,0.23,1
+2026-12-24T22:00:00+05:30,"Shadipur, Delhi - CPCB",5630,co,Âµg/mÂ³,365.0,4
+2026-12-24T22:00:00+05:30,"Shadipur, Delhi - CPCB",5630,no,Âµg/mÂ³,24.5,4
+2026-12-24T22:00:00+05:30,"Shadipur, Delhi - CPCB",5630,no2,Âµg/mÂ³,70.635,4
+2026-12-24T22:00:00+05:30,"Shadipur, Delhi - CPCB",5630,nox,ppb,56.1625,4
+2026-12-24T22:00:00+05:30,"Shadipur, Delhi - CPCB",5630,o3,Âµg/mÂ³,7.5675,4
+2026-12-24T22:00:00+05:30,"Shadipur, Delhi - CPCB",5630,pm10,Âµg/mÂ³,306.975,4
+2026-12-24T22:00:00+05:30,"Shadipur, Delhi - CPCB",5630,pm25,Âµg/mÂ³,114.95,4
+2026-12-24T22:00:00+05:30,"Shadipur, Delhi - CPCB",5630,relativehumidity,%,82.6175,4
+2026-12-24T22:00:00+05:30,"Shadipur, Delhi - CPCB",5630,so2,Âµg/mÂ³,9.65,4
+2026-12-24T22:00:00+05:30,"Shadipur, Delhi - CPCB",5630,wind_direction,deg,173.4611,4
+2026-12-24T22:00:00+05:30,"Shadipur, Delhi - CPCB",5630,wind_speed,m/s,0.0675,4
+2026-12-24T23:00:00+05:30,"Shadipur, Delhi - CPCB",5630,co,Âµg/mÂ³,346.6667,3
+2026-12-24T23:00:00+05:30,"Shadipur, Delhi - CPCB",5630,no,Âµg/mÂ³,27.6667,3
+2026-12-24T23:00:00+05:30,"Shadipur, Delhi - CPCB",5630,no2,Âµg/mÂ³,71.96,3
+2026-12-24T23:00:00+05:30,"Shadipur, Delhi - CPCB",5630,nox,ppb,59.9133,3
+2026-12-24T23:00:00+05:30,"Shadipur, Delhi - CPCB",5630,o3,Âµg/mÂ³,7.3167,3
+2026-12-24T23:00:00+05:30,"Shadipur, Delhi - CPCB",5630,pm10,Âµg/mÂ³,270.1667,3
+2026-12-24T23:00:00+05:30,"Shadipur, Delhi - CPCB",5630,pm25,Âµg/mÂ³,112.5667,3
+2026-12-24T23:00:00+05:30,"Shadipur, Delhi - CPCB",5630,relativehumidity,%,86.3233,3
+2026-12-24T23:00:00+05:30,"Shadipur, Delhi - CPCB",5630,so2,Âµg/mÂ³,9.0667,3
+2026-12-24T23:00:00+05:30,"Shadipur, Delhi - CPCB",5630,wind_direction,deg,205.092,3
+2026-12-24T23:00:00+05:30,"Shadipur, Delhi - CPCB",5630,wind_speed,m/s,0.0333,3
+2026-12-24T21:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,co,Âµg/mÂ³,1220.0,1
+2026-12-24T21:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,no,Âµg/mÂ³,4.4,1
+2026-12-24T21:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,no2,Âµg/mÂ³,99.49,1
+2026-12-24T21:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,nox,ppb,92.29,1
+2026-12-24T21:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,o3,Âµg/mÂ³,2.53,1
+2026-12-24T21:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,pm10,Âµg/mÂ³,423.9,1
+2026-12-24T21:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,pm25,Âµg/mÂ³,152.5,1
+2026-12-24T21:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,relativehumidity,%,1.58,1
+2026-12-24T21:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,wind_direction,deg,266.71,1
+2026-12-24T21:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,wind_speed,m/s,1.0,1
+2026-12-24T22:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,co,Âµg/mÂ³,1180.0,4
+2026-12-24T22:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,no,Âµg/mÂ³,4.4975,4
+2026-12-24T22:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,no2,Âµg/mÂ³,99.845,4
+2026-12-24T22:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,nox,ppb,89.9275,4
+2026-12-24T22:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,o3,Âµg/mÂ³,1.4975,4
+2026-12-24T22:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,pm10,Âµg/mÂ³,419.8,4
+2026-12-24T22:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,pm25,Âµg/mÂ³,149.875,4
+2026-12-24T22:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,relativehumidity,%,1.5475,4
+2026-12-24T22:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,wind_direction,deg,264.8525,4
+2026-12-24T22:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,wind_speed,m/s,0.995,4
+2026-12-24T23:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,co,Âµg/mÂ³,1900.0,3
+2026-12-24T23:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,no,Âµg/mÂ³,4.4467,3
+2026-12-24T23:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,no2,Âµg/mÂ³,100.02,3
+2026-12-24T23:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,nox,ppb,92.57,3
+2026-12-24T23:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,o3,Âµg/mÂ³,0.6567,3
+2026-12-24T23:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,pm10,Âµg/mÂ³,418.2333,3
+2026-12-24T23:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,pm25,Âµg/mÂ³,148.9,3
+2026-12-24T23:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,relativehumidity,%,1.52,3
+2026-12-24T23:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,wind_direction,deg,265.2668,3
+2026-12-24T23:00:00+05:30,"Vikas Sadan, Gurugram - HSPCB",301,wind_speed,m/s,0.9967,3
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,co,Âµg/mÂ³,1170.0,1
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,no,Âµg/mÂ³,16.7,1
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,no2,Âµg/mÂ³,22.26,1
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,nox,ppb,38.16,1
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,o3,Âµg/mÂ³,7.43,1
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,pm10,Âµg/mÂ³,272.2,1
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,pm25,Âµg/mÂ³,145.04,1
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,relativehumidity,%,99.63,1
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,so2,Âµg/mÂ³,7.82,1
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,temperature,c,14.81,1
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,wind_direction,deg,297.16,1
+2026-12-24T21:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,wind_speed,m/s,0.17,1
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,co,Âµg/mÂ³,1292.5,4
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,no,Âµg/mÂ³,16.09,4
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,no2,Âµg/mÂ³,22.1425,4
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,nox,ppb,38.15,4
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,o3,Âµg/mÂ³,7.115,4
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,pm10,Âµg/mÂ³,371.3325,4
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,pm25,Âµg/mÂ³,177.3075,4
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,relativehumidity,%,99.63,4
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,so2,Âµg/mÂ³,7.4425,4
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,temperature,c,14.65,4
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,wind_direction,deg,344.6327,4
+2026-12-24T22:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,wind_speed,m/s,0.0875,4
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,co,Âµg/mÂ³,1506.6667,3
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,no,Âµg/mÂ³,16.1067,3
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,no2,Âµg/mÂ³,21.9867,3
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,nox,ppb,38.9233,3
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,o3,Âµg/mÂ³,7.1233,3
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,pm10,Âµg/mÂ³,423.2267,3
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,pm25,Âµg/mÂ³,205.95,3
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,relativehumidity,%,99.63,3
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,so2,Âµg/mÂ³,7.4533,3
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,temperature,c,14.83,3
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,wind_direction,deg,323.2836,3
+2026-12-24T23:00:00+05:30,"Teri Gram, Gurugram - HSPCB",10900,wind_speed,m/s,0.1733,3
+2026-12-24T21:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,co,Âµg/mÂ³,1500.0,1
+2026-12-24T21:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,no,Âµg/mÂ³,25.75,1
+2026-12-24T21:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,no2,Âµg/mÂ³,34.53,1
+2026-12-24T21:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,nox,ppb,55.79,1
+2026-12-24T21:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,o3,Âµg/mÂ³,16.24,1
+2026-12-24T21:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,pm10,Âµg/mÂ³,383.4,1
+2026-12-24T21:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,pm25,Âµg/mÂ³,191.7,1
+2026-12-24T21:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,so2,Âµg/mÂ³,5.67,1
+2026-12-24T21:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,temperature,c,17.7,1
+2026-12-24T21:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,wind_direction,deg,299.1,1
+2026-12-24T21:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,wind_speed,m/s,1.25,1
+2026-12-24T22:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,co,Âµg/mÂ³,1457.5,4
+2026-12-24T22:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,no,Âµg/mÂ³,25.71,4
+2026-12-24T22:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,no2,Âµg/mÂ³,33.485,4
+2026-12-24T22:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,nox,ppb,55.9875,4
+2026-12-24T22:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,o3,Âµg/mÂ³,16.22,4
+2026-12-24T22:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,pm10,Âµg/mÂ³,302.775,4
+2026-12-24T22:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,pm25,Âµg/mÂ³,151.6,4
+2026-12-24T22:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,so2,Âµg/mÂ³,5.32,4
+2026-12-24T22:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,temperature,c,17.6675,4
+2026-12-24T22:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,wind_direction,deg,320.2192,4
+2026-12-24T22:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,wind_speed,m/s,0.865,4
+2026-12-24T23:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,co,Âµg/mÂ³,1213.3333,3
+2026-12-24T23:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,no,Âµg/mÂ³,24.7367,3
+2026-12-24T23:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,no2,Âµg/mÂ³,34.3367,3
+2026-12-24T23:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,nox,ppb,58.1333,3
+2026-12-24T23:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,o3,Âµg/mÂ³,15.7367,3
+2026-12-24T23:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,pm10,Âµg/mÂ³,222.1333,3
+2026-12-24T23:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,pm25,Âµg/mÂ³,111.0667,3
+2026-12-24T23:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,so2,Âµg/mÂ³,4.7667,3
+2026-12-24T23:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,temperature,c,17.7167,3
+2026-12-24T23:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,wind_direction,deg,75.1128,3
+2026-12-24T23:00:00+05:30,"Sector-51, Gurugram - HSPCB",10825,wind_speed,m/s,1.2233,3
+2026-12-24T21:00:00+05:30,"Sirifort, Delhi - CPCB",5586,co,Âµg/mÂ³,3210.0,1
+2026-12-24T21:00:00+05:30,"Sirifort, Delhi - CPCB",5586,no,Âµg/mÂ³,15.25,1
+2026-12-24T21:00:00+05:30,"Sirifort, Delhi - CPCB",5586,no2,Âµg/mÂ³,44.55,1
+2026-12-24T21:00:00+05:30,"Sirifort, Delhi - CPCB",5586,nox,ppb,36.1,1
+2026-12-24T21:00:00+05:30,"Sirifort, Delhi - CPCB",5586,o3,Âµg/mÂ³,9.25,1
+2026-12-24T21:00:00+05:30,"Sirifort, Delhi - CPCB",5586,pm10,Âµg/mÂ³,474.48,1
+2026-12-24T21:00:00+05:30,"Sirifort, Delhi - CPCB",5586,pm25,Âµg/mÂ³,327.82,1
+2026-12-24T21:00:00+05:30,"Sirifort, Delhi - CPCB",5586,relativehumidity,%,93.28,1
+2026-12-24T21:00:00+05:30,"Sirifort, Delhi - CPCB",5586,so2,Âµg/mÂ³,16.55,1
+2026-12-24T21:00:00+05:30,"Sirifort, Delhi - CPCB",5586,temperature,c,15.53,1
+2026-12-24T21:00:00+05:30,"Sirifort, Delhi - CPCB",5586,wind_direction,deg,39.3,1
+2026-12-24T22:00:00+05:30,"Sirifort, Delhi - CPCB",5586,co,Âµg/mÂ³,3150.0,4
+2026-12-24T22:00:00+05:30,"Sirifort, Delhi - CPCB",5586,no,Âµg/mÂ³,14.47,4
+2026-12-24T22:00:00+05:30,"Sirifort, Delhi - CPCB",5586,no2,Âµg/mÂ³,44.3125,4
+2026-12-24T22:00:00+05:30,"Sirifort, Delhi - CPCB",5586,nox,ppb,35.335,4
+2026-12-24T22:00:00+05:30,"Sirifort, Delhi - CPCB",5586,o3,Âµg/mÂ³,9.2825,4
+2026-12-24T22:00:00+05:30,"Sirifort, Delhi - CPCB",5586,pm10,Âµg/mÂ³,471.3825,4
+2026-12-24T22:00:00+05:30,"Sirifort, Delhi - CPCB",5586,pm25,Âµg/mÂ³,344.715,4
+2026-12-24T22:00:00+05:30,"Sirifort, Delhi - CPCB",5586,relativehumidity,%,93.715,4
+2026-12-24T22:00:00+05:30,"Sirifort, Delhi - CPCB",5586,so2,Âµg/mÂ³,15.3425,4
+2026-12-24T22:00:00+05:30,"Sirifort, Delhi - CPCB",5586,temperature,c,15.585,4
+2026-12-24T22:00:00+05:30,"Sirifort, Delhi - CPCB",5586,wind_direction,deg,39.3525,4
+2026-12-24T23:00:00+05:30,"Sirifort, Delhi - CPCB",5586,co,Âµg/mÂ³,3023.3333,3
+2026-12-24T23:00:00+05:30,"Sirifort, Delhi - CPCB",5586,no,Âµg/mÂ³,14.2367,3
+2026-12-24T23:00:00+05:30,"Sirifort, Delhi - CPCB",5586,no2,Âµg/mÂ³,44.2333,3
+2026-12-24T23:00:00+05:30,"Sirifort, Delhi - CPCB",5586,nox,ppb,35.1067,3
+2026-12-24T23:00:00+05:30,"Sirifort, Delhi - CPCB",5586,o3,Âµg/mÂ³,9.3333,3
+2026-12-24T23:00:00+05:30,"Sirifort, Delhi - CPCB",5586,pm10,Âµg/mÂ³,436.4067,3
+2026-12-24T23:00:00+05:30,"Sirifort, Delhi - CPCB",5586,pm25,Âµg/mÂ³,320.0,3
+2026-12-24T23:00:00+05:30,"Sirifort, Delhi - CPCB",5586,relativehumidity,%,93.9033,3
+2026-12-24T23:00:00+05:30,"Sirifort, Delhi - CPCB",5586,so2,Âµg/mÂ³,14.4067,3
+2026-12-24T23:00:00+05:30,"Sirifort, Delhi - CPCB",5586,temperature,c,15.4367,3
+2026-12-24T23:00:00+05:30,"Sirifort, Delhi - CPCB",5586,wind_direction,deg,39.2833,3
+2026-12-24T21:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,co,Âµg/mÂ³,2160.0,1
+2026-12-24T21:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,no,Âµg/mÂ³,81.55,1
+2026-12-24T21:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,no2,Âµg/mÂ³,35.88,1
+2026-12-24T21:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,nox,ppb,85.42,1
+2026-12-24T21:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,o3,Âµg/mÂ³,8.47,1
+2026-12-24T21:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,pm10,Âµg/mÂ³,352.9,1
+2026-12-24T21:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,pm25,Âµg/mÂ³,173.7,1
+2026-12-24T22:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,co,Âµg/mÂ³,2035.0,4
+2026-12-24T22:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,no,Âµg/mÂ³,71.3275,4
+2026-12-24T22:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,no2,Âµg/mÂ³,29.6875,4
+2026-12-24T22:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,nox,ppb,73.775,4
+2026-12-24T22:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,o3,Âµg/mÂ³,7.8125,4
+2026-12-24T22:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,pm10,Âµg/mÂ³,325.95,4
+2026-12-24T22:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,pm25,Âµg/mÂ³,164.075,4
+2026-12-24T23:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,co,Âµg/mÂ³,1886.6667,3
+2026-12-24T23:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,no,Âµg/mÂ³,69.3867,3
+2026-12-24T23:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,no2,Âµg/mÂ³,27.55,3
+2026-12-24T23:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,nox,ppb,71.0467,3
+2026-12-24T23:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,o3,Âµg/mÂ³,9.4,3
+2026-12-24T23:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,pm10,Âµg/mÂ³,297.6667,3
+2026-12-24T23:00:00+05:30,"IMD Lodhi Road, Delhi - IITM",5634,pm25,Âµg/mÂ³,147.1,3
+2026-12-24T21:00:00+05:30,"Sector-1, Noida - UPPCB",6980,co,Âµg/mÂ³,1850.0,1
+2026-12-24T21:00:00+05:30,"Sector-1, Noida - UPPCB",6980,no,Âµg/mÂ³,24.0,1
+2026-12-24T21:00:00+05:30,"Sector-1, Noida - UPPCB",6980,no2,Âµg/mÂ³,52.0,1
+2026-12-24T21:00:00+05:30,"Sector-1, Noida - UPPCB",6980,nox,ppb,47.2,1
+2026-12-24T21:00:00+05:30,"Sector-1, Noida - UPPCB",6980,o3,Âµg/mÂ³,13.23,1
+2026-12-24T21:00:00+05:30,"Sector-1, Noida - UPPCB",6980,pm10,Âµg/mÂ³,152.0,1
+2026-12-24T21:00:00+05:30,"Sector-1, Noida - UPPCB",6980,pm25,Âµg/mÂ³,108.0,1
+2026-12-24T21:00:00+05:30,"Sector-1, Noida - UPPCB",6980,relativehumidity,%,61.0,1
+2026-12-24T21:00:00+05:30,"Sector-1, Noida - UPPCB",6980,so2,Âµg/mÂ³,7.5,1
+2026-12-24T21:00:00+05:30,"Sector-1, Noida - UPPCB",6980,temperature,c,19.6,1
+2026-12-24T21:00:00+05:30,"Sector-1, Noida - UPPCB",6980,wind_speed,m/s,0.6,1
+2026-12-24T22:00:00+05:30,"Sector-1, Noida - UPPCB",6980,co,Âµg/mÂ³,1476.6667,3
+2026-12-24T22:00:00+05:30,"Sector-1, Noida - UPPCB",6980,no,Âµg/mÂ³,15.2,4
+2026-12-24T22:00:00+05:30,"Sector-1, Noida - UPPCB",6980,no2,Âµg/mÂ³,42.825,4
+2026-12-24T22:00:00+05:30,"Sector-1, Noida - UPPCB",6980,nox,ppb,35.15,4
+2026-12-24T22:00:00+05:30,"Sector-1, Noida - UPPCB",6980,o3,Âµg/mÂ³,13.185,4
+2026-12-24T22:00:00+05:30,"Sector-1, Noida - UPPCB",6980,pm10,Âµg/mÂ³,142.75,4
+2026-12-24T22:00:00+05:30,"Sector-1, Noida - UPPCB",6980,pm25,Âµg/mÂ³,102.5,4
+2026-12-24T22:00:00+05:30,"Sector-1, Noida - UPPCB",6980,relativehumidity,%,59.75,4
+2026-12-24T22:00:00+05:30,"Sector-1, Noida - UPPCB",6980,so2,Âµg/mÂ³,6.85,4
+2026-12-24T22:00:00+05:30,"Sector-1, Noida - UPPCB",6980,temperature,c,19.85,4
+2026-12-24T22:00:00+05:30,"Sector-1, Noida - UPPCB",6980,wind_speed,m/s,0.575,4
+2026-12-24T23:00:00+05:30,"Sector-1, Noida - UPPCB",6980,co,Âµg/mÂ³,1246.6667,3
+2026-12-24T23:00:00+05:30,"Sector-1, Noida - UPPCB",6980,no,Âµg/mÂ³,10.2667,3
+2026-12-24T23:00:00+05:30,"Sector-1, Noida - UPPCB",6980,no2,Âµg/mÂ³,36.9,3
+2026-12-24T23:00:00+05:30,"Sector-1, Noida - UPPCB",6980,nox,ppb,27.9667,3
+2026-12-24T23:00:00+05:30,"Sector-1, Noida - UPPCB",6980,o3,Âµg/mÂ³,13.0433,3
+2026-12-24T23:00:00+05:30,"Sector-1, Noida - UPPCB",6980,pm10,Âµg/mÂ³,115.0,3
+2026-12-24T23:00:00+05:30,"Sector-1, Noida - UPPCB",6980,pm25,Âµg/mÂ³,86.0,3
+2026-12-24T23:00:00+05:30,"Sector-1, Noida - UPPCB",6980,relativehumidity,%,62.3333,3
+2026-12-24T23:00:00+05:30,"Sector-1, Noida - UPPCB",6980,so2,Âµg/mÂ³,5.8,3
+2026-12-24T23:00:00+05:30,"Sector-1, Noida - UPPCB",6980,temperature,c,19.1333,3
+2026-12-24T23:00:00+05:30,"Sector-1, Noida - UPPCB",6980,wind_speed,m/s,0.5,3
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,co,Âµg/mÂ³,390.0,1
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,no,Âµg/mÂ³,3.0,1
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,no2,Âµg/mÂ³,22.0,1
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,nox,ppb,14.1,1
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,o3,Âµg/mÂ³,11.1,1
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,pm10,Âµg/mÂ³,163.0,1
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,pm25,Âµg/mÂ³,109.0,1
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,relativehumidity,%,79.0,1
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,so2,Âµg/mÂ³,10.3,1
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,temperature,c,21.5,1
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,wind_direction,deg,287.0,1
+2026-12-24T21:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,co,Âµg/mÂ³,365.0,4
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,no,Âµg/mÂ³,3.95,4
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,no2,Âµg/mÂ³,22.55,4
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,nox,ppb,15.2,4
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,o3,Âµg/mÂ³,10.85,4
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,pm10,Âµg/mÂ³,158.25,4
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,pm25,Âµg/mÂ³,105.75,4
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,relativehumidity,%,80.5,4
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,so2,Âµg/mÂ³,9.75,4
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,temperature,c,21.75,4
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,wind_direction,deg,269.499,4
+2026-12-24T22:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,co,Âµg/mÂ³,395.0,2
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,no,Âµg/mÂ³,4.0333,3
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,no2,Âµg/mÂ³,22.8667,3
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,nox,ppb,15.4,3
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,o3,Âµg/mÂ³,10.7333,3
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,pm10,Âµg/mÂ³,144.0,3
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,pm25,Âµg/mÂ³,96.0,3
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,relativehumidity,%,81.3333,3
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,so2,Âµg/mÂ³,10.45,2
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,temperature,c,21.2667,3
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,wind_direction,deg,282.3997,3
+2026-12-24T23:00:00+05:30,"Sector - 125, Noida - UPPCB",5598,wind_speed,m/s,0.3,3
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,co,Âµg/mÂ³,5430.0,1
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,no,Âµg/mÂ³,88.3,1
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,no2,Âµg/mÂ³,92.5,1
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,nox,ppb,120.8,1
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,o3,Âµg/mÂ³,3.5,1
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,pm10,Âµg/mÂ³,743.0,1
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,pm25,Âµg/mÂ³,368.0,1
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,relativehumidity,%,86.0,1
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,so2,Âµg/mÂ³,9.9,1
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,temperature,c,15.1,1
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,wind_direction,deg,307.0,1
+2026-12-24T21:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,wind_speed,m/s,0.3,1
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,co,Âµg/mÂ³,4957.5,4
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,no,Âµg/mÂ³,76.075,4
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,no2,Âµg/mÂ³,84.675,4
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,nox,ppb,107.075,4
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,o3,Âµg/mÂ³,3.925,4
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,pm10,Âµg/mÂ³,631.0,4
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,pm25,Âµg/mÂ³,360.0,4
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,relativehumidity,%,87.0,4
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,so2,Âµg/mÂ³,9.05,4
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,temperature,c,15.075,4
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,wind_direction,deg,276.1747,4
+2026-12-24T22:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,wind_speed,m/s,0.3,4
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,co,Âµg/mÂ³,4103.3333,3
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,no,Âµg/mÂ³,52.3333,3
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,no2,Âµg/mÂ³,91.6667,3
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,nox,ppb,91.1,3
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,o3,Âµg/mÂ³,3.9333,3
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,pm10,Âµg/mÂ³,547.0,3
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,pm25,Âµg/mÂ³,355.0,3
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,relativehumidity,%,88.0,3
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,so2,Âµg/mÂ³,8.5333,3
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,temperature,c,15.2,3
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,wind_direction,deg,98.9948,3
+2026-12-24T23:00:00+05:30,"Wazirpur, Delhi - DPCC",8915,wind_speed,m/s,0.5,3
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,co,Âµg/mÂ³,2640.0,1
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,no,Âµg/mÂ³,67.6,1
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,no2,Âµg/mÂ³,101.5,1
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,nox,ppb,108.9,1
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,o3,Âµg/mÂ³,7.1,1
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,pm10,Âµg/mÂ³,173.0,1
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,pm25,Âµg/mÂ³,130.0,1
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,relativehumidity,%,87.0,1
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,so2,Âµg/mÂ³,18.9,1
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,temperature,c,20.3,1
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,wind_direction,deg,107.0,1
+2026-12-24T21:00:00+05:30,"Sector-116, Noida - UPPCB",6988,wind_speed,m/s,0.6,1
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,co,Âµg/mÂ³,1767.5,4
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,no,Âµg/mÂ³,34.25,4
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,no2,Âµg/mÂ³,94.1,4
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,nox,ppb,77.9,4
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,o3,Âµg/mÂ³,6.8675,4
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,pm10,Âµg/mÂ³,164.25,4
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,pm25,Âµg/mÂ³,123.5,4
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,relativehumidity,%,86.5,4
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,so2,Âµg/mÂ³,18.375,4
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,temperature,c,20.575,4
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,wind_direction,deg,130.7864,4
+2026-12-24T22:00:00+05:30,"Sector-116, Noida - UPPCB",6988,wind_speed,m/s,0.9,4
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,co,Âµg/mÂ³,1200.0,3
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,no,Âµg/mÂ³,15.3,3
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,no2,Âµg/mÂ³,86.2333,3
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,nox,ppb,58.2667,3
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,o3,Âµg/mÂ³,6.7367,3
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,pm10,Âµg/mÂ³,138.0,3
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,pm25,Âµg/mÂ³,104.0,3
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,relativehumidity,%,87.0,3
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,so2,Âµg/mÂ³,18.0,3
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,temperature,c,20.3,3
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,wind_direction,deg,92.958,3
+2026-12-24T23:00:00+05:30,"Sector-116, Noida - UPPCB",6988,wind_speed,m/s,0.5,3
