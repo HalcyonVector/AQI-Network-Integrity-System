@@ -289,6 +289,6 @@ def test_replication_legend_explains_the_2026_square_only_when_it_is_drawn():
     assert (
         "<rect" in with_live
         and "2026, its own test run once" in with_live
-        and "border-radius:1px;background:#6fbfb2" in with_live
+        and "border-radius:1px;background:var(--s1)" in with_live
     )
     assert "<rect" not in without and "2026, its own test" not in without

@@ -31,14 +31,8 @@ def test_panorama_covers_india_and_marks_a_missing_city():
 
 
 def test_header_renders_without_any_data():
-    page = th.header_html("", "Built today.", [], None, None, None)
-    assert "not available" in page and "no data" in page
-
-
-def test_season_strip_leaves_missing_days_empty():
-    d = pd.DataFrame({"date": ["2026-11-01", "2026-11-03"], "median_pm25": [40.0, 80.0]})
-    out = th.season_strip_html(None, d)
-    assert "02 Nov: no data" in out and "1 of 2 days over 60" in out
+    page, ground = th.header_html("", "Built today.", None, None)
+    assert "not available" in page and "no data" in page and ground.startswith("#")
 
 
 def _snap(n, at="13-12-2026 11:00:00"):
@@ -54,8 +48,8 @@ def _snap(n, at="13-12-2026 11:00:00"):
 def test_header_prefers_a_fresh_snapshot_and_says_when_it_was_taken():
     nat = pd.DataFrame({"date": ["2026-12-09"], "median_pm25": [57.0]})
     full = pd.DataFrame({"city": ["Delhi", "Mumbai"], "pm25": [97.0, 71.0]})
-    page = th.header_html("", "", [], None, nat, full, _snap(120))
-    assert "24 hours to 13 Dec 2026, 11:00" in page and 'r-num">50<' in page and "to 09 Dec" in page
+    page, _ = th.header_html("", "", nat, full, _snap(120))
+    assert "24 hours to 13 Dec 2026, 11:00" in page and 'r-num">50<' in page
     assert "Delhi: PM2.5 120" in page and "Mumbai, Mumbai" not in page
     assert "Gateway of India, Mumbai: no current reading" in page  # one station is not a city average
 
@@ -64,8 +58,8 @@ def test_header_falls_back_when_the_snapshot_is_thin_or_older_than_the_full_day(
     nat = pd.DataFrame({"date": ["2026-12-09"], "median_pm25": [57.0]})
     full = pd.DataFrame({"city": ["Delhi"], "pm25": [97.0]})
     for snap in (None, _snap(20), _snap(120, "08-12-2026 11:00:00")):
-        page = th.header_html("", "", [], None, nat, full, snap)
-        assert "median station, 09 Dec 2026" in page and "Delhi: PM2.5 97" in page and "s-note" not in page
+        page, _ = th.header_html("", "", nat, full, snap)
+        assert "median station, 09 Dec 2026" in page and "Delhi: PM2.5 97" in page
 
 
 def test_snapshot_drops_stations_that_stopped_updating():

@@ -66,7 +66,7 @@ def test_national_html_escapes_and_degrades():
     assert "&lt;i&gt;S" in out and "<i>S</i>" not in out
     stn = dn.national_stations_html(status.assign(state="S", completeness=1.0, failing_share=0.1, reason="x", city="C"))
     assert "&lt;b&gt;X" in stn and "<b>X</b>" not in stn and "S: 1 station" in stn
-    assert "Not enough days" in out and "15 Nov 2026" in out
+    assert "City levels not available" in out and 'id="levels"' not in out and "15 Nov 2026" in out
     assert dn.band(95)[1] == "91 to 120" and dn.band(1000)[1] == "above 250"
 
 

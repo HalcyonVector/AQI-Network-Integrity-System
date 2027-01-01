@@ -16,7 +16,7 @@ import numpy as np
 import pandas as pd
 
 NA = '<p class="muted">{}</p>'
-LEVEL_COLOUR = {"ok": "#6fbfb2", "watch": "#dfb277", "flag": "#d9897c", "none": "#6b7b7e"}
+LEVEL_COLOUR = {"ok": "var(--s1)", "watch": "var(--watch)", "flag": "var(--bad)", "none": "var(--none)"}
 LEVEL_LABEL = {
     "ok": "consistent with neighbours",
     "watch": "on watch",
@@ -120,13 +120,13 @@ def completeness_matrix_svg(comp: pd.DataFrame | None) -> str:
             else:
                 a = 0.15 + 0.85 * min(max(v[0], 0), 1)
                 parts.append(
-                    f'<rect x="{x}" y="{y}" width="{cw - 1}" height="{ch - 1}" rx="1.5" fill="#6fbfb2" fill-opacity="{a:.2f}">'
+                    f'<rect x="{x}" y="{y}" width="{cw - 1}" height="{ch - 1}" rx="1.5" fill="var(--s1)" fill-opacity="{a:.2f}">'
                     f"<title>{_esc(s)} {m}: {v[0] * 100:.0f}% of hours, {int(v[1])} station(s)</title></rect>"
                 )
     parts.append("</svg>")
     return (
         "".join(parts)
-        + '<div class="legend"><span>brighter = more of the month reported</span><span>empty cell = no station reported</span></div>'
+        + '<div class="legend"><span>darker = more of the month reported</span><span>empty cell = no station reported</span></div>'
     )
 
 
@@ -166,7 +166,7 @@ def india_map_svg(master: pd.DataFrame | None, audit: pd.DataFrame | None, year:
             y = 10 + (lat1 - r.latitude) / (lat1 - lat0) * ph
             rad = 2.2 + min(int(r.years_with_pm25), 10) * 0.35
             parts.append(
-                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{rad:.1f}" fill="{LEVEL_COLOUR[level]}" fill-opacity=".85" stroke="#0b1519" stroke-width=".6">'
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{rad:.1f}" fill="{LEVEL_COLOUR[level]}" fill-opacity=".85" stroke="var(--stroke)" stroke-width=".6">'
                 f"<title>{_esc(r.name)}: {LEVEL_LABEL[level]}, {int(r.years_with_pm25)} year(s) of PM2.5</title></circle>"
             )
     parts.append("</svg>")
@@ -332,28 +332,28 @@ def replication_html(rows: pd.DataFrame | None, summary: dict | None, live: dict
             f'<line x1="{x(v):.1f}" x2="{x(v):.1f}" y1="{top - 8}" y2="{h - 26}" class="grid"/><text x="{x(v):.1f}" y="{h - 10}" class="tick" text-anchor="middle">{v:+.1f}</text>'
         )
     parts.append(
-        f'<line x1="{x(0):.1f}" x2="{x(0):.1f}" y1="{top - 8}" y2="{h - 26}" stroke="#98a3c2" stroke-width="1.4"/>'
+        f'<line x1="{x(0):.1f}" x2="{x(0):.1f}" y1="{top - 8}" y2="{h - 26}" stroke="var(--s4)" stroke-width="1.4"/>'
     )
     for i, r in enumerate(t.itertuples()):
         y = top + rh * i + rh / 2
         sig = r.p_one_sided < 0.05
-        col = "#6fbfb2" if sig else "#98a3c2"
+        col = "var(--s1)" if sig else "var(--s4)"
         parts.append(f'<text x="{left - 10}" y="{y + 4:.1f}" class="tick" text-anchor="end">{int(r.year)}</text>')
         parts.append(
-            f'<circle cx="{x(r.baseline400_rho):.1f}" cy="{y:.1f}" r="4" fill="none" stroke="#dfb277" stroke-width="1.6"><title>{int(r.year)}: wind-blind baseline {r.baseline400_rho:+.2f}</title></circle>'
+            f'<circle cx="{x(r.baseline400_rho):.1f}" cy="{y:.1f}" r="4" fill="none" stroke="var(--s2)" stroke-width="1.6"><title>{int(r.year)}: wind-blind baseline {r.baseline400_rho:+.2f}</title></circle>'
         )
         parts.append(
             f'<circle cx="{x(r.rho):.1f}" cy="{y:.1f}" r="5.5" fill="{col}"><title>{int(r.year)}: partial rho {r.rho:+.2f}, one-sided p {r.p_one_sided:.3f}, {int(r.dry_days_with_pm)} rain-free days, {r.median_delhi_stations:.0f} stations</title></circle>'
         )
     if live:  # the 2026 season: its own test, on live inputs, not part of the combined result
         y = top + rh * (len(t) + 0.4) + rh / 2
-        col = "#6fbfb2" if live["p_one_sided"] < 0.05 and live["rho"] > 0 else "#98a3c2"
+        col = "var(--s1)" if live["p_one_sided"] < 0.05 and live["rho"] > 0 else "var(--s4)"
         parts.append(
             f'<line x1="{left - 50}" x2="{w - 30}" y1="{y - rh / 2 - 5:.1f}" y2="{y - rh / 2 - 5:.1f}" class="grid" stroke-dasharray="3 4"/>'
         )
         parts.append(f'<text x="{left - 10}" y="{y + 4:.1f}" class="tick" text-anchor="end">2026</text>')
         parts.append(
-            f'<circle cx="{x(live["baseline400_rho"]):.1f}" cy="{y:.1f}" r="4" fill="none" stroke="#dfb277" stroke-width="1.6"><title>2026: wind-blind baseline {live["baseline400_rho"]:+.2f}</title></circle>'
+            f'<circle cx="{x(live["baseline400_rho"]):.1f}" cy="{y:.1f}" r="4" fill="none" stroke="var(--s2)" stroke-width="1.6"><title>2026: wind-blind baseline {live["baseline400_rho"]:+.2f}</title></circle>'
         )
         parts.append(
             f'<rect x="{x(live["rho"]) - 5:.1f}" y="{y - 5:.1f}" width="10" height="10" fill="{col}"><title>2026: partial rho {live["rho"]:+.2f}, one-sided p {live["p_one_sided"]:.3f}, {live["n"]} rain-free days</title></rect>'
@@ -363,12 +363,12 @@ def replication_html(rows: pd.DataFrame | None, summary: dict | None, live: dict
     cp = summary.get("combined_p", 1)
     cps = "below 0.0001" if cp < 1e-4 else f"{cp:.4f}"
     legend = (
-        '<div class="legend"><span><i class="dotc" style="background:#6fbfb2"></i>smoke exposure, p below 0.05</span>'
-        '<span><i class="dotc" style="background:#98a3c2"></i>smoke exposure, not significant</span>'
-        '<span><i class="dotc" style="background:none;border:1.6px solid #dfb277"></i>wind-blind count of fires within 400 km</span>'
+        '<div class="legend"><span><i class="dotc" style="background:var(--s1)"></i>smoke exposure, p below 0.05</span>'
+        '<span><i class="dotc" style="background:var(--s4)"></i>smoke exposure, not significant</span>'
+        '<span><i class="dotc" style="background:none;border:1.6px solid var(--s2)"></i>wind-blind count of fires within 400 km</span>'
         + (
             '<span><i class="dotc" style="border-radius:1px;background:'
-            + ("#6fbfb2" if live["p_one_sided"] < 0.05 and live["rho"] > 0 else "#98a3c2")
+            + ("var(--s1)" if live["p_one_sided"] < 0.05 and live["rho"] > 0 else "var(--s4)")
             + '"></i>2026, its own test run once on live data (colour as above; not in the combined result)</span>'
             if live
             else ""

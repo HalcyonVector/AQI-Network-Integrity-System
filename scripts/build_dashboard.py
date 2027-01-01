@@ -32,7 +32,6 @@ from dashboard_panels import (
     _result_2026,
     decoupling_html,
     health_html,
-    hero_stats,
     history_html,
     stations_html,
     stubble_html,
@@ -67,54 +66,22 @@ STYLES = (
     "calm-base",
     "calm-charts",
     "calm-footer-tabs",
+    "sky",
+    "ground",
+    "live",
 )  # later files override earlier ones
 CSS = "\n".join(
     (Path(__file__).parent / "dashboard_css" / f"{name}.css").read_text(encoding="utf-8") for name in STYLES
 )
 
 
-TAB_DEFS = [  # (id, label, hint, accent, icon path, section keys)
-    (
-        "indialive",
-        "India live",
-        "National network",
-        "#7fb2d6",
-        "M12 3a7 7 0 0 1 7 7c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 7-7zM12 8v4",
-        ["indialive"],
-    ),
-    (
-        "india",
-        "India history",
-        "2015 to 2025, seasons",
-        "#a3d2b8",
-        "M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14",
-        ["india", "seasons"],
-    ),
-    ("overview", "NCR now", "Delhi region", "#6fbfb2", "M3 12h4l3-8 4 16 3-8h4", ["now"]),
-    (
-        "fires",
-        "NCR fires",
-        "and weather",
-        "#dfb277",
-        "M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z",
-        ["fires"],
-    ),
-    (
-        "stations",
-        "Stations",
-        "Health, all India",
-        "#d9897c",
-        "M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3zM9 12l2 2 4-4",
-        ["natstations", "natsat", "health", "sat"],
-    ),
-    (
-        "data",
-        "Data and pipeline",
-        "Flow, gaps, runs",
-        "#7fb2d6",
-        "M4 19V5M4 19h16M8 15l3-4 3 2 5-6",
-        ["flow", "quality", "heat", "ops"],
-    ),
+TAB_DEFS = [  # (id, label, section keys)
+    ("indialive", "India live", ["indialive", "heat"]),
+    ("india", "India history", ["india", "seasons"]),
+    ("overview", "NCR now", ["now"]),
+    ("fires", "NCR fires and weather", ["fires"]),
+    ("stations", "Stations", ["natstations", "natsat", "health", "sat"]),
+    ("data", "Data and pipeline", ["flow", "quality", "ops"]),
 ]
 
 
@@ -123,29 +90,22 @@ def tabs_css() -> str:
     out = []
     for tid, *_ in TAB_DEFS:
         out.append(f"#t-{tid}:checked ~ #p-{tid}{{display:block}}")
+        out.append(f"#t-{tid}:checked ~ .tabbar label[for=t-{tid}]{{color:var(--fg);border-color:var(--fg)}}")
         out.append(
-            f"#t-{tid}:checked ~ .tabbar label[for=t-{tid}]{{background:color-mix(in srgb,var(--c) 15%,transparent);border-color:color-mix(in srgb,var(--c) 42%,transparent);color:var(--fg)}}"
-        )
-        out.append(f"#t-{tid}:checked ~ .tabbar label[for=t-{tid}] svg{{opacity:1}}")
-        out.append(
-            f"#t-{tid}:focus-visible ~ .tabbar label[for=t-{tid}]{{outline:2px solid var(--c);outline-offset:2px}}"
+            f"#t-{tid}:focus-visible ~ .tabbar label[for=t-{tid}]{{outline:2px solid var(--fg);outline-offset:-2px}}"
         )
     return "\n".join(out)
 
 
 def tabs_html(sections: dict[str, str]) -> str:
     """The tab bar and its panels. A tab whose sections are all empty (for example the history before the backfill has run) is left out."""
-    tabs = [(t, "".join(sections.get(k, "") for k in t[5])) for t in TAB_DEFS]
+    tabs = [(t, "".join(sections.get(k, "") for k in t[2])) for t in TAB_DEFS]
     tabs = [(t, body) for t, body in tabs if body.strip()]
     inputs = "".join(
         f'<input class="tabin" type="radio" name="tab" id="t-{t[0]}" aria-label="{html.escape(t[1])}"{" checked" if i == 0 else ""}>'
         for i, (t, _) in enumerate(tabs)
     )
-    labels = "".join(
-        f'<label for="t-{t[0]}" style="--c:{t[3]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{t[4]}"/></svg>'
-        f"<span><b>{html.escape(t[1])}</b><small>{html.escape(t[2])}</small></span></label>"
-        for t, _ in tabs
-    )
+    labels = "".join(f'<label for="t-{t[0]}">{html.escape(t[1])}</label>' for t, _ in tabs)
     panels = "".join(f'<div class="panel" id="p-{t[0]}">{body}</div>' for t, body in tabs)
     return f'<div class="tabs">{inputs}<nav class="tabbar" aria-label="Dashboard sections">{labels}</nav>{panels}</div>'
 
@@ -212,8 +172,9 @@ def render(today: date, raw_dir: Path = RAW_DIR, proc_dir: Path = PROC_DIR) -> s
     nat_delhi = pd.read_csv(nat_dir / "delhi_daily.csv") if (nat_dir / "delhi_daily.csv").exists() else None
     nat_qc = pd.read_csv(nat_dir / "qc_summary.csv") if (nat_dir / "qc_summary.csv").exists() else None
     snap = dn.read_snapshot(raw_dir)
-    sec_indialive = dn.national_html(snap, nat_status, nat_daily, nat_cities, nat_qc)
+    sec_indialive = dn.national_html(snap, nat_status, nat_daily, nat_cities, nat_qc, nat_delhi, filled)
     sec_flow = f"""<section class="card" id="flow"><h2>Is the Delhi NCR data flowing?</h2>
+<p>{sum(r["status"] == "ok" for r in health)} of {len(health)} sources are fresh with no missing days.</p>
 <div class="scroll">{health_html(health, today)}</div>
 <div class="note"><b>OK</b> = as fresh as that source normally is. <b>GAPS</b> = fresh, but days are missing behind it. <b>STALE / DOWN</b> = nothing new
 for longer than usual. A gap in the CPCB feed cannot be recovered from that feed (it serves only the current snapshot); OpenAQ may cover some of it.</div>
@@ -245,26 +206,26 @@ The first look at rain-free days only, with about 10 of them, was moderate and n
 <div class="sub-h">Regional fire activity</div><div class="scroll">{fire_chart}</div>
 <div class="sub-h">Delhi weather (the controls)</div>{ex.weather_html(stubble_daily)}
 </section>"""
-    sec_heat = f"""<section class="card" id="heat"><h2>Delhi NCR: every station, every day</h2>
+    sec_heat = f"""<section class="card dawn" id="heat"><h2>Delhi NCR: every station, every day</h2>
 <div class="scroll">{ex.heatmap_svg(filled)}</div>
 <div class="note">Daily mean PM2.5 from the gap-filled series, stations sorted from highest to lowest overall. A uniform band is a station that matches its neighbours; a block of empty cells is an outage; one odd row is worth a look.</div>
 </section>"""
-    sec_quality = f"""<section class="card" id="quality"><h2>Delhi NCR data completeness and daily rhythm</h2>
+    sec_quality = f"""<section class="card night" id="quality"><h2>Delhi NCR data completeness and daily rhythm</h2>
 <div class="scroll">{ex.completeness_html(filled)}</div>
 <div class="sub-h">Typical day: network-mean PM2.5 by hour (IST)</div><div class="scroll">{diurnal_chart}</div>
 </section>"""
-    sec_health = f"""<section class="card" id="health"><h2>Delhi NCR station health (neighbour consistency)</h2>
+    sec_health = f"""<section class="card dawn" id="health"><h2>Delhi NCR station health (neighbour consistency)</h2>
 <div class="scroll">{stations_html(health_df)}</div>
 <div class="note">A flag means "have someone look", not "faulty". A station beside a road or kiln legitimately differs from its neighbours. Flatlines
 (a sensor repeating one exact value for hours) are the clearest evidence; drift needs weeks of data to confirm.</div>
 </section>"""
-    sec_sat = f"""<section class="card" id="sat"><h2>Delhi NCR: agreement with the satellite</h2>
+    sec_sat = f"""<section class="card mid" id="sat"><h2>Delhi NCR: agreement with the satellite</h2>
 <div class="scroll">{decoupling_html(_read("station_temporal_decoupling.csv", proc_dir))}</div>
 <div class="sub-h">Satellite AOD against Delhi PM2.5, day by day</div><div class="scroll">{sat_scatter}</div>
 <div class="note">The satellite tracks the city's day-to-day PM2.5 but not differences between stations on the same day, so it can only check whether a
 station <i>follows the same day-to-day pattern as its peers</i>. Treat every row as a lead: a result counts only if it survives the multiple-testing correction.</div>
 </section>"""
-    sec_ops = f"""<section class="card" id="ops"><h2>Pipeline and what&rsquo;s next</h2>
+    sec_ops = f"""<section class="card dawn" id="ops"><h2>Pipeline and what&rsquo;s next</h2>
 <div class="sub-h">Coming up</div>{ex.countdown_html(today)}
 <div class="sub-h">Recent scheduled runs</div>{ex.run_log_html(LOGS_DIR)}
 <details class="how"><summary>How to read this page</summary>
@@ -272,9 +233,7 @@ station <i>follows the same day-to-day pattern as its peers</i>. Treat every row
 <p><b>Flags are leads, not verdicts.</b> Every statistical result here is exploratory with a few weeks of data; the README lists the limits and docs/PIPELINE.md every retraction.</p>
 <p><b>Nothing here is a source attribution.</b> The stubble panels show association with fire exposure, not the share of pollution caused by it.</p></details>
 </section>"""
-    # Delhi already has its reading under its landmark, so it is not repeated among the facts
-    facts = [f for f in hero_stats(today, raw_dir, proc_dir, health) if f[1] != "Delhi PM2.5"]
-    header = theme.header_html(LOGO_SVG, f"Built {today:%d %b %Y}.", facts, nat_delhi, nat_daily, nat_cities, snap)
+    header, haze = theme.header_html(LOGO_SVG, f"Built {today:%d %b %Y}.", nat_daily, nat_cities, snap)
     body = f"""{banner}
 
 {tabs_html({"flow": sec_flow, "now": sec_now, "fires": sec_fires, "heat": sec_heat, "quality": sec_quality, "health": sec_health, "sat": sec_sat, "ops": sec_ops, "india": history_india, "indialive": sec_indialive, "natstations": dn.national_stations_html(nat_status), "natsat": dn.national_satellite_html(_read("national/satellite_station.csv", proc_dir), _read("national/satellite_groups.csv", proc_dir)), "seasons": history_seasons})}
@@ -284,7 +243,7 @@ station <i>follows the same day-to-day pattern as its peers</i>. Treat every row
     return (
         f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         f'<link rel="icon" href="{FAVICON}">'
-        f"<title>India AQI network integrity</title><style>{CSS}{tabs_css()}{theme.THEME_CSS}</style></head><body>{header}<main>{body}</main></body></html>"
+        f"<title>India AQI network integrity</title><style>{CSS}{tabs_css()}</style></head><body style='--haze:{haze}'>{header}<main>{body}</main></body></html>"
     )
 
 

@@ -12,18 +12,20 @@ from pathlib import Path
 
 import aqi_units
 import dashboard_historical as dh
+import dashboard_live as live
 import numpy as np
 import pandas as pd
+from dashboard_colour import CATEGORY_COLOURS, ramp
 
 NA = '<p class="muted">{}</p>'
 # CPCB PM2.5 AQI categories on concentration (ug/m3): upper bound, colour, label
 BANDS = [
-    (30, "#6fbfb2", "0 to 30"),
-    (60, "#a3d2b8", "31 to 60"),
-    (90, "#dfb277", "61 to 90"),
-    (120, "#e09a6b", "91 to 120"),
-    (250, "#d9897c", "121 to 250"),
-    (1e9, "#b0566f", "above 250"),
+    (30, CATEGORY_COLOURS[0], "0 to 30"),
+    (60, CATEGORY_COLOURS[1], "31 to 60"),
+    (90, CATEGORY_COLOURS[2], "61 to 90"),
+    (120, CATEGORY_COLOURS[3], "91 to 120"),
+    (250, CATEGORY_COLOURS[4], "121 to 250"),
+    (1e9, CATEGORY_COLOURS[5], "above 250"),
 ]
 LAT0, LAT1, LON0, LON1 = 6.0, 37.5, 68.0, 98.0
 
@@ -76,7 +78,8 @@ def _xy(lat: float, lon: float, pw: float, ph: float) -> tuple[float, float]:
     return 10 + (lon - LON0) / (LON1 - LON0) * pw, 10 + (LAT1 - lat) / (LAT1 - LAT0) * ph
 
 
-def snapshot_map_svg(snap: pd.DataFrame | None, width: int = 560) -> str:
+def snapshot_map_svg(snap: pd.DataFrame | None, status: pd.DataFrame | None = None, width: int = 620) -> str:
+    """Every station in the newest snapshot; a ring marks the ones the health check flagged."""
     if snap is None or snap.empty:
         return NA.format("National snapshot not available.")
     parts, pw, ph = _frame(width)
@@ -84,17 +87,20 @@ def snapshot_map_svg(snap: pd.DataFrame | None, width: int = 560) -> str:
         if not (LAT0 <= r.latitude <= LAT1 and LON0 <= r.longitude <= LON1):
             continue
         x, y = _xy(r.latitude, r.longitude, pw, ph)
-        colour, _ = band(r.pm25_ugm3)
         lbl = f"{r.pm25_ugm3:.0f}{'+' if r.censored else ''} ug/m3"
         parts.append(
-            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.4" fill="{colour}" fill-opacity=".88" stroke="#0b1519" stroke-width=".5"><title>{_esc(r.station)}: {lbl}</title></circle>'
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{ramp(r.pm25_ugm3)}" stroke="var(--stroke)" stroke-width=".5"><title>{_esc(r.station)}: {lbl}</title></circle>'
+        )
+    flagged = pd.DataFrame()
+    if status is not None and {"level", "latitude", "longitude"} <= set(status.columns):
+        flagged = status[status["level"] == "flag"].dropna(subset=["latitude", "longitude"])
+    for r in flagged.itertuples():
+        x, y = _xy(r.latitude, r.longitude, pw, ph)
+        parts.append(
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="9" class="ring"><title>{_esc(r.name)}: flagged</title></circle>'
         )
     parts.append("</svg>")
-    leg = "".join(f'<span><i class="dotc" style="background:{c}"></i>{l}</span>' for _, c, l in BANDS)
-    return (
-        "".join(parts)
-        + f'<div class="legend">{leg}</div><p class="muted">PM2.5 in ug/m3, {len(snap)} stations, one dot each.</p>'
-    )
+    return "".join(parts)
 
 
 def health_map_svg(status: pd.DataFrame | None, width: int = 560) -> str:
@@ -108,7 +114,7 @@ def health_map_svg(status: pd.DataFrame | None, width: int = 560) -> str:
                 continue
             x, y = _xy(r.latitude, r.longitude, pw, ph)
             parts.append(
-                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.4" fill="{dh.LEVEL_COLOUR[level]}" fill-opacity=".88" stroke="#0b1519" stroke-width=".5">'
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.4" fill="{dh.LEVEL_COLOUR[level]}" fill-opacity=".88" stroke="var(--stroke)" stroke-width=".5">'
                 f"<title>{_esc(r.name)}: {dh.LEVEL_LABEL[level]}</title></circle>"
             )
     parts.append("</svg>")
@@ -119,7 +125,7 @@ def health_map_svg(status: pd.DataFrame | None, width: int = 560) -> str:
     return "".join(parts) + f'<div class="legend">{leg}</div>'
 
 
-def daily_line_svg(daily: pd.DataFrame | None, width: int = 920, height: int = 250) -> str:
+def daily_line_svg(daily: pd.DataFrame | None, width: int = 1330, height: int = 260) -> str:
     """National median station-day PM2.5 by day; the station count is in each point's hover text."""
     if daily is None or len(daily) < 2:
         return NA.format("Not enough days yet for a national trend.")
@@ -150,16 +156,17 @@ def daily_line_svg(daily: pd.DataFrame | None, width: int = 920, height: int = 2
         segs.append(seg)
     for s in segs:
         parts.append(
-            '<polyline fill="none" stroke="#6fbfb2" stroke-width="2" points="'
+            '<polyline fill="none" stroke="var(--s1)" stroke-width="2" points="'
             + " ".join(f"{a:.1f},{b:.1f}" for a, b in s)
             + '"/>'
         )
     for r in d.itertuples():
         parts.append(
-            f'<circle cx="{x(r.date):.1f}" cy="{y(r.median_pm25):.1f}" r="2.4" fill="#6fbfb2"><title>{r.date:%d %b}: median {r.median_pm25:.0f} ug/m3 over {int(r.stations)} stations</title></circle>'
+            f'<circle cx="{x(r.date):.1f}" cy="{y(r.median_pm25):.1f}" r="2.4" fill="var(--s1)"><title>{r.date:%d %b}: median {r.median_pm25:.0f} ug/m3 over {int(r.stations)} stations</title></circle>'
         )
     for t in full[:: max(len(full) // 6, 1)]:
-        parts.append(f'<text x="{x(t):.1f}" y="{height - 8}" class="tick" text-anchor="middle">{t:%d %b}</text>')
+        anchor = "end" if x(t) > ml + w - 20 else "middle"
+        parts.append(f'<text x="{x(t):.1f}" y="{height - 8}" class="tick" text-anchor="{anchor}">{t:%d %b}</text>')
     parts.append("</svg>")
     return "".join(parts)
 
@@ -281,7 +288,7 @@ def level_counts_html(status: pd.DataFrame | None) -> str:
     )
 
 
-def national_html(snap, status, daily, cities, qc, audit_days: int = 30) -> str:
+def national_html(snap, status, daily, cities, qc, delhi=None, filled=None) -> str:
     """The whole tab, or "" when neither the snapshot nor the hourly record exists yet."""
     if snap is None and (status is None or status.empty):
         return ""
@@ -295,20 +302,16 @@ def national_html(snap, status, daily, cities, qc, audit_days: int = 30) -> str:
             f" Cleaning removed {int(r.removed_range):,} out-of-range and {int(r.removed_flatline):,} stuck-sensor PM2.5 hours "
             f"({(r.removed_range + r.removed_flatline) / max(r.hours_raw, 1) * 100:.1f}% of {int(r.hours_raw):,})."
         )
-    return f"""<section class="card" id="indialive"><h2>India, live</h2>
-<p class="muted" style="margin-top:-6px">The same checks as the NCR network, applied to the CPCB stations across the country as they report.</p>
-<div class="split"><div><div class="sub-h">Right now: every station in the national feed</div>{snapshot_map_svg(snap)}</div>
-<div><div class="sub-h">Highest cities on the latest full day{", " + latest if latest else ""}</div>{city_table_html(cities, top=10)}
-<div class="note">Cities with at least two stations reporting that day. The hourly record comes from OpenAQ, which publishes a few days late, so its
-latest full day is {latest or "not yet known"}.{removed}</div></div></div>
-
-<div class="sub-h">National level by day</div>{daily_line_svg(daily)}
-<div class="note">Median of station-day means (a day needs at least 18 hours); hover a point for the station count. The line breaks where no day was
-available instead of bridging it: the archive has holes and publishes late.</div>
-
+    flagged = 0 if status is None or "level" not in status else int((status["level"] == "flag").sum())
+    return f"""<section class="card" id="indialive"><div class="split wide"><div><h2>Every station, and which ones to doubt</h2>
+<p>Each dot is a station&rsquo;s PM2.5 in the newest national feed ({0 if snap is None else len(snap)} stations). A ring marks the {flagged} stations whose readings
+disagree with their neighbours.</p>{snapshot_map_svg(snap, status)}</div>
+<div><h3>The worst cities, on one scale</h3><p>Dot: the city&rsquo;s average on the latest full day{", " + latest if latest else ""}, in &micro;g/m&sup3;.
+Line: out to its worst station. India&rsquo;s 24-hour limit is 60.</p>{live.worst_cities_html(cities)}
+<details class="how"><summary>The same cities as a table</summary>{city_table_html(cities, top=16)}</details></div></div>
 <div class="note warn"><b>Read with care.</b> The map shows the feed&rsquo;s PM2.5 sub-index converted back to a concentration; it is capped at 500 on the index scale
-(about 500 ug/m3), so very high values are lower bounds. Station health is on the Stations tab.</div>
-</section>"""
+(about 500 ug/m3), so very high values are lower bounds. Cities need at least two stations reporting that day.{removed}</div></section>
+{live.levels_html(delhi, daily, daily_line_svg(daily))}{live.trust_html(status, filled)}"""
 
 
 def national_stations_html(status: pd.DataFrame | None, audit_days: int = 30) -> str:
@@ -342,7 +345,7 @@ def national_satellite_html(stations: pd.DataFrame | None, groups: pd.DataFrame 
         for r in d.itertuples()
     )
     flagged = int(stations["flag"].sum())
-    return f"""<section class="card" id="natsat"><h2>Agreement with the satellite, all India</h2>
+    return f"""<section class="card night" id="natsat"><h2>Agreement with the satellite, all India</h2>
 <p class="muted" style="margin-top:-6px">Does each station&rsquo;s PM2.5 follow MODIS aerosol optical depth, day to day, like the stations near it?</p>
 <div class="split"><div><div class="sub-h">Regions tested</div><div class="scroll"><table class="tbl"><thead><tr><th>Region</th><th class="n">Stations</th><th class="n">Days</th>
 <th class="n">Typical correlation</th><th class="n">Flagged</th></tr></thead><tbody>{rows}</tbody></table></div></div>

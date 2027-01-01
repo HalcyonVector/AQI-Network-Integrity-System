@@ -16,17 +16,18 @@ from datetime import date, datetime
 from pathlib import Path
 
 import pandas as pd
+from dashboard_colour import CATEGORY_COLOURS, ramp
 
 NA = '<p class="muted">{}</p>'
 
-# CPCB AQI categories (upper bound of sub-index, colour, name); colours chosen to read on a dark page
+# CPCB AQI categories (upper bound of sub-index, colour, name)
 AQI_BANDS = [
-    (50, "#6fbfb2", "Good"),
-    (100, "#a3d2b8", "Satisfactory"),
-    (200, "#dfb277", "Moderate"),
-    (300, "#e09a6b", "Poor"),
-    (400, "#d9897c", "Very poor"),
-    (10_000, "#b0566f", "Severe"),
+    (50, CATEGORY_COLOURS[0], "Good"),
+    (100, CATEGORY_COLOURS[1], "Satisfactory"),
+    (200, CATEGORY_COLOURS[2], "Moderate"),
+    (300, CATEGORY_COLOURS[3], "Poor"),
+    (400, CATEGORY_COLOURS[4], "Very poor"),
+    (10_000, CATEGORY_COLOURS[5], "Severe"),
 ]
 PM25_LIMIT_SUBINDEX = 100  # sub-index 100 == 60 ug/m3, India's 24 h PM2.5 limit
 DRY_DAYS_TARGET = 20  # the circular-shift test needs ~this many rain-free days
@@ -124,7 +125,7 @@ def sparkline_card(
         f'<path d="{area}" fill="url(#{gid})"/><polyline points="{line}" fill="none" stroke="{colour}" stroke-width="2.4" '
         f'stroke-linejoin="round" stroke-linecap="round"/>'
         f'<circle cx="{px(pts[-1][0]):.1f}" cy="{py(last):.1f}" r="3.6" fill="#fff" stroke="{colour}" stroke-width="2"/></svg>'
-        f'<div class="mini-r muted"><span>{_esc(dates[pts[0][0]][5:])}</span><span>min {lo:.1f} &middot; max {hi:.1f}</span>'
+        f'<div class="mini-r muted"><span>{_esc(dates[pts[0][0]][5:])}</span><span>min {lo:.1f}, max {hi:.1f}</span>'
         f"<span>{_esc(dates[pts[-1][0]][5:])}</span></div></div>"
     )
 
@@ -136,10 +137,10 @@ def weather_html(daily: pd.DataFrame | None) -> str:
     dates = [str(x) for x in d["date"]]
     col = lambda c, f=lambda v: v: [None if pd.isna(v) else float(f(v)) for v in d[c]] if c in d else []  # noqa: E731
     cards = [
-        sparkline_card("Boundary-layer height (daily max)", dates, col("blh_delhi_max"), "m", "#7fb2d6"),
-        sparkline_card("Temperature (2 m)", dates, col("t2m_delhi", lambda k: k - 273.15), "°C", "#dfb277"),
-        sparkline_card("Wind speed (10 m)", dates, col("wind_delhi"), "m/s", "#a3d2b8"),
-        sparkline_card("Rain (area mean)", dates, col("precip_delhi_mm"), "mm", "#6fbfb2"),
+        sparkline_card("Boundary-layer height (daily max)", dates, col("blh_delhi_max"), "m", "var(--s3)"),
+        sparkline_card("Temperature (2 m)", dates, col("t2m_delhi", lambda k: k - 273.15), "°C", "var(--s2)"),
+        sparkline_card("Wind speed (10 m)", dates, col("wind_delhi"), "m/s", "var(--s1)"),
+        sparkline_card("Rain (area mean)", dates, col("precip_delhi_mm"), "mm", "var(--s1)"),
     ]
     return '<div class="minis">' + "".join(cards) + "</div>"
 
@@ -238,11 +239,12 @@ def station_map_svg(feed: pd.DataFrame | None, health: pd.DataFrame | None, widt
         parts.append(
             f'<line x1="{pad}" x2="{pad + pw}" y1="{pad + ph * i / 4:.1f}" y2="{pad + ph * i / 4:.1f}" class="grid"/>'
         )
+    labels = []  # drawn last, so no dot covers a name
     for _, r in f.iterrows():
         pm = r["PM2.5"]
-        colour = band(float(pm))[0] if pd.notna(pm) else "#64748b"
+        colour = band(float(pm))[0] if pd.notna(pm) else "var(--none)"
         lv = level.get(r["station"])
-        ring = {"flag": "#f43f5e", "watch": "#fbbf24"}.get(lv)
+        ring = {"flag": "var(--bad)", "watch": "var(--watch)"}.get(lv)
         cx, cy = X(r["longitude"]), Y(r["latitude"])
         tip = (
             f"{r['station']}: PM2.5 sub-index "
@@ -252,7 +254,7 @@ def station_map_svg(feed: pd.DataFrame | None, health: pd.DataFrame | None, widt
         if ring:
             parts.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="12" fill="none" stroke="{ring}" stroke-width="2.5"/>')
         parts.append(
-            f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="7" fill="{colour}" fill-opacity=".92" stroke="rgba(255,255,255,.7)" stroke-width="1"><title>{_esc(tip)}</title></circle>'
+            f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="7" fill="{colour}" fill-opacity=".92" stroke="var(--stroke)" stroke-width="1"><title>{_esc(tip)}</title></circle>'
         )
         if ring or r["station"] in top_names:
             label = _short(str(r["station"]).split(",")[0], 18)
@@ -262,11 +264,12 @@ def station_map_svg(feed: pd.DataFrame | None, health: pd.DataFrame | None, widt
             box = (x0, cy - 8, x0 + bw, cy + 8)
             if all(box[2] < b[0] or box[0] > b[2] or box[3] < b[1] or box[1] > b[3] for b in placed):
                 placed.append(box)
-                parts.append(
+                labels.append(
                     f'<text x="{cx + (-15 if left else 15):.1f}" y="{cy + 4:.1f}" class="tick map-lbl" text-anchor="{"end" if left else "start"}">{_esc(label)}</text>'
                 )
+    parts += labels
     parts.append(
-        f'<text x="{pad + 10}" y="{height - pad - 8:.0f}" class="tick">N &uarr; &middot; {lat0 + 0.03:.2f}-{lat1 - 0.03:.2f}&deg;N, {lon0 + 0.03:.2f}-{lon1 - 0.03:.2f}&deg;E</text>'
+        f'<text x="{pad + 10}" y="{height - pad - 8:.0f}" class="tick">{lat0 + 0.03:.2f}-{lat1 - 0.03:.2f}&deg;N, {lon0 + 0.03:.2f}-{lon1 - 0.03:.2f}&deg;E</text>'
     )
     parts.append("</svg>")
     leg = "".join(f'<span><i class="dotc" style="background:{c}"></i>{n}</span>' for _, c, n in AQI_BANDS)
@@ -289,7 +292,7 @@ def city_cards_html(feed: pd.DataFrame | None) -> str:
         colour, name = band(r["pm"])
         out.append(
             f'<div class="city" style="--c:{colour}"><div class="city-n">{_esc(city)}</div>'
-            f'<div class="city-v">{r["pm"]:.0f}</div><div class="muted">PM2.5 sub-index &middot; {_esc(name)}</div>'
+            f'<div class="city-v">{r["pm"]:.0f}</div><div class="muted">PM2.5 sub-index, {_esc(name)}</div>'
             f'<div class="muted">{int(r["n"])} stations</div></div>'
         )
     out.append("</div>")
@@ -317,7 +320,7 @@ def ranking_html(feed: pd.DataFrame | None, top: int = 12) -> str:
             f'<span class="rank-lim" style="left:{lim:.1f}%"></span></div><div class="rank-v">{r["PM2.5"]:.0f}</div></div>'
         )
     out.append(
-        '</div><div class="muted">Bars are the PM2.5 AQI sub-index from the newest feed snapshot. The white tick (100) is India&rsquo;s 24 h limit, 60 &micro;g/m&sup3;.</div>'
+        '</div><div class="muted">Bars are the PM2.5 AQI sub-index from the newest feed snapshot. The dark tick (100) is India&rsquo;s 24 h limit, 60 &micro;g/m&sup3;.</div>'
     )
     return "".join(out)
 
@@ -337,54 +340,30 @@ def heatmap_svg(filled: pd.DataFrame | None, max_stations: int = 70) -> str:
     piv = f.groupby(["station", "day"])["pm25_final"].mean().unstack("day")
     piv = piv.loc[piv.mean(axis=1).sort_values(ascending=False).index][:max_stations]
     days = list(piv.columns)
-    ml, mt, cw, ch, gap = 215, 30, 15, 17, 2  # ~1150 wide, so labels render near their nominal size
-    width = ml + cw * len(days) + 12
-    height = mt + ch * len(piv) + 12
-    cap = 200.0
-    stops = [
-        (0, (34, 197, 94)),
-        (60, (250, 204, 21)),
-        (120, (249, 115, 22)),
-        (160, (244, 63, 94)),
-        (cap, (192, 38, 211)),
-    ]
-
-    def colour(v: float) -> str:
-        v = min(v, cap)
-        for (a, ca), (b, cb) in zip(stops, stops[1:]):
-            if v <= b:
-                t = (v - a) / (b - a)
-                return "rgb(%d,%d,%d)" % tuple(round(x + (y - x) * t) for x, y in zip(ca, cb))
-        return "rgb(192,38,211)"
-
+    ml, mt, ch = 215, 26, 14
+    width = 1330
+    cw = (width - ml) / len(days)
+    height = mt + ch * len(piv) + 4
     parts = [f'<svg viewBox="0 0 {width} {height}" class="heat" role="img" aria-label="PM2.5 by station and day">']
     for j, d in enumerate(days):
-        if j % 4 == 0:
-            parts.append(
-                f'<text x="{ml + cw * j + cw / 2:.0f}" y="{mt - 9}" class="tick" text-anchor="middle">{_esc(d[5:])}</text>'
-            )
+        if j == 0 or d.endswith("-01"):
+            month = pd.Timestamp(d).strftime("%B")
+            parts.append(f'<text x="{ml + cw * j:.1f}" y="{mt - 9}" class="tick">{month}</text>')
     for i, (name, row) in enumerate(piv.iterrows()):
         y = mt + ch * i
-        parts.append(
-            f'<text x="{ml - 8}" y="{y + ch - 4}" class="tick" text-anchor="end">{_esc(_short(name, 34))}</text>'
-        )
+        label = _esc(_short(name, 34))
+        parts.append(f'<text x="{ml - 8}" y="{y + ch - 3}" class="tick" text-anchor="end">{label}</text>')
         for j, d in enumerate(days):
             v = row[d]
-            if pd.isna(v):
-                parts.append(
-                    f'<rect x="{ml + cw * j + 1}" y="{y + 1}" width="{cw - gap}" height="{ch - gap}" rx="3" class="hole"><title>{_esc(name)} {_esc(d)}: no data</title></rect>'
-                )
-            else:
-                parts.append(
-                    f'<rect x="{ml + cw * j + 1}" y="{y + 1}" width="{cw - gap}" height="{ch - gap}" rx="3" fill="{colour(float(v))}"><title>{_esc(name)} {_esc(d)}: {v:.0f} &micro;g/m3</title></rect>'
-                )
+            missing = pd.isna(v)
+            look = 'class="hole"' if missing else f'fill="{ramp(float(v))}"'
+            reading = "no data" if missing else f"{v:.0f} &micro;g/m3"
+            parts.append(
+                f'<rect x="{ml + cw * j:.1f}" y="{y}" width="{cw + 0.3:.1f}" height="{ch - 1}" {look}>'
+                f"<title>{_esc(name)} {_esc(d)}: {reading}</title></rect>"
+            )
     parts.append("</svg>")
-    ramp = ", ".join(f"{colour(v)} {v / cap * 100:.0f}%" for v in (0, 30, 60, 90, 120, 160, 200))
-    return (
-        "".join(parts)
-        + f'<div class="ramp"><span>0</span><i style="background:linear-gradient(90deg,{ramp})"></i><span>200+ &micro;g/m&sup3;</span>'
-        '<span class="muted">&middot; empty cell = no data that day</span></div>'
-    )
+    return "".join(parts)
 
 
 def completeness_html(filled: pd.DataFrame | None) -> str:
@@ -407,7 +386,7 @@ def completeness_html(filled: pd.DataFrame | None) -> str:
     width, height, ml, mb, mt = 760, 200, 40, 26, 10
     bw = (width - ml - 8) / n
     ph = height - mb - mt
-    colours = {"observed": "#6fbfb2", "filled": "#dfb277", "missing": "#b0566f"}
+    colours = {"observed": "var(--s1)", "filled": "var(--s2)", "missing": "var(--bad)"}
     parts = [f'<svg viewBox="0 0 {width} {height}" class="chart" role="img" aria-label="Data completeness by day">']
     for frac in (0, 0.5, 1):
         y = mt + ph * (1 - frac)
@@ -432,7 +411,7 @@ def completeness_html(filled: pd.DataFrame | None) -> str:
     all_n = int(tot.sum())
     src = f["source"].value_counts()
     stat = lambda k, label, c: (
-        f'<div class="stat"><span class="stat-v" style="color:{c}">{tot.get(k, 0) / all_n * 100:.1f}%</span><span class="muted">{label} &middot; {int(tot.get(k, 0)):,} h</span></div>'
+        f'<div class="stat"><span class="stat-v" style="color:{c}">{tot.get(k, 0) / all_n * 100:.1f}%</span><span class="muted">{label}, {int(tot.get(k, 0)):,} h</span></div>'
     )  # noqa: E731
     extra = (
         '<div class="muted">Station-hours by source: '
@@ -440,16 +419,16 @@ def completeness_html(filled: pd.DataFrame | None) -> str:
         + ". Neighbour-filled values carry an expected error of about 24%.</div>"
     )
     legend = (
-        '<div class="legend"><span><i class="sw" style="background:#6fbfb2"></i>observed</span>'
-        '<span><i class="sw" style="background:#dfb277"></i>gap-filled</span><span><i class="sw" style="background:#b0566f"></i>still missing</span></div>'
+        '<div class="legend"><span><i class="sw" style="background:var(--s1)"></i>observed</span>'
+        '<span><i class="sw" style="background:var(--s2)"></i>gap-filled</span><span><i class="sw" style="background:var(--bad)"></i>still missing</span></div>'
     )
     return (
         legend
         + "".join(parts)
         + '<div class="stats">'
-        + stat("observed", "observed", "#6fbfb2")
-        + stat("filled", "gap-filled", "#dfb277")
-        + stat("missing", "still missing", "#b0566f")
+        + stat("observed", "observed", "var(--s1)")
+        + stat("filled", "gap-filled", "var(--s2)")
+        + stat("missing", "still missing", "var(--bad)")
         + "</div>"
         + extra
     )
@@ -509,7 +488,7 @@ def scatter_svg(
     parts.append("</svg>")
     return (
         "".join(parts)
-        + f'<div class="muted">{n} days &middot; Spearman &rho; = {rho:+.2f}. Few points, so treat the shape, not the number.</div>'
+        + f'<div class="muted">{n} days, Spearman &rho; = {rho:+.2f}. Few points, so treat the shape, not the number.</div>'
     )
 
 
@@ -565,7 +544,7 @@ def run_log_html(logs_dir: Path, limit: int = 8) -> str:
         ).total_seconds() / 60
         out.append(
             f'<div class="run"><span class="chip {cls}">{label}</span><b>{_esc(r["start"])}</b>'
-            f'<span class="muted">{mins:.0f} min &middot; {_esc(detail)}</span></div>'
+            f'<span class="muted">{mins:.0f} min, {_esc(detail)}</span></div>'
         )
     out.append("</div>")
     return "".join(out)

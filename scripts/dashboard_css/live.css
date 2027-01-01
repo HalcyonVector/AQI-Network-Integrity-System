@@ -1,0 +1,185 @@
+/* ---- India live: the scale, worst cities, calendars and station dots ---- */
+.scale {
+  position: relative;
+  height: 92px;
+  margin: 20px 0 6px;
+  font-size: 13px;
+  line-height: 1.3;
+}
+.scale > i {
+  display: block;
+  height: 18px;
+  border-radius: 2px;
+}
+.scale span {
+  position: absolute;
+  top: 24px;
+}
+.scale b {
+  display: block;
+}
+.scale small {
+  position: absolute;
+  bottom: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.wc {
+  --name: 118px;
+}
+.wc ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.wc li,
+.wc-x {
+  display: grid;
+  grid-template-columns: var(--name) minmax(0, 1fr) 40px;
+  align-items: center;
+}
+.wc li b {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.wc-x div {
+  position: relative;
+  grid-column: 2;
+  height: 20px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.wc-x span {
+  position: absolute;
+}
+.wc-t {
+  position: relative;
+  height: 33px;
+}
+.wc-t:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--scale);
+  opacity: 0.45;
+}
+.wc-t u {
+  position: absolute;
+  top: 16px;
+  height: 1.5px;
+  background: var(--fg);
+}
+.wc-t i {
+  position: absolute;
+  top: 8px;
+  width: 17px;
+  height: 17px;
+  margin-left: -8px;
+  border: 1px solid var(--fg);
+  border-radius: 50%;
+}
+.cal {
+  display: grid;
+  grid-template-columns: 34px repeat(var(--weeks), minmax(27px, 1fr));
+  grid-template-rows: 22px;
+  gap: 2px;
+  max-width: 660px;
+  font-size: 13px;
+}
+.cal span {
+  align-self: center;
+  color: var(--muted);
+}
+.cal i {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+.cal i.lt {
+  color: #fff;
+}
+.cal i.gap {
+  border: 1px dashed var(--none);
+  background: none;
+}
+.dots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(19px, 1fr));
+  gap: 5px;
+  margin: 18px 0 8px;
+}
+.dots i {
+  width: 16px;
+  height: 16px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+}
+.dots .flag {
+  background: #ffc857;
+}
+.dots .watch {
+  background: #f08a3c;
+}
+.dots .ok {
+  background: #a9bce0;
+}
+.dots .none {
+  border-color: var(--none);
+}
+.k.flag {
+  color: #ffc857;
+}
+.k.watch {
+  color: #ffa562;
+}
+.stuck path {
+  fill: none;
+  stroke-width: 2;
+  stroke: #a9bce0;
+}
+.stuck .sensor {
+  stroke: #ffc857;
+  stroke-width: 3;
+}
+.stuck-run {
+  fill: #ffc857;
+  opacity: 0.2;
+}
+.flags {
+  columns: 2;
+  column-gap: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+}
+.flags li {
+  break-inside: avoid;
+  padding: 7px 0;
+  border-top: 1px solid var(--line);
+}
+.flags b {
+  display: block;
+}
+@media (max-width: 760px) {
+  .wc {
+    --name: 92px;
+  }
+  .flags {
+    columns: 1;
+  }
+  .scale span:nth-of-type(2) {
+    top: 56px;
+  }
+  .scale span:nth-of-type(4) {
+    top: 88px;
+  }
+  .scale {
+    height: 150px;
+  }
+  .stuck .tick {
+    font-size: 19px;
+  }
+}

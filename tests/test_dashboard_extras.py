@@ -31,7 +31,7 @@ def test_band_boundaries():
 def test_map_marks_flags_escapes_and_handles_missing_pm():
     health = pd.DataFrame({"station": ["B"], "level": ["flag"]})
     svg = ex.station_map_svg(_feed(), health)
-    assert svg.count("<circle") >= 4 and "#f43f5e" in svg  # ring for the flagged station
+    assert svg.count("<circle") >= 4 and 'stroke="var(--bad)"' in svg  # ring for the flagged station
     assert "<b>" not in svg and "A &lt;b&gt;" in svg
     assert "n/a" in svg  # station C has no PM2.5
     assert "not available" in ex.station_map_svg(None, None)

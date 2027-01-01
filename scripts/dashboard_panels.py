@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import glob
 import html
 import json
 from datetime import date
@@ -11,8 +10,8 @@ from pathlib import Path
 import dashboard_historical as dh
 import pandas as pd
 from dashboard_charts import line_bar_svg
-from dashboard_config import PROC_DIR, RAW_DIR
-from source_health import EXPOSURE_COLUMNS, PM25_STANDARD, all_source_health, day_strip
+from dashboard_config import PROC_DIR
+from source_health import EXPOSURE_COLUMNS, PM25_STANDARD, day_strip
 
 # ---------------------------------------------------------------- HTML pieces
 
@@ -30,7 +29,7 @@ def health_html(rows: list[dict], today: date | None = None) -> str:
     out = ['<div class="sources">']
     for r in rows:
         latest = r["latest"].strftime("%d %b %Y") if r["latest"] else "-"
-        age = "no files" if r["age_days"] is None else f"{r['age_days']} d old &middot; normal lag {r['lag']} d"
+        age = "no files" if r["age_days"] is None else f"{r['age_days']} d old, normal lag {r['lag']} d"
         miss = len(r["holes"])
         miss_txt = (
             f'<span class="miss-n">{miss} missing day{"s" if miss != 1 else ""}</span>'
@@ -88,7 +87,7 @@ def decoupling_html(df: pd.DataFrame | None) -> str:
     ]
     for _, r in pd.concat([flagged, watch]).drop_duplicates("station").iterrows():
         out.append(
-            f'<div class="g-row"><div class="g-name">{html.escape(str(r["station"]))}<div class="muted">{int(r["n_days"])} days &middot; q {r["q_value"]:.2f}</div></div>'
+            f'<div class="g-row"><div class="g-name">{html.escape(str(r["station"]))}<div class="muted">{int(r["n_days"])} days, q {r["q_value"]:.2f}</div></div>'
             f'<div class="g-track"><span class="g-med" style="left:{pct(median):.1f}%" title="network median {median:.2f}"></span>'
             f'<span class="g-dot" style="left:{pct(r["rho"]):.1f}%"></span></div>'
             f'<div class="g-val">{r["rho"]:+.2f}<div class="muted">median {median:.2f}</div></div></div>'
@@ -127,47 +126,9 @@ def stubble_html(daily: pd.DataFrame | None) -> str:
         + svg
         + (
             '<p class="muted">Delhi PM2.5 here is averaged hour by hour across stations, as the stubble test was fixed in advance. '
-            "The daily strip at the top averages each station&rsquo;s day first, so the two can differ by a few &micro;g/m&sup3;.</p>"
+            "The Delhi calendar on the India live tab averages each station&rsquo;s day first, so the two can differ by a few &micro;g/m&sup3;.</p>"
         )
     )
-
-
-def hero_stats(
-    today: date, raw_dir: Path = RAW_DIR, proc_dir: Path = PROC_DIR, health: list[dict] | None = None
-) -> list[tuple[str, str, str]]:
-    """Four headline numbers: (value, label, sub). Every one degrades to a dash if its data is missing."""
-    health = health if health is not None else all_source_health(today, raw_dir)
-    ok = sum(1 for r in health if r["status"] == "ok")
-    stats = [(f"{ok}/{len(health)}", "sources healthy", "OK = fresh and no missing days")]
-
-    stations = "-"
-    feeds = sorted(glob.glob(str(raw_dir / "cpcb_india_*.csv"))) or sorted(glob.glob(str(raw_dir / "cpcb_ncr_*.csv")))
-    if feeds:
-        try:
-            stations = str(pd.read_csv(feeds[-1], usecols=["station"])["station"].nunique())
-        except Exception:
-            pass
-    stats.append((stations, "stations in the feed", "newest CPCB snapshot"))
-
-    pm, pm_sub = "-", "no data"
-    daily = _read("stubble_transport_daily.csv", proc_dir)
-    if daily is not None and "pm25_delhi" in daily and daily["pm25_delhi"].notna().any():
-        last = daily.dropna(subset=["pm25_delhi"]).sort_values("date").iloc[-1]
-        pm, pm_sub = (
-            f"{last['pm25_delhi']:.0f}",
-            f"&micro;g/m&sup3; &middot; Delhi mean, {pd.Timestamp(last['date']):%d %b}",
-        )
-    stats.append((pm, "Delhi PM2.5", pm_sub))
-
-    flagged, sub = "-", "station health not available"
-    h = _read("national/station_status.csv", proc_dir)
-    if h is None or "level" not in h:
-        h = _read("neighbor_station_health.csv", proc_dir)
-    if h is not None and "level" in h:
-        flagged = str(int((h["level"] == "flag").sum()))
-        sub = f"{int((h['level'] == 'watch').sum())} on watch &middot; of {int(h['level'].isin(['ok', 'watch', 'flag']).sum())} checkable"
-    stats.append((flagged, "stations flagged", sub))
-    return stats
 
 
 def history_html(proc_dir: Path = PROC_DIR) -> tuple[str, str]:
@@ -240,7 +201,7 @@ apart from a failing sensor.</div>
         json.loads(rep_path.read_text(encoding="utf-8")) if rep_path.exists() else None,
         _result_2026(proc_dir),
     )
-    seasons = f"""<section class="card" id="seasons"><h2>Delhi, ten burning seasons</h2>
+    seasons = f"""<section class="card mid" id="seasons"><h2>Delhi, ten burning seasons</h2>
 <div class="sub-h">Delhi in each burning season</div><div class="scroll">{dh.season_multiples_svg(delhi, fires, season_years)}</div>
 <div class="note">Descriptive only. These panels do not control for rain or wind, so a season with more fires and higher PM2.5 shows nothing about cause.
 Fire detections fall from about 100,000 a season around 2021 to under 15,000 in 2025 in this region.</div>

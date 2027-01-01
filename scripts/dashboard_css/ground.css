@@ -1,0 +1,418 @@
+/* ---- the page as one sky: haze, warm afternoon, night, morning. Every ground starts where the last one ended ---- */
+:root {
+  --coral: #e9a386;
+  --morning: #c4d2da;
+  --disp: "Bahnschrift", "DIN Alternate", "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", var(--sans);
+}
+body,
+.night,
+.foot {
+  --bad: #9d1f33;
+  --warn: #7a4a00;
+  --watch: #e08a00;
+}
+body {
+  /* ink and series colours on the light grounds */
+  --fg: #1a2029;
+  --muted: #453b40;
+  --line: rgba(26, 32, 41, 0.2);
+  --edge: var(--line);
+  --grid: rgba(26, 32, 41, 0.16);
+  --s1: #0f5f63;
+  --s2: #a33a1c;
+  --s3: #35488c;
+  --s4: #5c5560;
+  --none: #857c80;
+  --stroke: #1a2029;
+  --land: #fbf4e6;
+  --teal: var(--s1);
+  --sage: var(--s1);
+  --amber: var(--s2);
+  color: var(--fg);
+  background: var(--haze);
+  overflow-x: clip;
+}
+.night,
+.foot {
+  --fg: #f0f2f8;
+  --muted: #c3cbe2;
+  --line: rgba(255, 255, 255, 0.2);
+  --edge: var(--line);
+  --grid: rgba(255, 255, 255, 0.16);
+  --s1: #a9bce0;
+  --s2: #ffc857;
+  --s3: #8fd0c4;
+  --s4: #b9a9c9;
+  --bad: #ff9d8c;
+  --warn: #ffc857;
+  --watch: #ffa562;
+  --none: #8a94ba;
+  --teal: var(--s1);
+  --sage: var(--s1);
+  --amber: var(--s2);
+  color: var(--fg);
+}
+main {
+  max-width: none;
+  padding: 0;
+}
+.wrap {
+  max-width: 1408px;
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+.banner,
+.tabbar,
+.card,
+.foot {
+  padding-inline: max(24px, (100% - 1360px) / 2);
+}
+.banner {
+  margin: 0;
+  padding-block: 4px 10px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--fg);
+}
+
+/* tabs */
+.tabs {
+  margin: 0;
+}
+.tabbar {
+  top: 0;
+  gap: 30px;
+  padding-block: 0;
+  border: 0;
+  border-radius: 0;
+  background: color-mix(in srgb, var(--haze) 93%, transparent);
+}
+.tabbar label {
+  flex: 0 0 auto;
+  padding: 14px 0 11px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  font-size: 16px;
+  color: var(--muted);
+}
+.tabbar label:hover {
+  background: none;
+}
+
+/* grounds */
+.card,
+.panel > .card:first-child {
+  margin: 0;
+}
+.card {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  padding-block: 44px 64px;
+  background: linear-gradient(var(--haze), #e9d3b0 30%, #efc39c 70%, var(--coral));
+}
+.card.mid {
+  background: linear-gradient(var(--coral), #f0bd97 45%, #f2c7a4 60%, var(--coral));
+}
+.card.dawn {
+  background: linear-gradient(var(--morning), #e4e3d8 45%, #efdcc0 75%, var(--coral));
+}
+.card.night {
+  padding-block: 220px 210px;
+  background:
+    linear-gradient(transparent, var(--morning)) bottom / 100% 60px no-repeat,
+    linear-gradient(
+      var(--coral),
+      #d07f7c 60px,
+      #8f5570 115px,
+      #3c3359 185px,
+      #2c2a4e 250px,
+      #171f3d 50%,
+      #1e3152 calc(100% - 200px),
+      #4d6a8c calc(100% - 110px),
+      #a9bccb calc(100% - 30px),
+      var(--morning)
+    );
+}
+.card h2 {
+  display: block;
+  margin: 0 0 10px;
+  font: 600 clamp(27px, 2.6vw, 38px) / 1.12 var(--disp);
+  letter-spacing: -0.01em;
+  text-transform: none;
+  text-wrap: balance;
+  color: var(--fg);
+}
+.card h2:before {
+  content: none;
+}
+.card h3,
+.sub-h {
+  margin: 34px 0 10px;
+  font: 600 20px/1.3 var(--disp);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--fg);
+}
+.card p {
+  max-width: 68ch;
+}
+.card .split,
+.split.wide {
+  gap: 24px 56px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.split > div > :is(h3, .sub-h):first-child {
+  margin-top: 8px;
+}
+
+/* the parts inside a section sit on the sky itself, separated by hairlines */
+.tile,
+.src,
+.mini,
+.meter,
+.count-i,
+.city,
+.run,
+.scard,
+.scard.flag,
+details.how {
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  background: none;
+  padding: 12px 0;
+}
+.tile .v,
+.city-v,
+.count-n,
+.stat-v,
+.mini-v,
+.rank-v {
+  font-family: var(--disp);
+  color: var(--fg);
+}
+.tile .l,
+.city-n,
+.tbl th {
+  font: 600 13px/1.35 var(--sans);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--muted);
+}
+.city-n {
+  color: var(--fg);
+  font-size: 15px;
+}
+.city-v:before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  border: 1px solid var(--stroke);
+  border-radius: 50%;
+  background: var(--c);
+}
+.tbl {
+  font-size: 14px;
+}
+.tbl th,
+.tbl td {
+  border-color: var(--line);
+  padding-inline: 7px;
+}
+.tbl th:first-child,
+.tbl td:first-child {
+  padding-left: 0;
+}
+.note,
+.note.warn {
+  max-width: 92ch;
+  margin-top: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+}
+.chip {
+  padding: 0;
+  border: 0 !important;
+  background: none !important;
+  font: 600 14px/1.3 var(--sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.chip.ok,
+.ok-n {
+  color: var(--s1);
+}
+.chip.gaps,
+.chip.watch,
+.chip.stale {
+  color: var(--warn);
+}
+.chip.down,
+.chip.flag,
+.chip.none,
+.miss-n {
+  color: var(--bad);
+}
+.cell.ok {
+  background: var(--s1);
+}
+.cell.miss {
+  background: var(--bad);
+}
+.meter-track,
+.rank-t {
+  background: var(--grid);
+}
+.meter-fill {
+  background: var(--s1);
+}
+.g-track {
+  background: linear-gradient(90deg, var(--bad), var(--grid) 45%, var(--s1));
+}
+.g-dot {
+  border-color: var(--stroke);
+}
+
+/* charts */
+.chart .tick,
+.chart .tick-r,
+.heat .tick,
+.map .tick {
+  fill: var(--muted);
+}
+.chart .line {
+  stroke: var(--s2);
+}
+.chart .dot {
+  fill: var(--land);
+  stroke: var(--s2);
+}
+.chart .bar,
+.bar-sw {
+  fill: color-mix(in srgb, var(--s1) 50%, transparent);
+  background: color-mix(in srgb, var(--s1) 50%, transparent);
+}
+.chart .rain,
+.rain-sw {
+  fill: color-mix(in srgb, var(--s3) 60%, transparent);
+  background: color-mix(in srgb, var(--s3) 60%, transparent);
+}
+.chart .area {
+  fill: color-mix(in srgb, var(--s2) 10%, transparent);
+}
+.chart .std {
+  stroke: var(--bad);
+}
+.chart .std-label {
+  fill: var(--bad);
+  stroke: #ead6b3;
+  stroke-width: 5px;
+  paint-order: stroke;
+}
+.dotc.flagc {
+  border-color: var(--bad);
+}
+.dotc.watchc {
+  border-color: var(--watch);
+}
+.minis {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 8px 32px;
+}
+.sc {
+  fill: var(--s1);
+  stroke: var(--land);
+}
+.heat .hole {
+  fill: rgba(255, 255, 255, 0.35);
+}
+.map-bg {
+  fill: none;
+  stroke: none;
+}
+.map .grid {
+  stroke: none;
+}
+.map .outline {
+  fill: var(--land);
+  stroke: #9a8468;
+}
+.night .map .outline {
+  fill: #2c3660;
+  stroke: #8a94ba;
+}
+.map .map-lbl {
+  fill: var(--fg);
+  stroke: #f6ead6;
+}
+.map .ring {
+  fill: none;
+  stroke: var(--fg);
+  stroke-width: 2;
+}
+
+/* footer: the last light, then night */
+.foot {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  padding-block: 190px 28px;
+  background: linear-gradient(var(--coral), #d07f7c 50px, #8f5570 100px, #3c3359 160px, #2c2a4e 210px, #141a35);
+  font-size: 14px;
+}
+.foot h3 {
+  font: 600 20px/1.3 var(--disp);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--fg);
+}
+.foot p,
+.foot li span,
+.foot-bar {
+  color: var(--muted);
+}
+.foot li span {
+  font-size: 13px;
+}
+.foot a {
+  color: var(--fg);
+  border-bottom-color: var(--line);
+}
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: 2px;
+}
+@media (max-width: 760px) {
+  .card .split,
+  .split.wide {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .card {
+    padding-block: 30px 44px;
+  }
+  .banner,
+  .tabbar,
+  .card,
+  .foot {
+    padding-inline: 16px;
+  }
+  .tabbar {
+    gap: 22px;
+  }
+  .scroll > svg {
+    min-width: 760px;
+  }
+  .wrap {
+    padding-inline: 16px;
+  }
+}

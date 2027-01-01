@@ -1,7 +1,6 @@
 """
 The dashboard's look: a header of landmarks from six cities across India, each fading into haze computed from that
-city's own 24-hour PM2.5 in the newest CPCB snapshot, a season strip that compares the national median with Delhi, and the style layer the
-rest of the page inherits.
+city's own 24-hour PM2.5 in the newest CPCB snapshot, and the haze colour the page below starts from.
 
 A landmark fades into its horizon colour by 1 - exp(-k * PM2.5 * distance), the same form as light extinction
 through haze, with k chosen by eye. It is not a visibility estimate, and the page says so. No JavaScript and no
@@ -13,14 +12,13 @@ from __future__ import annotations
 import html
 import math
 import random
-from pathlib import Path
 
 import dashboard_national as dn
 import pandas as pd
+from dashboard_colour import mix, ramp_css
+from dashboard_live import LIMIT_24H
 
-LIMIT_24H = 60  # India's 24-hour PM2.5 standard, ug/m3
 CATEGORY = ["Good", "Satisfactory", "Moderate", "Poor", "Very poor", "Severe"]  # CPCB, same breaks as dn.BANDS
-GROUND = "#10151a"
 MIN_SNAPSHOT_STATIONS = 100  # a thinner pull is treated as a partial fetch and not used as the headline
 # PM2.5 -> (top of sky, middle, horizon)
 SKY = [
@@ -32,14 +30,6 @@ SKY = [
 ]
 
 
-def _rgb(c: str) -> tuple[int, int, int]:
-    return int(c[1:3], 16), int(c[3:5], 16), int(c[5:7], 16)
-
-
-def mix(a: str, b: str, t: float) -> str:
-    return "#" + "".join(f"{round(x + (y - x) * t):02x}" for x, y in zip(_rgb(a), _rgb(b)))
-
-
 def sky_colours(pm: float) -> tuple[str, str, str]:
     pm = min(max(pm, SKY[0][0]), SKY[-1][0])
     for lo, hi in zip(SKY, SKY[1:]):
@@ -47,6 +37,11 @@ def sky_colours(pm: float) -> tuple[str, str, str]:
             t = (pm - lo[0]) / (hi[0] - lo[0])
             return tuple(mix(a, b, t) for a, b in zip(lo[1:], hi[1:]))  # type: ignore[return-value]
     return SKY[-1][1:]
+
+
+def ground_haze(pm: float | None) -> str:
+    """Where the sky meets the page: the horizon colour, lightened so dark text reads on it at any level."""
+    return mix(sky_colours(60.0 if pm is None else pm)[2], "#f3e6cb", 0.56)
 
 
 def haze(pm: float, distance: float) -> float:
@@ -154,14 +149,12 @@ def panorama_html(cities: pd.DataFrame | None, fallback: float | None) -> tuple[
 
 
 def reading_html(pm: float | None, day: str) -> str:
-    """The large national reading and where it falls on CPCB's six categories."""
+    """The large national reading and where it falls on the shared PM2.5 scale."""
     if pm is None:
         return '<div class="reading"><p class="r-cat">The national PM2.5 level is not available</p></div>'
-    i, name, colour = category(pm)
-    edges = [0] + [hi for hi, _, _ in dn.BANDS[:-1]] + [500]
-    pos = (i + min((pm - edges[i]) / (edges[i + 1] - edges[i]), 1)) / len(CATEGORY) * 100
-    segs = "".join(f'<i style="background:{c}"></i>' for _, c, _ in dn.BANDS)
-    ticks = "".join(f"<span>{e}</span>" for e in edges[:-1])
+    _, name, colour = category(pm)
+    top = 300
+    ticks = "".join(f'<span style="left:{v / top * 100:.1f}%">{v}</span>' for v in (0, 60, 120, 250))
     ratio = pm / LIMIT_24H
     versus = (
         f"{ratio:.1f} times India&rsquo;s 24-hour limit of {LIMIT_24H}"
@@ -174,45 +167,7 @@ def reading_html(pm: float | None, day: str) -> str:
     )
     return f"""<div class="reading" style="--c:{colour}"><p class="r-top">PM2.5 at India&rsquo;s median station, {html.escape(day)}</p>
 <p class="r-num">{pm:.0f}<small>&micro;g/m&sup3;</small></p><p class="r-cat"><b>{name}</b>, {versus}</p>
-<div class="r-scale" aria-hidden="true"><div class="r-segs">{segs}</div><em style="left:{pos:.1f}%"></em><div class="r-ticks">{ticks}</div></div></div>"""
-
-
-def season_strip_html(delhi: pd.DataFrame | None, national: pd.DataFrame | None) -> str:
-    """One cell per day for the national median and for Delhi, on the same colour scale; a missing day stays empty.
-
-    Delhi is national/delhi_daily.csv, averaged like the city figures above it, so the two agree for the same day
-    whenever the header falls back to the latest full day."""
-    rows = []
-    for label, df, col in (("India, median station", national, "median_pm25"), ("Delhi", delhi, "pm25")):
-        if df is not None and col in df and df[col].notna().any():
-            d = df.dropna(subset=[col])
-            rows.append((label, dict(zip(pd.to_datetime(d["date"]), d[col].astype(float)))))
-    if not rows:
-        return ""
-    days = pd.date_range(min(min(v) for _, v in rows), max(max(v) for _, v in rows))
-    out = []
-    for label, vals in rows:
-        cells = "".join(
-            f'<i style="background:{dn.band(vals[t])[0]}" title="{t:%d %b}: {vals[t]:.0f} ug/m3"></i>'
-            if t in vals
-            else f'<i class="gap" title="{t:%d %b}: no data"></i>'
-            for t in days
-        )
-        over = sum(v > LIMIT_24H for v in vals.values())
-        out.append(
-            f'<div class="s-row"><div class="s-lab"><b>{label}</b><span>{over} of {len(vals)} days over {LIMIT_24H}</span></div>'
-            f'<div class="s-cells" style="grid-template-columns:repeat({len(days)},1fr)">{cells}</div></div>'
-        )
-    months = "".join(
-        f'<span style="left:{i / len(days) * 100:.1f}%">{t:%d %b}</span>'
-        for i, t in enumerate(days)
-        if i == 0 or (t.day == 1 and 5 < i < len(days) - 4)
-    )
-    key = "".join(f'<span><i style="background:{c}"></i>{n}</span>' for (_, c, _), n in zip(dn.BANDS, CATEGORY))
-    return (
-        f'<div class="season">{"".join(out)}<div class="s-row s-axis"><div></div><div class="s-months">{months}</div></div>'
-        f'<div class="s-key">{key}<span><i class="gap"></i>No data</span></div></div>'
-    )
+<div class="r-scale" aria-hidden="true"><i style="background:{ramp_css(top)}"></i><em style="left:{min(pm / top, 1) * 100:.1f}%"></em><div class="r-ticks">{ticks}</div></div></div>"""
 
 
 def snapshot_levels(snap: pd.DataFrame | None) -> tuple[float, pd.Timestamp, pd.DataFrame] | None:
@@ -237,38 +192,27 @@ def snapshot_levels(snap: pd.DataFrame | None) -> tuple[float, pd.Timestamp, pd.
 def header_html(
     logo: str,
     stamp: str,
-    stats: list[tuple[str, str, str]],
-    delhi: pd.DataFrame | None,
     national: pd.DataFrame | None,
     cities: pd.DataFrame | None,
     snap: pd.DataFrame | None = None,
-) -> str:
+) -> tuple[str, str]:
+    """(the skyline header, the colour its haze settles into, which the page below starts from)."""
     pm, day, source = None, "", "City daily means in &micro;g/m&sup3; for the latest full day."
-    full_day, note = None, ""
+    full_day = None
     if national is not None and "median_pm25" in national and national["median_pm25"].notna().any():
         last = national.dropna(subset=["median_pm25"]).sort_values("date").iloc[-1]
         full_day = pd.Timestamp(last["date"])
         pm, day = float(last["median_pm25"]), f"{full_day:%d %b %Y}"
-        note = f'<p class="s-note">Full days only, to {full_day:%d %b}: OpenAQ publishes them a few days late, so the strip ends before the reading at the top.</p>'
     now = snapshot_levels(snap)
     if now is not None and (full_day is None or now[1] >= full_day + pd.Timedelta(days=1)):
         pm, cities = now[0], now[2]
         day = f"24 hours to {now[1]:%d %b %Y, %H:%M}"
         source = "City averages in &micro;g/m&sup3; from the same CPCB snapshot."
-    else:
-        note = ""
-    facts = "".join(
-        f'<div class="fact"><b>{html.escape(v)}</b><span>{html.escape(label)}</span><small>{sub}</small></div>'
-        for v, label, sub in stats
-    )
     back, pano = panorama_html(cities, pm)
-    return f"""<header class="sky">{back}
+    page = f"""<header class="sky">{back}
 <div class="wrap sky-in"><div class="brand">{logo}<b class="brand-n">AQI NIS</b></div>
 <div class="sky-cols"><div><h1>India air&#8209;quality network integrity</h1>
 <p class="sub">Can India&rsquo;s monitoring stations be trusted? Each station&rsquo;s PM2.5 is checked against its neighbours and the satellite record, with Delhi NCR in depth.</p></div>
 {reading_html(pm, day)}</div></div>{pano}</header>
-<div class="wrap ground"><p class="cap">{source} Each landmark fades by its own city&rsquo;s reading; this is an illustration, not a visibility estimate.</p>
-{season_strip_html(delhi, national)}{note}<div class="facts">{facts}</div><p class="stamp">{stamp}</p></div>"""
-
-
-THEME_CSS = Path(__file__).with_name("dashboard_theme.css").read_text(encoding="utf-8")
+<p class="wrap cap">{source} Each landmark fades by its own city&rsquo;s reading; this is an illustration, not a visibility estimate. {stamp}</p>"""
+    return page, ground_haze(pm)
