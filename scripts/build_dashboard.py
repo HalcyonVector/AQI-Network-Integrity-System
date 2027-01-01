@@ -90,9 +90,11 @@ def tabs_css() -> str:
     out = []
     for tid, *_ in TAB_DEFS:
         out.append(f"#t-{tid}:checked ~ #p-{tid}{{display:block}}")
-        out.append(f"#t-{tid}:checked ~ .tabbar label[for=t-{tid}]{{color:var(--fg);border-color:var(--fg)}}")
         out.append(
-            f"#t-{tid}:focus-visible ~ .tabbar label[for=t-{tid}]{{outline:2px solid var(--fg);outline-offset:-2px}}"
+            f"#t-{tid}:checked ~ .tabbar label[for=t-{tid}]{{color:#fffaee;background:#16293a;border-color:#16293a}}"
+        )
+        out.append(
+            f"#t-{tid}:focus-visible ~ .tabbar label[for=t-{tid}]{{outline:3px solid var(--fg);outline-offset:3px}}"
         )
     return "\n".join(out)
 
