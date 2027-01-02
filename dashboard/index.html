@@ -1707,23 +1707,27 @@ main {
 }
 .tabbar {
   top: 0;
-  gap: 30px;
-  padding-block: 0;
+  gap: 8px;
+  padding-block: 12px;
   border: 0;
   border-radius: 0;
   background: color-mix(in srgb, var(--haze) 93%, transparent);
 }
 .tabbar label {
-  flex: 0 0 auto;
-  padding: 14px 0 11px;
-  border: 0;
-  border-bottom: 3px solid transparent;
-  border-radius: 0;
-  font-size: 16px;
-  color: var(--muted);
+  flex: 1 1 0;
+  justify-content: center;
+  padding: 14px 12px;
+  border: 2px solid color-mix(in srgb, var(--fg) 55%, transparent);
+  border-radius: 8px;
+  background: rgba(255, 250, 238, 0.6);
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--fg);
 }
 .tabbar label:hover {
-  background: none;
+  border-color: var(--fg);
+  background: #fffaee;
 }
 
 /* grounds */
@@ -2032,7 +2036,17 @@ summary:focus-visible {
     padding-inline: 16px;
   }
   .tabbar {
-    gap: 22px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    position: static;
+  }
+  .tabbar label {
+    min-height: 48px;
+    padding: 6px;
+    font-size: 15px;
+    line-height: 1.2;
+    white-space: normal;
   }
   .scroll > svg {
     min-width: 760px;
@@ -2228,23 +2242,23 @@ summary:focus-visible {
   }
 }
 #t-indialive:checked ~ #p-indialive{display:block}
-#t-indialive:checked ~ .tabbar label[for=t-indialive]{color:var(--fg);border-color:var(--fg)}
-#t-indialive:focus-visible ~ .tabbar label[for=t-indialive]{outline:2px solid var(--fg);outline-offset:-2px}
+#t-indialive:checked ~ .tabbar label[for=t-indialive]{color:#fffaee;background:#16293a;border-color:#16293a}
+#t-indialive:focus-visible ~ .tabbar label[for=t-indialive]{outline:3px solid var(--fg);outline-offset:3px}
 #t-india:checked ~ #p-india{display:block}
-#t-india:checked ~ .tabbar label[for=t-india]{color:var(--fg);border-color:var(--fg)}
-#t-india:focus-visible ~ .tabbar label[for=t-india]{outline:2px solid var(--fg);outline-offset:-2px}
+#t-india:checked ~ .tabbar label[for=t-india]{color:#fffaee;background:#16293a;border-color:#16293a}
+#t-india:focus-visible ~ .tabbar label[for=t-india]{outline:3px solid var(--fg);outline-offset:3px}
 #t-overview:checked ~ #p-overview{display:block}
-#t-overview:checked ~ .tabbar label[for=t-overview]{color:var(--fg);border-color:var(--fg)}
-#t-overview:focus-visible ~ .tabbar label[for=t-overview]{outline:2px solid var(--fg);outline-offset:-2px}
+#t-overview:checked ~ .tabbar label[for=t-overview]{color:#fffaee;background:#16293a;border-color:#16293a}
+#t-overview:focus-visible ~ .tabbar label[for=t-overview]{outline:3px solid var(--fg);outline-offset:3px}
 #t-fires:checked ~ #p-fires{display:block}
-#t-fires:checked ~ .tabbar label[for=t-fires]{color:var(--fg);border-color:var(--fg)}
-#t-fires:focus-visible ~ .tabbar label[for=t-fires]{outline:2px solid var(--fg);outline-offset:-2px}
+#t-fires:checked ~ .tabbar label[for=t-fires]{color:#fffaee;background:#16293a;border-color:#16293a}
+#t-fires:focus-visible ~ .tabbar label[for=t-fires]{outline:3px solid var(--fg);outline-offset:3px}
 #t-stations:checked ~ #p-stations{display:block}
-#t-stations:checked ~ .tabbar label[for=t-stations]{color:var(--fg);border-color:var(--fg)}
-#t-stations:focus-visible ~ .tabbar label[for=t-stations]{outline:2px solid var(--fg);outline-offset:-2px}
+#t-stations:checked ~ .tabbar label[for=t-stations]{color:#fffaee;background:#16293a;border-color:#16293a}
+#t-stations:focus-visible ~ .tabbar label[for=t-stations]{outline:3px solid var(--fg);outline-offset:3px}
 #t-data:checked ~ #p-data{display:block}
-#t-data:checked ~ .tabbar label[for=t-data]{color:var(--fg);border-color:var(--fg)}
-#t-data:focus-visible ~ .tabbar label[for=t-data]{outline:2px solid var(--fg);outline-offset:-2px}</style></head><body style='--haze:#ded4b5'><header class="sky"><div class="sky-bg" style="background:linear-gradient(180deg,#152b3c,#46626d 78%)"></div><div class="glow" style="background:linear-gradient(90deg,#c5ba93 8.3%,#cf9f65 25.0%,#b1c3b4 41.7%,#afc3b7 58.3%,#c3be9b 75.0%,#c4bd99 91.7%)"></div>
+#t-data:checked ~ .tabbar label[for=t-data]{color:#fffaee;background:#16293a;border-color:#16293a}
+#t-data:focus-visible ~ .tabbar label[for=t-data]{outline:3px solid var(--fg);outline-offset:3px}</style></head><body style='--haze:#ded4b5'><header class="sky"><div class="sky-bg" style="background:linear-gradient(180deg,#152b3c,#46626d 78%)"></div><div class="glow" style="background:linear-gradient(90deg,#c5ba93 8.3%,#cf9f65 25.0%,#b1c3b4 41.7%,#afc3b7 58.3%,#c3be9b 75.0%,#c4bd99 91.7%)"></div>
 <div class="wrap sky-in"><div class="brand"><svg class="logo" viewBox="0 0 48 48" role="img" aria-label="AQI NIS logo"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a3d2b8"/><stop offset="1" stop-color="#5fb3d6"/></linearGradient></defs><rect x="2" y="2" width="44" height="44" rx="13" fill="rgba(111,191,178,.10)" stroke="url(#lg)" stroke-width="1.6"/><path d="M8 29 C13 21 17 21 22 28 S31 35 40 22" fill="none" stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round"/><path d="M14 15 L24 11 L34 16" fill="none" stroke="#a3d2b8" stroke-opacity=".55" stroke-width="1.3"/><circle cx="14" cy="15" r="2.6" fill="#a3d2b8"/><circle cx="24" cy="11" r="2.6" fill="#dfb277"/><circle cx="34" cy="16" r="2.6" fill="#a3d2b8"/></svg><b class="brand-n">AQI NIS</b></div>
 <div class="sky-cols"><div><h1>India air&#8209;quality network integrity</h1>
 <p class="sub">Can India&rsquo;s monitoring stations be trusted? Each station&rsquo;s PM2.5 is checked against its neighbours and the satellite record, with Delhi NCR in depth.</p></div>
